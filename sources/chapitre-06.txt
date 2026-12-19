@@ -1,0 +1,298 @@
+=== PAGE 88 ===
+88 89
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+ chapter
+ 6.  Strategic alignment
+Expected competencies
+Supporting a strategic alignment process.
+One of the most fundamental notions associated with information system management is 
+the notion of strategic alignment. To achieve a successful business strategy, through the 
+technological infrastructure (IT), the latter must help the strategy to be deployed without 
+losing opportunities. It is on this condition that we speak of alignment.
+Alignment is based on a dynamic adaptive process around steps such as:
+ ∙ step 1: a strategic project requires a coherent IS;
+ ∙ step 2: the IS is thus adjusted;
+ ∙ step 3: the adjustment of the IS offers new perspectives in terms of business strategy at the cost of a further adjustment;
+ ∙ step 4: the IS is re-adjusted.
+When this process is stabilised, it is called strategic alignment. Many models attempt to 
+theorise the alignment process. We will discuss two of them.
+ I. The SAM model
+Venkatraman and Henderson's Strategic Alignment Model (SAM) is the best-known align -
+ment model. It considers that in order to achieve alignment, the company must align diffe-
+rent elements grouped into four major blocks:
+ ∙ the company's strategy, which corresponds to its business strategy, as described in the previous chapter;
+ ∙ processes, skills, and organisational structure. Indeed, the study of the link between the strategy of organisations and their structure shows that the two notions must be 
+consistent. Thus, a highly innovative company in a turbulent environment will probably 
+adopt a more flexible structure than a bureaucracy if it wants to face its environment 
+effectively (cf. contingency theory);
+ ∙ the technological development strategy, which concerns the acquisition of high-performance IT and corresponds to strategic choices in terms of IT. These choices may be 
+independent of the business strategy and correspond to an internal logic. For example, 
+outsourcing IT will provide certain advantages, but it will also generate constraints on the 
+IS, independent of the business strategy;
+ ∙ IS-related infrastructures, which correspond to the IT resources that the company can mobilise to tackle its problem.
+=== PAGE 89 ===
+89
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+This description is summarised in the following diagram:
+ 
+Organizational Infrastructure 
+& Processes
+I/S Infrastructures 
+& Processes
+Business Strategy I/T Strategy
+Business Scope
+Distinctive
+Competencies
+Business
+Governance
+Technology Scope
+Systemic
+Competencies
+I/T
+Governance
+Administrative
+Infrastructure
+Processes Skills
+Architectures
+Processes Skills
+Functional Integration
+Strategic
+fit Automation Linkage
+Internal
+External
+Business Information Technology
+The SAM model aims to show that the four components described are interrelated: any busi-
+ness strategy will fail if the resources which can be mobilised are not up to scratch and if 
+all the components do not get into conflict. In order to succeed, there must be coherence 
+between the business choices and other aspects of the company. It is this coherence that 
+corresponds to the notion of strategic alignment, more specifically when it concerns the IS.
+This alignment is a dynamic and interactive process characterised by the succession of dif -
+ferent co-alignments. Each of these co-alignments will concern three areas of the company:
+ ∙ the anchor domain, the most solid one, is the one that drives the change;
+ ∙ the pivotal domain, an intermediate domain, is where the initial change is implemented;
+ ∙ the impact area, the main object of the change, will be the real beneficiary.
+By simplification, the candidate should remember a key concept: a strategic decision 
+responds to an objective and requires the company to adapt, hoping to achieve this objective.
+For example, if an accountancy firm plans to set up several subsidiaries throughout Europe 
+(business strategy), it will use a project structure (corporate infrastructure) to implement 
+multilingual software in order to make this strategy possible (IS development).
+Alignment 1 is the most obvious: the technological infrastructure serves and supports the 
+business strategy. If we look at low-cost airlines (Easyjet, Ryanair), we see a strong strategic 
+alignment between volume, low costs, low prices, and a fully coherent information system. 
+Their information system has led to the removal of paper tickets, booking, and retailers, 
+=== PAGE 90 ===
+90 91
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+which generate fixed costs (rental of premises, staff, equipment, operating costs, etc.), to 
+replace them with online ticket purchases. Real-time updating of aircraft occupancy rates 
+also enables fares and promotions to be adjusted. Here, alignment is easy because it comes 
+from the initial business strategy.
+In addition to this situation, which is referred to as 'strategy execution', the authors of the 
+model identify three other possibilities for alignment.
+ 
+Business
+Strategy IT Strategy
+Organizational
+Infrastructure
+and processes
+IS Development
+Business
+Strategy IT Strategy
+Organizational
+Infrastructure
+and processes
+IS Development
+1. Strategic execution : integration domain
+Organization : pivotal domain
+IS: impacted domain
+2. New technology : integration domain
+IT strategy: pivotal domain
+IS: impacted domain
+Business
+Strategy IT Strategy
+Organizational
+Infrastructure 
+and processes
+IS Development
+Business
+Strategy IT Strategy
+Organizational
+Infrastructure 
+and processes
+IS Development
+3. New competitive advantage based
+on technology
+IT strategy: integration domain
+Business Strategy: pivotal domain
+4. Improvement of the service quality
+Strategy : integration domain
+IT strategy : pivotal domain
+IS infra & processes : impacted domain
+A
+P I
+A P
+I
+P A
+I
+A
+PI
+Model 2: Developing technological potential
+In this mode, the general management defines a new strategy that will trigger a redefinition 
+of the IS strategy. In other words, the IT department is called upon to implement an innova-
+tion expressed by the general management. Once the IS department strategy has been re-
+defined, it is important to consider the implementation of infrastructures and technological 
+processes. In this case, the CIO is evaluated by its ability to provide a technological innova -
+tion adapted to the need and the time required for its implementation. Finally, the CIO is a 
+key differentiating factor in this type of strategy.
+Example
+A supermarket wishes to have tools for studying the purchasing behaviour of 
+its customers – without a more precise prior goal (business strategy) – will 
+require the ability to have data analysis tools, which will then lead to the 
+development of these tools at the level of the technological infrastructure. The 
+objective of the second case is enter competitive technological areas.
+=== PAGE 91 ===
+91
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+Model 3: IS at the origin of the strategy and source of competitive advantage
+This mode of alignment is a mode that prevails in technology-dominated sectors such as 
+the telecommunications sector, the automotive industry, etc. Indeed, the CIO strategy is, 
+in this case, is intiating the overall company strategy. The CIO adopts major technological 
+innovations in order to give the company a competitive advantage. The business strategy 
+and processes do not exist at first but derived from technological opportunities. Then the 
+IT department is required to translate new technology trends into products and services 
+offering strategies.
+Example
+In the automotive industry, there are innovations like self-pilot, machine 
+learning, onboard systems, GPS, etc.
+Model 4: IS as a provider of operational services
+In this mode, the focus is on the relationship of the IT department with other departments. 
+The IT department develops a strategy for organising infrastructures and processes with the 
+aim of providing an excellent level of service. The company's processes are then examined to 
+optimise performance (quality of service, user satisfaction, etc.). This mode is often found 
+in companies that are seeing their business evolve rapidly. The purpose of the IS is to offer 
+tools such as messaging, collaborative tools, and knowledge management tools, which will 
+facilitate the overall operation of the company.
+The SAM model provides an understanding of the adaptive aspect of successful alignment. 
+However, this model has been considered too mechanistic. Its major limitation is that it 
+does not allow us to detect whether, at a given moment, the information system is truly 
+aligned. The misalignment of the IS must be the subject of a specific diagnosis.
+ II. The identification of misalignment
+The SAM model has been subject to many criticisms. One of them is that it does not take the 
+dynamic aspects of adaptation into account. Indeed, the alignment of IS and strategy is not 
+achieved with a stroke of the pen but rather through an adaptive process. Managers have no 
+guarantee that their IS will be aligned at one time or another.
+Éric Fimbel6 put forward another approach: to identify specific clues or elements suggesting 
+that the IS is misaligned.
+The notion of misalignment is simple. It occurs whenever the IS is unable to respond to a 
+request from one or other stakeholders. A broad view of stakeholders is required. It also 
+concerns the business departments and the company's general management, in addition to 
+the traditional elements relating to Freeman’s theory.
+6. Doctor in Management Sciences.
+=== PAGE 92 ===
+92 93
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+Alignment and stakeholders : manager and teams
+ 
+Financial markets
+Bankers
+Financial analysts
+Trade markets
+Clients
+Competitors
+« Staﬀ »
+• Managers
+• Teams
+IS
+• ISD
+• Teams
+Laws and standards
+Government
+Authorities
+Standardization bodies
+IT solutions market
+Service
+and IT providers
+Classic partners
+Suppliers
+Subcontractors
+Service providers
+Company
+• Executive management
+• Board of Directors
+• Executive Committee
+Organizational boundaries
+E. Fimbell considers that all of the company's interactions with one or other of its stake -
+holders will first pass through the information system and its formal materialisation by the 
+information systems department and the function as it is carried out in the firm.
+ISD as stakeholder
+ 
+« Staﬀ »
+• Managers
+• Teams IS
+• ISD
+• Teams
+Laws and standards
+Government
+Authorities
+Standardization bodies
+IT solutions market
+Service and IT providers
+Organizational boundaries
+/gid01090/gid00028
+Classic partners
+Suppliers
+Subcontractors
+Service providers
+/gid01096/gid00029 /gid01090/gid00029
+Company
+• Executive management
+• Board of Directors
+• Executive Committee
+/gid01089/gid00028 /gid01089/gid00029 /gid01092
+/gid01088/gid01087/gid00030
+/gid01091
+It is through the successful or unsuccessful intervention of the CIO that the misalignment 
+can be definitively established.
+There are many examples of this, and almost all examination topics are based on a case of 
+misalignment:
+ ∙ accounting software that does not meet a tax requirement;
+ ∙ the company's inability to meet the requirements of the General Data Protection Regulation (GDPR);
+ ∙ the inability of the system to meet a customer's need for traceability;
+=== PAGE 93 ===
+93
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+ ∙ the inability to participate in a marketplace in relation to non-optimised databases;
+ ∙ the inability to telework;
+ ∙ the inability of a school to do massive parallel distance learning;
+ ∙ too high operating cost;
+ ∙ an information system that is too slow and unreliable.
+Once this gap between expected and actual performance is identified, which is not necessarily 
+immediate, the process of realignment can begin, as shown in the diagram below.
+ 
+/gid00021/gid00045/gid00036/gid00034/gid00034/gid00032/gid00045
+/gid00006/gid00049/gid00032/gid00041/gid00047
+/gid00017/gid00028/gid00047/gid00035/gid00001/gid00042/gid00033/gid00001/gid00040/gid00036/gid00046/gid00028/gid00039/gid00036/gid00034/gid00041/gid00032/gid00031/gid00001/gid00030/gid00042/gid00040/gid00043/gid00042/gid00041/gid00032/gid00041/gid00047
+/gid00017/gid00028/gid00047/gid00035/gid00001/gid00042/gid00033/gid00001/gid00047/gid00035/gid00032/gid00001/gid00030/gid00042/gid00040/gid00043/gid00042/gid00041/gid00032/gid00041/gid00047
+/gid00036/gid00041/gid00001/gid00045/gid00032/gid00028/gid00039/gid00036/gid00034/gid00041/gid00040/gid00032/gid00041/gid00047/gid00001/gid00043/gid00045/gid00042/gid00034/gid00045/gid00032/gid00046/gid00046
+/gid00003/gid00028/gid00046/gid00032/gid00001/gid00042/gid00033/gid00001/gid00047/gid00035/gid00032/gid00001/gid00043/gid00028/gid00047/gid00035
+Time
+/gid00021/gid00045/gid00036/gid00034/gid00034/gid00032/gid00045
+/gid00046/gid00052/gid00040/gid00043/gid00047/gid00042/gid00040
+/gid00021/gid01088 /gid00021/gid01089 /gid00021/gid01090 /gid00021/gid01091 /gid00021/gid01092
+/gid00021/gid01088/gid01143/gid00001/gid00046/gid00047/gid00028/gid00045/gid00047/gid00001/gid00042/gid00033/gid00001/gid00040/gid00036/gid00046/gid00028/gid00039/gid00036/gid00034/gid00041/gid00040/gid00032/gid00041/gid00047/gid00001/gid01175/gid01152/gid00047/gid00045/gid00036/gid00034/gid00034/gid00032/gid00045/gid01153/gid00001/gid00032/gid00049/gid00032/gid00041/gid00047/gid00001/gid00042/gid00045/gid00001/gid00042/gid00030/gid00030/gid00028/gid00046/gid00036/gid00042/gid00041/gid01176
+/gid00021/gid01089/gid01143/gid00001/gid00040/gid00036/gid00046/gid00028/gid00039/gid00036/gid00034/gid00041/gid00040/gid00032/gid00041/gid00047/gid00001/gid00031/gid00032/gid00047/gid00032/gid00030/gid00047/gid00036/gid00042/gid00041/gid00001/gid01175/gid01152/gid00047/gid00045/gid00036/gid00034/gid00034/gid00032/gid00045/gid01153/gid00001/gid00046/gid00052/gid00040/gid00043/gid00047/gid00042/gid00040/gid01176
+/gid00021/gid01090/gid01143/gid00001/gid00031/gid00032/gid00030/gid00036/gid00046/gid00036/gid00042/gid00041/gid00001/gid00042/gid00033/gid00001/gid00045/gid00032/gid00028/gid00039/gid00036/gid00034/gid00041/gid00040/gid00032/gid00041/gid00047
+/gid00021/gid01091/gid01143/gid00001/gid00046/gid00047/gid00028/gid00045/gid00047/gid00001/gid00042/gid00033/gid00001/gid00045/gid00032/gid00028/gid00039/gid00036/gid00034/gid00041/gid00040/gid00032/gid00041/gid00047/gid00001/gid00043/gid00045/gid00042/gid00037/gid00032/gid00030/gid00047
+/gid00021/gid01092/gid01143/gid00001/gid00045/gid00032/gid00028/gid00039/gid00036/gid00034/gid00041/gid00040/gid00032/gid00041/gid00047/gid00001/gid00028/gid00043/gid00043/gid00045/gid00042/gid00049/gid00032/gid00031
+Beyond the more or less technical aspects mentioned in this chapter, the candidate must 
+answer the following question: to what extent does the firm's information system and its 
+technological infrastructure contribute to overall performance?
+The next challenge is to evolve the technological infrastructure in an organised and efficient 
+way. This general approach is referred to as urbanisation, which we will discuss in the next 
+chapter.

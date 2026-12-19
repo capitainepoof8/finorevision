@@ -1,0 +1,11 @@
+services:
+  revision:
+    build: .
+    ports:
+      - "3000:3000"
+    volumes:
+      - donnees_revision:/donnees
+    restart: unless-stopped
+
+volumes:
+  donnees_revision:

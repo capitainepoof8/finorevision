@@ -1,0 +1,331 @@
+=== PAGE 94 ===
+94 95
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+ chapter
+ 7.  Urbanisation of the IS
+Expected competencies
+ ∙ Participate in the elaboration of an organisation's application mapping.
+ ∙ Supporting a process of making inter-organisational information systems 
+consistent.
+All companies have a technological infrastructure. To succeed in their strategic projects, 
+they must regularly innovate. The challenge is to preserve the existing infrastructure while 
+introducing new applications with high-added value. It is where urbanisation comes in.
+ I. Why urbanise?
+ A.  SPAGHETTI COMPUTING
+The notion of spaghetti IT or a noodle dish arose spontaneously a few years ago when some 
+CIOs asked for a macro-map, i.e. a map of systems and flows. In most large organisations, 
+these maps have several similarities: a large number of applications symbolised by a rectan-
+gle and an even larger number of links between them that go in all directions. No matter 
+how ingenious the representation is, all these links cross and recross repeatedly and run 
+from one end of the map to the other, creating the visual effect of a spaghetti dish.
+Just like the representation of a dish of spaghetti with olives – it is impossible to know which 
+spaghetti connects to olives – it is impossible to precisely identify the links between two 
+applications.
+The problem is not in the number of boxes, as it depend first on analysis capability and, 
+second as the IT of a large organisation necessarily involves many functions. The problem is 
+the number of links and the fact that they go in all directions, as opposed to forming islands 
+of strongly connected subsystems. When we look more closely, we understand that most of 
+these links are ad hoc, corresponding to a heterogeneous set of technologies and ranging 
+from batch file transfers to synchronous links providing request/response type connections. 
+These links are not independent. They form chains corresponding to a business logic but 
+without any central control.
+
+=== PAGE 95 ===
+95
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+This situation is not without consequences. On the contrary, it is a source of many problems:
+ ∙ disaster recovery: the complexity of data transfer flow makes disaster recovery difficult. This difficulty is reinforced when the logic corresponding to link sequences is not 
+represented, outside of the operating schedule;
+ ∙ cost of evolution: generally speaking, in the case of ad hoc links, the impacts of an application change are spread over the links. The more connected a system is, the more 
+changes will be required in its interfaces with the outside world;
+ ∙ complexity management: regardless of the costs, the complexity of the links and their nature quickly becomes a blocking factor for evolution. The answer is most often the 
+appearance of new systems or new links;
+ ∙ risks of slowdowns or even blockages: some of the links create strong couplings, and in particular, the synchronous links. These couplings make performance management 
+tricky since a large number of systems must be taken into account in order to regulate 
+the proper functioning of the flows.
+ B.  THE CAUSES
+Organisations are undergoing major changes: mergers and acquisitions, internal changes, 
+and implementation of collaborative processes, and of course, the IS heritage is not pre -
+pared for such flexibility. These IS date back from the large legacy applications of the main-
+frame era, or the first-generation client/server mode, to the vast domains entrusted to ERP 
+systems. It is very common to find multitudes of small applications in these IS, more or less 
+connected to each other, working almost miraculously with multitudes of cobbled-together 
+interfaces. Redundant reference data is commonplace, as is the multiplicity of IT objects. All 
+this allows carrying out progressive renovations and propagates additional costs for IT prod-
+ucts as well as increases costs for upgrades and maintenance.
+Indeed, organisations have an existing system, and they do not start from scratch. The use of 
+IT is not new. Existing IS were set up progressively, over time, without any solid structuring 
+or documentation7, mixing various technologies, various programming languages, and vari-
+ous architectures, not to mention the departure of the IT specialists at the time.
+Moreover, the heritage represented by all the applications is often poorly known, which 
+makes it difficult to insert a new project or to predict the consequences of an unavoidable 
+change. Finally, inconsistencies, poor communication, and the heterogeneity of certain sub-
+systems resulting from a long history complicate the situation even more.
+Furthermore, IS are becoming more complex and require more integration. At the same time, 
+budgets are being drastically cut and returns on investment must be justified as well. Gone 
+are the days when the IT department could look at spending at breakneck speed. Today, 
+there is a growing need to ensure a cross-functional view.
+7. If there is even one, even in its embryonic stage!
+
+=== PAGE 96 ===
+96 97
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+At the same time, the life cycles of technologies, organisations, and strategies are evolv -
+ing ever faster, creating an urgent need for the permanent evolution of the associated IS. 
+Systems are ageing prematurely.
+Thus, as we saw in the previous paragraph, many organisations are dealing with costly and 
+cumbersome technical infrastructures that are not adapted to innovation and change. We 
+have seen that their IS is sometimes so complex and fragile that it hinders the achievement 
+of their strategy and daily operations. We have also witnessed that many organisations are 
+handicapped by their IS consisting of incomplete, obsolete and incompatible hardware, soft-
+ware and telecommunication networks, which hinders or even prevents the smooth flow of 
+information between different parts of the organisation.
+As a result, many old IS needs to be gradually replaced by others that are technologically 
+much more powerful. As we have also seen, in order to guarantee its sustainability, any 
+organisation must learn to master the investments and uses of these new technologies. But, 
+of course, it is unthinkable to think of wiping the slate clean, stopping everything, scrapping 
+everything, and starting from scratch.
+Urbanisation is often perceived as a strategic approach. However, when managing IS, it is easy 
+to lose sight of its founding principles. In order to meet classic objectives such as flexibility, 
+mutualisation, maintainability, scalability (ability to adapt), resilience, etc., urbanisation is, 
+first and foremost, a technical approach that uses three simple principles: decomposition, 
+decoupling, and intermediation.
+Urbanisation is a re-engineering approach and is, therefore, suitable for integrating and 
+accommodating software packages, legacy software, and heterogeneous components. From 
+a practical point of view, the urbanisation approach is a response to an unbearable situa -
+tion, often referred to as "spaghetti computing". It is an IS architecture approach and not a 
+software architecture approach, even if it has consequences for software components. It is a 
+pragmatic approach that is easy to understand.
+Urbanisation emerged in conjunction with the need to integrate applications in a hetero -
+geneous environment. It started with independent applications, then integrated applica -
+tions within the common environment: the mainframe. It then evolved towards distributed 
+computing on dedicated servers with independent applications or weakly coupled through a 
+common database, for example, when the need for coupling became stronger. For example, 
+the same customer information had to be shared between logistics, invoicing, applications, 
+etc. Hence, the problem of application integration (or Enterprise Application Integration, 
+EAI) was born.
+In the beginning, with two or three applications, it was initially a question of technical prob-
+lems and feasibility. When the number of applications increased, we moved on to a more 
+complex challenge of coherence, control, and the ability to evolve. The technical phase of 
+application integration began at the end of the 1980s, with the appearance of component 
+buses in the world of enterprise computing. The notion of urbanisation, which corresponds 
+to a systemic vision, appeared in the late 1990s.
+Urbanisation is the natural evolution of application construction methodologies. It includes 
+ideas and concepts that have been developed for over 30 years in the IT world: functional 
+analysis, processes, formalisation of interfaces, definition of roles, analysis of data flows, etc.
+=== PAGE 97 ===
+97
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+It is, therefore, not a conceptual revolution but rather a gradual maturation of concepts, 
+which allows them to be used in a unified way. On the other hand, this maturation was 
+accompanied by rapid technological development which made it possible, at the end of the 
+1990s, to do what IS architects had been talking about for a long time, particularly since the 
+introduction of CORBA (Common Object Request Broker Architecture). As in other areas of IT, 
+the triggering factor was a combination of:
+ ∙ a level of performance offered by the progression of the power of the machines allowing them to absorb the load induced by an open architecture;
+ ∙ the maturity of the concepts allowing vendors to introduce the concepts of EAI offerings, defined by the combination of a software bus for transport, data transformation 
+techniques for integration, and control mechanisms;
+ ∙ a sufficient supply in terms of the number and maturity of publishers.
+As a result, from 1998 onwards, we have seen urbanisation approaches flourish in most large 
+French companies.
+To understand this approach – why it is relevant and how to judge its effectiveness – it is 
+necessary to understand the qualities expected of an IS: flexibility, maintainability, mutua-
+lisation, scalability, and resilience. Here, the IS refers to all the applications considered as a 
+whole and in their capacity to support and execute the company's processes.
+ II. The urbanisation process
+ A.  THE GOAL TO BE ACHIEVED
+Before discussing the urbanisation process, let's look at the target we are trying to achieve. 
+An urbanised IS has four characteristics:
+ ∙ it is organised around the company's business processes;
+ ∙ it is based on a hierarchical decomposition into subsystems and components;
+ ∙ its exchanges between subsystems and components are standardised around a business model;
+ ∙ it is built on an open architecture to facilitate evolution.
+It is easy to see that these four characteristics are responses to the objectives formulated 
+earlier. Let's look at each of these four features in more detail.
+∙
+1. Component-based architecture
+The principle of hierarchical decomposition and definition of components is not new. 
+Already, René Descartes, in his Discourse on Method, wrote: "To divide each of the diffi -
+culties, I examine into as many parts as may be required to solve them better” . All analy -
+sis approaches insist on hierarchical decomposition into subsystems so that interactions 
+between components are limited in favour of those within the component. The objective is 
+to obtain the modularity of the decomposition; a property which characterises the capacity 
+
+=== PAGE 98 ===
+98 99
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+to make each component evolve in the most independent and autonomous way possible. 
+Such a decomposition can be done from top to bottom8 starting from the business analysis 
+to derive the functional components with a recursive approach: to begin with the macro 
+functions and end with the detail functions. It can also be done from the bottom up - once 
+the list of elementary activities or functions has been established - starting from the interac-
+tion graph and identifying islands of high connectivity.
+∙
+2. Urbanisation around business processes
+The notion of process is a fundamental notion in computer science and has gradually 
+emerged as a modelling tool for enterprise computing. A process is a model of the sequence 
+of activities usually represented by a graph whose nodes are the activities, and the links 
+represent transitions. In business modelling, the process is used to describe the logic of the 
+sequence of activities between several actors.
+∙
+3. Standardisation of exchanges
+The standardisation of exchanges is an essential activity of urbanisation within the frame -
+work of a city, whether it is a question of transport networks, water or electricity supply, 
+etc. The same applies to IS urbanisation. The standardisation of exchanges and interfaces is 
+also fundamental, in the same way, that the container and content must be standardised in 
+a physical interface; for example, a 25 mm diameter pipe with a 10 mm thread for drinking 
+water. The exchange technology and formats that can be exchanged must be standardised.
+∙
+4. Open architecture
+An open architecture has mechanisms for making modifications or extensions in a simple 
+way. These mechanisms are most often inspired by the world of integration and the meth -
+ods developed to create open software. The first paradigm that allows simple modelling is 
+precisely that of the standardised and normalised interface. What remains is to manage the 
+connection/ disconnection, which can nevertheless be complex. In order to go further in 
+terms of extensibility and flexibility of modification, the intermediation mechanism is used. 
+It consists in introducing a technical intermediary between a client/server pair. This inter -
+mediary will allow branches to be made and unmade, dynamically, without having to change 
+the client and server components.
+Intermediation is a classic concept in IT. It is often referred to as a proxy, for example. The 
+use of a communication bus is a form of intermediation. It allows components to be decou-
+pled through adapters. It also allows connections to be modified by simple parametrisation 
+or even to support dynamic connections if the connection model supports the notion of an 
+empty socket. An empty socket is a point to which a component can be connected subse -
+quently with predefined interaction semantics.
+8. Or top-down.
+=== PAGE 99 ===
+99
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+ B.  VOCABULARY AND PROCESS
+Urbanisation is a difficult process which requires a modest approach. This difficulty manifests 
+itself in two ways. In the analysis phase, the definition of business objects and processes is 
+an iterative process that requires a few iterations before the correct result is achieved. In the 
+deployment phase, many technical difficulties arise, even if the target is clearly identified, in 
+terms of performance and validation of exchanges.
+The first step is to define a business target in terms of business objects and processes. The 
+business model will structure all exchanges. It is the common language of the IS. It is true at 
+the IT level, but even more so for people. The definition of a business model for the company 
+is an opportunity to agree on the meaning of words, which is already a benefit, indepen -
+dently of any computerisation. The business model must have several characteristics:
+ ∙ it lends itself naturally to the description of the company's activities and processes;
+ ∙ it is comprehensive in its coverage of complex or difficult cases. A business model should describe 100% of the business;
+ ∙ it is built to accompany the evolution of the company's business. By using the classic contributions of object-based modelling, such as the class hierarchy, the model can 
+easily be improved with new concepts.
+The second step in an urbanisation process is the creation of mapping. The importance of 
+this is a consensual point in all books, reports, theses, etc., dealing with urbanisation. The 
+analogy with the urbanisation of cities is that cartography plays the role of target definition, 
+instructions for use, and communication tool. Since urbanisation is a gradual process, map-
+ping makes it possible to describe the existing situation, the final objective, and the differ -
+ent stages of transition.
+It is customary to distinguish four levels in IS mapping:
+ ∙ business mapping, which exists at a strategic level. Depending on the approach, it contains different types of information, such as business-object models, processes, strategic issues, 
+etc. It is, therefore, the structuring of the IS by the business activities of the company or 
+organisation in relation to its processes. The description of these activities can be based on 
+the business processes, if their description is available, or by means of the concepts used 
+by the concerned users. In most cases, activities are described in a hierarchy that ranges 
+from a broad domain, such as customer management, down to the most atomic level, 
+such as "create a customer", with a variable number of intermediate levels;
+ ∙ functional mapping, which contains the definition of the functions of the organisation, in hierarchical form. The major functions are represented by blocks, and the more detailed 
+functions that implement each of the macro-functions are represented by sub-blocks. 
+The functional mapping can be enriched by exchange flows: the complexity of which is 
+a metric of the quality of the mapping. It is, therefore, a question of structuring the IS 
+into communicating functional blocks. The concepts of functional mapping and business 
+architectures are linked. It is essential during the functional mapping to show the links 
+between the neighbourhoods, islands, and the business activities that they provide 
+or will provide in the case of the design of the future IS. This information will make it 
+possible to measure the impact of functional modifications and to identify the parts of 
+the applications that can be reused;
+
+=== PAGE 100 ===
+100 101
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+ ∙ application mapping, which contains the software elements that will perform these functions as well as the infrastructure elements that support the data exchange and 
+control flows. It is the structuring of the IS into communicating application blocks. It is 
+the description and organisation of computer applications (data and processing) and the 
+messages exchanged by these applications. The application architecture is described by 
+the application zones, neighbourhoods, and islands and also by the messages exchanged 
+between these different elements;
+ ∙ physical mapping contains the mapping of the machines that host the applications, storage tools and communication tools. It is the structuring of the technical infrastructure 
+resources to be implemented to computerise the organisation's activity. It, therefore, 
+involves the organisation of the various hardware resources such as servers, client 
+workstations, etc., and software such as operating systems and DBMS, as well as the 
+means of communication between them, such as the networks.
+ 
+Internet
+Technical
+Business Strategy
+Technological evolution
+Clients
+Clients
+Suppliers
+Application
+Functional
+Staﬀ
+Frame of reference (urbanisation rules, 
+standards and norms, management rules…)
+Processual events
+Information systemsand organizations
+Computing systems andapplication portfolio
+technical infrastructureComputing systems and
+Partners
+The four Layers of an information system
+=== PAGE 101 ===
+101
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+ C. KEY POINTS
+Urbanisation allows:
+ ∙ to federate the existing IS bricks around an overall architecture and principles that will enable it to acquire the flexibility and reactivity necessary to adapt to market or 
+environmental constraints;
+ ∙ to manage the rapid and efficient handling of critical development requests by the urbanised IS, using a streamlined approach;
+ ∙ to focus development efforts on new, high-value-added functionality and to reuse most of the existing system.
+Once this intervention is completed, the IS has the capacity to accommodate any new struc-
+ture that meets the established planning rules. Changes to parts of the IS will have a predict-
+able and controlled impact.
+The aim of an IS urbanisation project is to organise the consideration of primary evolution-
+ary needs, requiring a total or partial overhaul of an IS, while minimising the risks incurred 
+and maximising the safeguarding of the information assets.
+The urbanisation approach proposes to move from an existing IS to a target IS in successive 
+stages corresponding to stable states.
+The urbanisation approach focuses on risk control by introducing controllable levels in par-
+ticularly complex contexts where the level of complexity creates high risk.
+In order to carry out this operation, the approach is based on a reference framework distin-
+guishing four visions of the IS: the four maps presented above.
+The urbanisation operation will consist of reorganising an IT system where the boundaries 
+between blocks are not effective in order to make this IT system modular and capable of 
+evolving.
+While an urbanisation process can be successful, it can also fail. In either case, several fac -
+tors come into play. The central factors for success are:
+ ∙ stakeholder buy-in;
+ ∙ the methodology understood and shared by all;
+ ∙ communication methods and media adapted to the different types of actors;
+ ∙ the most sustainable project structure possible involving all the necessary skills (representatives of all professions);
+ ∙ presence of a QAP9 defining precisely the management aspect of the urbanisation project (who does what and when?) as well as its production aspect (how and what to do?).
+Conversely, the factors of failure are:
+ ∙ misunderstanding of the scope of the study;
+ ∙ conflicting or unrealistic business objectives;
+ ∙ undersized project team;
+9. Quality assurance plan. This concept will be covered in another course.
+
+=== PAGE 102 ===
+102 103
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+ ∙ lack of availability of trades;
+ ∙ lack of decision-makers;
+ ∙ absence of a sponsor;
+ ∙ inoperable information collected;
+ ∙ poor document on the existing situation;
+ ∙ resistance to change;
+ ∙ no IS steering structure, unrealistic target in relation to the existing situation.
+Urbanisation is a process that structure the evolution of the IS. Course 2 will show that the 
+most suitable mode of development is the implementation of projects, and that projects will 
+require the development of a master plan. As a reminder, a master plan is a multi-year plan 
+that divides the major projects to be carried out around previously selected axes.

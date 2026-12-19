@@ -1,0 +1,324 @@
+
+=== PAGE 1 ===
+ 
+1 
+ 
+SESSION 2026 
+ 
+UE 535 – INFORMATION SYSTEMS 
+MANAGEMENT 
+ 
+ 
+ 
+ 
+ 
+Duration of the test: 3 hours 
+ 
+The document comprises: 6 pages 
+ 
+ The use of calculators is not allowed. 
+ 
+ Check that the subject has been delivered with all its content. 
+ 
+ No documents are allowed. 
+ 
+ An English-French/French-English dictionary can be provided upon request 
+ 
+ 
+Case 1:  Realignment of the IS  7 points 
+Case 2:  Governance  6 points 
+Case 3:  Project  7 points 
+ 
+Warning 
+If the text of the subject, its questions or its appendices leads you to formulate one or more 
+hypotheses, you are asked to mention it (or them) explicitly in your copy. 
+You must pay particular attention to the presentation of your work and the quality of your 
+writing. These elements will be taken into account in the evaluation of your work. 
+ 
+In the case of non-compliance with the instructions, the use of unauthorised equipment or 
+communication devices such as phones, smartwatches or computers, communication with 
+other students during the test, fraud or attempted fraud, or disrespect towards invigilators, a 
+report will be drawn up and sent to the disciplinary committee. The committee may impose 
+disciplinary sanctions ranging from cancellation of the test or all tests to removal from the 
+institution's staff and/or the inability to register for training or competitive examination. 
+ 
+ 
+SUBJECT 
+ 
+ 
+ 
+ 
+The ADALNUM group is a purchasing centre bringing together over 500 members — stores specialising 
+in providing advice and assistance, as well as selling telephone products to the general public — spread 
+throughout France. The group also owns approximately 130 stores. 
+This central purchasing centre offers its members two types of service: assistance with methods and tools 
+for managing, organising and promoting their business, and, above all, comprehensive management of 
+purchases for all members. 
+This centralised purchasing is achieved by pooling the purchasing needs of member outlets. Thanks to its 
+size, the central purchasing body is able to negotiate the best possible terms with suppliers, ensuring that 
+members receive the right products at the right time and at the right price. 
+
+=== PAGE 2 ===
+ 
+2 
+ 
+Indeed, products in this market have an increasingly short life cycle in an ever more competitive 
+environment, with more and more global players, which requires a quick response to customer 
+requirements. 
+ADALNUM has therefore decided to implement a comprehensive information system that will integrate 
+the central office's system and provide a single management tool for all members. In parallel, ADALNUM 
+is overhauling its IT governance. Finally, ADALNUM must implement an ERP- and HRIS-related project 
+to significantly enhance its digital maturity. 
+ 
+ 
+CASE STUDY 1: REALIGNMENT OF ADALNUM'S IS (7 questions) 
+ 
+To date, the information systems (IS) of ADALNUM and its members comprise  heterogeneous 
+applications, making them difficult to operate. Each prospective member must provide feedback in Excel 
+format, which is then manually integrated into ADALNUM's IS. Throughout its development, 
+ADALNUM has recommended the use of more targeted applications, but has never mandated more 
+extensive IS integration in order to avoid hindering membership. 
+While this deliberate choice of heterogeneity initially offered advantages, it is now the source of numerous 
+difficulties. Clearly, management has considered implementing an ERP system. However, the sales 
+manager responsible for memberships has expressed c oncern that this would reduce the appeal of 
+ADALNUM, which lies in the ease with which a member can join the network in the short term. If an 
+overly rigid IT integration solution is adopted, it could negatively impact ADALNUM's appeal. 
+ 
+ 
+Task to be completed : 
+ 
+1) What criteria can be used to assess the heterogeneity of an information system? 
+ 
+2) Apart from ERP systems, what solutions are possible to improve the integration of an information 
+system? 
+ 
+Regarding the process described in Annex 1 : 
+3) How would using an ERP system help to remedy this ? 
+ 
+Following further advice from an external consultant, it was noted that there was a clear misalignment of 
+ADALNUM's IT system, highlighting the need for realignment to avoid failure. Furthermore, the consultant 
+recommended developing a master plan for the coming years. 
+ 
+4) Why does the current situation indicate a misalignment? 
+ 
+5) Propose an approach to realigning ADALNUM's IS, and explain the steps involved. 
+ 
+6) How is the lack of a master plan detrimental to this firm? 
+ 
+7) Propose the main outlines of the master plan that you think would be relevant to create for 
+ADALNUM. 
+ 
+ 
+CASE STUDY 2: OVERHAUL OF IT GOVERNANCE (5 questions) 
+ 
+At its inception, ADALNUM did not have a dedicated IT management function. The IS was managed 
+directly by each business unit manager: the CFO, the Purchasing Director, and the Sales Director. This 
+situation was seen as the best compromise, considering the resources a small firm could allocate to its IT 
+function and the expected benefits of such a solution. With ADALNUM's growth in size, resources, and 
+=== PAGE 3 ===
+ 
+3 
+ 
+especially its increasing digital maturity, a change was decided upon: to fully integrate the IT function by 
+thoroughly reviewing its governance. 
+ 
+Task to be completed : 
+ 
+1) To what extent can governance choices influence the smooth running of the ADALNUM company? 
+ 
+2) What are the limitations of ADALNUM ’s initial solution of letting each business manager manage 
+their own IT elements? 
+ 
+3) Why is knowledge of a firm's digital maturity essential for the planned redesign project? 
+ 
+4) What name, what missions and what place within the ADALNUM organizational chart do you 
+recommend? 
+ 
+5) A competitor of ADALNUM has chosen the structure described in Appendix 2. Comment on this 
+choice and its relevance. 
+ 
+ 
+CASE STUDY 3: THE HRIS PROJECT (8 questions) 
+ 
+ADALNUM's management team wants to offer its members an additional service: payroll management. 
+Interested members would submit their employees' monthly statements to ADALNUM, who would then 
+generate the payroll slips. These slips would then be sent to the  relevant members for verification and 
+forwarded to their employees before the end of the calendar month. The company's current HRIS software 
+is outdated. ADALNUM's management hopes to use the payroll project to replace the existing software 
+with a more modern, functional solution. 
+ 
+Task to be completed : 
+ 
+1) What technical difficulties can be anticipated in setting up the payroll management process and what 
+solution(s) could address them? 
+ 
+During the audit of the HRIS solution, the auditor indicated that the current solution used by ADALNUM 
+was very deficient and that a short-term replacement should be considered. 
+ 
+2) Identify the main functionalities of an HRIS solution. 
+ 
+3) What could be the serious flaws of an HRIS solution? 
+ 
+Management wants to use the HR functionalities of its ERP system, and therefore an ERP change project 
+is being undertaken. 
+ 
+4) Is using an agile method for this ERP project appropriate? 
+ 
+5) Identify the main steps to successfully complete this ERP change project. 
+ 
+6) Does using a project management assistance seem appropriate in this case? 
+ 
+Furthermore, management would like to know the anticipated completion date for this project. Concerns 
+about potential delays have been raised for the four longest-running tasks.  
+ 
+=== PAGE 4 ===
+ 
+4 
+ 
+7) Prepare a useful document to provide the expected answers based on the information provided in 
+Appendix 3. 
+ 
+8) What is the role of the integrator in the context of an ERP project? 
+ 
+ 
+ 
+ 
+=== PAGE 5 ===
+ 
+5 
+ 
+APPENDIX 1 
+ 
+ADALNUM implements numerous  processes as part of its activities, such as purchasing management, 
+inventory management, and logistics management. Among these, the order placement process for 
+members with the central purchasing office is being questioned. 
+Generally, when a customer visits a store (a member of the purchasing group), they buy a product that is 
+in the store's stock and leave immediately. However, if the store cannot fulfill the customer's request, the 
+store manager must place an order with the purchasing group. 
+Currently, the order placement process for a member with the central purchasing office is as follows: 
+- Twice a week, the member enters orders into their management software. Since management software 
+(the central office's and the members') is often incompatible, the member exports the orders to a 
+spreadsheet file. They then upload this file to a collaborative platform provided by the central office. 
+- Then, after logging into the platform, the ADALNUM stock manager imports the orders into the 
+central purchasing office's management software. They review the orders. If there is sufficient stock, 
+they fulfill the order for the member. Otherwise, the order is added to the other outstanding orders. 
+The member is informed that their order is pending. 
+- Once a week, on Thursdays, ADALNUM's purchasing manager consolidates the orders of all 
+members and forwards them to the suppliers. 
+ 
+Interview with the head of purchasing management 
+ 
+Ms Nd: 'I am responsible for negotiating with our suppliers and building trusting relationships with them. 
+I also oversee purchasing and inventory management. 
+Our members send us their orders, which we then consolidate by grouping all the information together. 
+We then contact our various suppliers and place group orders with the one offering the best deal. Using 
+this consolidated information, we also try to anti cipate our members' future orders during peak periods, 
+such as the holiday season. 
+Mr Tof : As a store manager, I send my orders to headquarters twice a week, on Wednesdays and 
+Saturdays, depending on customer requests and stock levels. This system lacks flexibility. Sometimes 
+customers ask for products that I don't have in stock, and given the restocking times, I can't fulfil the order 
+immediately. 
+To ensure that stores are supplied quickly, we keep certain products in stock, particularly the most popular 
+ones. However, currently, members cannot see which products are in stock. We would like to enable this 
+so that they can develop more effective sale s strategies, for example by prioritising the sale of products 
+that are immediately available. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+=== PAGE 6 ===
+ 
+6 
+ 
+ 
+APPENDIX 2 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+APPENDIX 3 
+ 
+ 
+ 
+ 
+ 
+DUREE ANTERIORITE
+A 10 -
+B 20 -
+C 5 -
+D 40 A
+E 10 A, B, C
+F 4 A, C
+G 12 E, F
+H 5 G
+I 15 G
+J 3 G
+ISD 
+Strategy, Audit and  
+Quality 
+Hotline 
+Studies and 
+Programming 
+ 
+Website 
+Development 
+ 
+Library and 
+Data/User 
+Applications 
+Administration 
+ 
+Network Systel and 
+Security Division 
+Networks 
+Security and Access 
+Rights 
+Systems and User 
+Hardware 
+Administration 
+Computerization of 
+Procedures and IT 
+Project 
+Management 
+Exploitation of 
+Applications and 
+Network Management 
+Park Management 
+and Supplies 
+Support, Assistance 
+and Training 
+Study and 
+Development Division 
+Exploitation and 
+Assistance Division 

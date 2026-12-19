@@ -1,0 +1,169 @@
+{
+  "numero": 1,
+  "titre": "Introduction au management des systèmes d'information",
+  "description": "Ce chapitre retrace l'apparition et l'évolution du champ du management des systèmes d'information (MIS), de l'informatique de gestion des années 1950 aux enjeux actuels. Il présente ensuite les concepts clés : information et décision, notion de système, informatique et infrastructure technologique.",
+  "fiches": [
+    {
+      "titre": "I. L'introduction du champ (The introduction of the field)",
+      "contenu": "**Compétence attendue :** comprendre la place du MIS (*Management of Information Systems*). Le MIS est un champ académique apparu dans les années 1960, de plus en plus important car il reflète le rôle de la technologie dans les organisations.\n\n### Définitions\n\n- **Système d'information (information system)** : notion ancienne, associée à l'écriture, à la comptabilité et à toutes les pratiques humaines qui collectent, traitent, stockent ou diffusent de l'information. Son association avec la technologie est plus récente.\n- **EDP (Electronic Data Processing)** : premier usage d'un ordinateur en entreprise (1954, General Electric) pour automatiser des calculs comptables auparavant manuels. Il ne fait que traiter les données automatiquement.\n- **MIS (Management Information Systems)** : apparu aux États-Unis ; système intégré homme-machine (*integrated human-machine system*) qui fournit de l'information pour soutenir les fonctions opérationnelles, de gestion et de prise de décision dans une organisation.\n- **Système (system)** : ensemble de composants plus ou moins autonomes, composé de sous-systèmes eux-mêmes décomposables ; il offre une approche globale et modulaire. Les sous-systèmes sont reliés par des interfaces logicielles, chaque système est séparé par une frontière (*boundary*), et il existe des possibilités de rétroaction (*retroaction*) : un changement en affecte d'autres.\n\n### Points clés\n\n**A. Les premières mentions**\n\n- Premiers ordinateurs inventés en 1944-1945 (Seconde Guerre mondiale) : investissements énormes, réservés aux États dans un contexte militaire.\n- 1954 : General Electric utilise l'EDP. Le contexte comptable convenait car il impliquait de nombreuses tâches répétitives réalisées par beaucoup de personnes. Ensuite, de nombreuses entreprises automatisent comptabilité, paie, production, achats, etc.\n- Besoin de connecter les appareils : la donnée de sortie d'une application peut être la donnée d'entrée d'une autre.\n- Vers 1960, le terme « information system » n'était pas encore très répandu. Avec le MIS, on passe d'une logique de simple traitement à une approche orientée but (*purpose-driven*) : fournir la bonne information à la bonne personne au bon moment.\n\n```mermaid\ntimeline\n    title Des premiers ordinateurs au MIS\n    1944-1945 : Premiers ordinateurs\n    1954 : EDP chez General Electric\n    1960 : Apparition du MIS aux États-Unis\n    Années 1970 : Deux approches complémentaires\n    Début des années 1980 : Départements des systèmes d'information\n```\n*Schéma : repères chronologiques du champ — d'après FHH.pdf, p. 19-22*\n\n**Deux approches complémentaires** (apparues avec les progrès technologiques des années 1970)\n\n1. **Approche centrée sur l'information (information-driven approach)** : il faut d'abord définir l'information dont les managers ont besoin. L'information doit être : exacte (*accurate*), pertinente (*relevant*), à jour (*timely*), complète (*complete*), concise (*concise*) et d'un coût approprié (*appropriate cost-wise*). L'information est la ressource initiale du processus de décision, qui la transforme en action, comme un processus industriel transforme des matières premières en produits finis : données brutes → traitement des données → information → action.\n2. **Approche centrée sur les données (data-driven approach)** : la première approche est séduisante mais presque irréaliste, car le besoin d'information est difficile à définir à l'avance (il est souvent reconnu *ex post*, par exemple après un accident d'avion). Il faut donc se concentrer sur les phases clés du SI : collecte, traitement, stockage et diffusion selon les demandes des managers. Objectif : rendre toute l'information accessible. **Limite** : l'organisation n'est pas plate, elle comporte de nombreux sous-systèmes fonctionnels (achats, production, ventes, administratif...) et hiérarchiques (niveaux stratégique, tactique, opérationnel, en pyramide). Le SI couvre donc tous les niveaux et fonctions, d'où une hétérogénéité qui deviendra problématique.\n\n```mermaid\nflowchart TD\n    A[\"MIS : la bonne information à la bonne personne au bon moment\"] --> B[\"Approche centrée sur l'information\"]\n    A --> C[\"Approche centrée sur les données\"]\n    B --> B1[\"Définir d'abord l'information requise par les managers\"]\n    B1 --> B2[\"Information : ressource initiale de la décision\"]\n    B2 --> B3[\"Action\"]\n    C --> C1[\"Collecte\"]\n    C1 --> C2[\"Traitement\"]\n    C2 --> C3[\"Stockage\"]\n    C3 --> C4[\"Diffusion\"]\n```\n*Schéma : les deux approches complémentaires du MIS — d'après FHH.pdf, p. 20-21*\n\n**B. Le développement du champ** (début des années 1980 : les « départements informatiques » deviennent « départements des systèmes d'information », avec un recul par rapport aux enjeux technologiques au profit des aspects informationnels)\n\n1. **La ressource information** : enjeu primordial car à l'origine de la décision ; mise en avant des systèmes d'aide à la décision (*decision support systems*) et de la notion de services informatiques.\n2. **L'organisation elle-même** : lien indissociable entre SI et structure organisationnelle ; notion d'organisations IT ; la modélisation de l'organisation et du SI est nécessaire avant tout changement de processus.\n3. **La conception du SI** : approche de conception et méthodes de mise en œuvre (ex. la méthode française **Merise**, modélisation des bases de données et des processus). L'évaluation du SI devient un sujet, notamment le retour sur investissement.\n4. **L'émergence des systèmes d'information stratégiques** : lien entre stratégie de l'entreprise et SI, qui contribue à l'avantage concurrentiel. Selon Jean-Louis Le Moigne, le SI qui fournit l'information nécessaire aux décisions stratégiques est différent du SI qui procure un avantage sur les concurrents (voir chapitres 4 et 5).\n\n```mermaid\nflowchart LR\n    A[\"Début des années 1980 : départements des systèmes d'information\"] --> B[\"1. Ressource information\"]\n    A --> C[\"2. Organisation elle-même\"]\n    A --> D[\"3. Conception du SI\"]\n    A --> E[\"4. SI stratégiques\"]\n    B --> B1[\"Systèmes d'aide à la décision\"]\n    D --> D1[\"Méthodes comme Merise et évaluation du retour sur investissement\"]\n```\n*Schéma : les quatre axes de développement du champ — d'après FHH.pdf, p. 22-23*\n\n### Exemples / formules\n\n- **Paradoxe de la productivité (productivity paradox)** : Robert Solow (économiste américain, prix Nobel 1987) parle d'un « écart entre les mesures d'investissement en technologies de l'information et les mesures de la production au niveau national ». L'investissement en IT n'augmente pas nécessairement la productivité (au niveau macro ou micro) : les managers doivent donc examiner de façon critique le retour sur investissement potentiel.\n\n**C. Les enjeux (the challenges)**\n\nEn 50 ans, les SI ont profondément changé le fonctionnement des entreprises ; leur rôle est global et appelé à croître. Raisons :\n\n1. **L'importance des personnes connectées** : fin 2019, près de neuf milliards d'abonnements mobiles dans le monde (selon l'UIT), soit toute la population mondiale ; environ 1 400 millions de téléphones vendus par an. Le volume de données échangées par les appareils mobiles a été multiplié par 20 en cinq ans ; 10 exaoctets par mois prévus en 2020 (prévision de Cisco). L'hyperconnexion a des conséquences importantes sur les SI des entreprises.\n2. **Le e-commerce** : chiffre d'affaires estimé à 2 000 milliards en 2019, prévu à 3,5 billions quatre ans plus tard ; presque la moitié des achats se font sur mobile.\n3. **Fonction de support de l'activité** : de nombreuses entreprises existent grâce à l'adoption des SI (Amazon, Google) ; les secteurs de services (finance, assurance, immobilier, voyages, médecine, éducation) et l'industrie (PSA, Air Liquide, Renault, Airbus, Valeo) en dépendent ; le Click and Collect (Carrefour, Marks & Spencer, Walmart) aussi. Lien croissant entre capacité à mobiliser les SI et capacité à mettre en œuvre des stratégies pertinentes (chapitres 4, 5 et 6).\n4. **L'entreprise virtuelle (virtual company)** : les frontières physiques se réduisent (chaîne logistique intégrée, vente à distance, télétravail, sous-traitance) ; la structure physique disparaît et ne laisse que des outils de coordination par le SI."
+    },
+    {
+      "titre": "II. Les concepts clés (Key concepts)",
+      "contenu": "### Définitions\n\n- **Décision (decision)** : décider, c'est convertir de l'information en action. Le principe du management est la prise de décision à tout moment et à tous les niveaux.\n- **Hiérarchie DIKW (« DIKM » dans le cours)** : donnée → information → connaissance → sagesse, parfois représentée par une pyramide.\n  - **Donnée (data)** : résultat direct d'une mesure ; faits purs et simples, collectés par un système de surveillance ou une personne, dans une base de données. Seule, elle ne permet pas de décider de l'action à mener.\n  - **Information** : donnée structurée, à laquelle on ajoute du sens, du contexte et de la signification. Elle aide le manager à décider d'une action.\n  - **Connaissance (knowledge)** : capacité à utiliser l'information de façon stratégique pour atteindre des objectifs ; processus de réflexion fondé sur l'information analysée, les idées, les valeurs et les jugements issus des expériences. Elle permet de comparer l'information aux processus de l'organisation et à l'environnement externe.\n  - **Sagesse (wisdom)** : stade final ; capacité à choisir des objectifs avec des valeurs dans un contexte social plus large ; connaissance intégrée. Les managers seniors en sont capables (années d'expérience).\n\n  ![Hiérarchie Data, Information, Knowledge, Wisdom selon le contexte et la compréhension](/figures/fhh-p025-1.png)\n  *Figure : hiérarchie Data – Information – Knowledge – Wisdom, selon les axes Context et Understanding — source : FHH.pdf, p. 25*\n\n- **Qualité de l'information (Information Quality, IQ)** : cruciale en informatique. **GIGO (Garbage In, Garbage Out)** : si les données en entrée sont médiocres, le résultat l'est aussi.\n- **Système d'information (IS)** : ensemble organisé de méthodes, de ressources humaines et d'équipements destinés à **collecter** (*collect*), **traiter** (*process*), **mémoriser** (*memorise*) et **transmettre / diffuser** (*transmit*) l'information.\n- **Informatique (computer science)** : science du traitement rationnel de l'information, notamment par des machines électroniques ; elle désigne la dimension matérielle (infrastructure) du SI, mais ne doit pas être confondue avec lui.\n- **Technologies de l'information (information technology)** : ensemble des techniques de gestion de l'information (collecter, capturer, stocker, traiter, transmettre sous forme de données).\n\n### Points clés\n\n**A. Information et décision**\n\n- **Types de décisions (Igor Ansoff)** : *stratégiques* (direction générale, impact long terme, peu réversibles, concernent l'entreprise et son environnement) ; *tactiques* (acquisition et gestion des ressources : levée de fonds, recrutement) ; *opérationnelles* (routines quotidiennes : réapprovisionnement, problèmes clients).\n- **Théorie de la décision (Herbert Simon)**, 3 étapes : 1. **Intelligence** (collecter l'information sur l'entreprise et son environnement) ; 2. **Design** (décider des critères de la décision) ; 3. **Choix (Choice)** de la meilleure solution parmi les alternatives et contraintes.\n- **Attention** : ne pas confondre donnée et information, ni information et connaissance.\n- **Qualités de l'information** : pertinente (*relevant*), exacte (*exact*), précise (*precise*, sans place à l'interprétation), intelligible, à jour (*timeliness*), disponible (*available*). Elle peut aussi être exhaustive ou partielle, protégée ou publique. La fiabilité et la précision du traitement ne doivent pas être confondues avec la validité des résultats.\n- **Sept critères de qualité de l'information** : 1. **Coût** (ne doit pas dépasser le bénéfice ; si elle coûte 100 et ne rapporte que 10, sa valeur est négative) ; 2. **Valeur** (permet de prioriser ; les normes IAS/IFRS exigent la reconnaissance du capital immatériel comme immobilisation) ; 3. **Capitalisation** (stocker durablement) ; 4. **Validation** (une fausse information peut nuire davantage que l'absence d'information pertinente) ; 5. **Accessibilité** (une information inaccessible est inutile, voire pire que pas d'information) ; 6. **Protection** (limiter l'accès des concurrents et des employés non concernés) ; 7. **Archivage et contextualisation** (enregistrer la date et les circonstances d'acquisition).\n- L'information est la base de tous les processus de management (prévoir, organiser, coordonner, planifier, contrôler). Il y a interaction entre structure de décision et structure d'information. **Enjeu** : fournir à tous les utilisateurs une information utile à un coût acceptable.\n\n```mermaid\nflowchart TD\n    A[\"Qualité de l'information : 7 critères\"] --> B[\"1. Coût\"]\n    A --> C[\"2. Valeur\"]\n    A --> D[\"3. Capitalisation\"]\n    A --> E[\"4. Validation\"]\n    A --> F[\"5. Accessibilité\"]\n    A --> G[\"6. Protection\"]\n    A --> H[\"7. Archivage et contextualisation\"]\n```\n*Schéma : les sept critères de qualité de l'information — d'après FHH.pdf, p. 27-28*\n\n**B. La notion de système**\n\n- **Architecture d'un SI** : composants informatiques (matériel, logiciels, réseaux, bases de données, procédures techniques) ; composants humains (utilisateurs, spécialistes SI) ; données (signes et symboles issus de l'observation des faits).\n- Le SI traite aussi différents formats : texte, image, multimédia (son, vidéo).\n- Un SI est très différent d'un simple système informatique, car il inclut aussi les ressources humaines et les données. Il existe quel que soit le cadre : individuel, collectif, organisationnel ou inter-organisationnel.\n- Son coût varie souvent de **1 % à 5 % du chiffre d'affaires**. Il doit être efficace, améliorer la qualité de l'information, être utilisé, répondre aux besoins et avoir un impact réel sur la décision, donc accroître la rentabilité globale.\n\n```mermaid\nflowchart TD\n    A[\"Architecture d'un SI\"] --> B[\"Composants informatiques\"]\n    A --> C[\"Composants humains\"]\n    A --> D[\"Données\"]\n    B --> B1[\"Matériel\"]\n    B --> B2[\"Logiciels\"]\n    B --> B3[\"Réseaux\"]\n    B --> B4[\"Bases de données\"]\n    B --> B5[\"Procédures techniques\"]\n    C --> C1[\"Utilisateurs\"]\n    C --> C2[\"Spécialistes SI\"]\n```\n*Schéma : architecture d'un système d'information — d'après FHH.pdf, p. 28*\n\n**C. L'informatique (computer science)**\n\n- **Propriétés des technologies de l'information** : compression du temps ; compression de l'espace ; capacités de stockage multiples (magnétique, optique) ; flexibilité d'usage grâce à la numérisation.\n- **Composants de l'IT** : matériel (ordinateurs, périphériques, postes, serveurs) ; éléments immatériels (logiciels, bases de données) ; réseaux de communication.\n- **Infrastructure technologique : 4 composants** : matérialité (*equipment*), données, logiciels, réseau. L'**isomorphisme (isomorphism)** : les entreprises tendent à s'imiter, donc les améliorations significatives se diffusent vite ; il est important de connaître les solutions IT courantes.\n- Le cours précise que la dimension technique est peu valorisée à l'examen final ; il faut se concentrer sur la technologie en tant que **service** : plateformes technologiques, services de télécommunications, services de gestion des données, logiciels applicatifs.\n- **Grandes phases technologiques** :\n  - **Mainframe (de 1959 à aujourd'hui)** : connectés à des milliers de terminaux via des protocoles souvent **propriétaires** ; l'entreprise est liée à son fournisseur, tout changement est complexe et coûteux.\n  - **Ordinateur personnel (PC, depuis 1981)** : l'IBM PC (1981) est la première machine largement adoptée par les entreprises ; DOS puis Windows ; le **Wintel** (microprocesseur Intel + Windows) devient le standard. En 2020, environ 2 milliards de PC ; 250 millions vendus par an (90 % sous Windows), en baisse du fait des appareils mobiles (près de 4 milliards de personnes ont un smartphone et/ou une tablette).\n  - **Client-serveur (depuis 1983)** : les clients (ordinateurs) sont reliés à de puissants serveurs ; le client est le point d'entrée, le serveur traite et stocke les données partagées, sert les pages web et gère le réseau. Architectures **multi-niveaux (N-tier)** dans les grandes entreprises.\n\n    ![Architecture client-serveur : clients reliés à un serveur](/figures/fhh-p033-1.png)\n    *Figure : le client-serveur (de 1983 à aujourd'hui) — source : FHH.pdf, p. 33*\n  - **L'ère d'Internet** : le standard **TCP/IP** relie des réseaux disparates en un réseau d'entreprise où l'information circule librement dans l'organisation et entre entreprises.\n\n    ![L'ère d'Internet : réseaux locaux, mainframe et Internet interconnectés](/figures/fhh-p033-2.png)\n    *Figure : l'ère d'Internet — source : FHH.pdf, p. 33*\n  - **Le cloud (depuis 2000)** : modèle d'accès rapide à un pool partagé de ressources informatiques (ordinateurs, stockage, applications, services) via un réseau, à la demande, depuis tout appareil connecté. Forme d'informatique à la croissance la plus rapide (environ 200 milliards de dollars de dépenses en services cloud d'ici 2020).\n\n    ![Infrastructure de type cloud : matériel, logiciels et services accessibles via Internet](/figures/fhh-p034-1.png)\n    *Figure : le cloud (de 2000 à aujourd'hui) — source : FHH.pdf, p. 34*\n\n```mermaid\ntimeline\n    title Grandes phases technologiques\n    1959 : Mainframe\n    1981 : Ordinateur personnel\n    1983 : Client-serveur\n    2000 : Cloud\n```\n*Schéma : repères datés des phases technologiques (l'ère d'Internet n'est pas datée dans le cours) — d'après FHH.pdf, p. 32-34*\n\n### Exemples / formules\n\n- **Exemple de DIKW** (directeur SI, panne du mois) : *Données* = 56 interventions, 197 arrêts inopportuns, 10 intérimaires ; *Information* = très forte hausse des problèmes liée à l'arrivée des intérimaires ; *Connaissance* = le manque de formation des intérimaires a causé des erreurs répétées par non-respect des procédures.\n- **Unités de mesure** : le **bit** (binary digit) ne prend que 2 valeurs (0 ou 1) ; en théorie l'unité d'information est le **Shannon (Sh)**. Avec n bits on distingue 2^n possibilités (2 bits = 4, 3 bits = 8). **8 bits = 1 octet / Byte (B)** = 256 valeurs (2^8). Préfixes : 1 KB = 1 000 bytes ; 1 MB = 1 000 KB ; 1 GB = 1 000 MB ; 1 TB = 1 000 GB ; 1 PB = 1 000 TB ; 1 exabyte = 1 000 PB ; puis zettabyte (ZB) et yottabyte (YB).\n- **Exemple Google** : 15 GB par utilisateur × 200 millions d'utilisateurs = 3 milliards de GB = 3 exabytes."
+    }
+  ],
+  "flashcards": [
+    {
+      "question": "Qu'est-ce que l'EDP et quand est-il apparu en entreprise ?",
+      "reponse": "L'Electronic Data Processing : en 1954, General Electric utilise pour la première fois un ordinateur en entreprise pour automatiser des calculs comptables auparavant manuels. Il permet seulement de traiter les données automatiquement."
+    },
+    {
+      "question": "Comment le MIS (Management Information Systems) est-il défini à l'origine ?",
+      "reponse": "Un système intégré homme-machine (integrated human-machine system) qui fournit de l'information pour soutenir les fonctions opérationnelles, de gestion et de prise de décision dans une organisation."
+    },
+    {
+      "question": "Quelle différence entre l'approche information-driven et l'approche data-driven ?",
+      "reponse": "L'approche information-driven part des besoins d'information des managers pour construire le système ; l'approche data-driven considère que le besoin ne peut être défini à l'avance et se concentre sur la collecte, le traitement, le stockage et la diffusion des données."
+    },
+    {
+      "question": "Qu'est-ce que le paradoxe de la productivité (Solow) ?",
+      "reponse": "L'écart entre les mesures d'investissement en technologies de l'information et les mesures de production au niveau national : investir en IT n'augmente pas nécessairement la productivité. Les managers doivent donc examiner de façon critique le retour sur investissement."
+    },
+    {
+      "question": "Quels sont les trois types de décisions selon Igor Ansoff ?",
+      "reponse": "Stratégiques (direction, long terme, peu réversibles), tactiques (acquisition et gestion des ressources : levée de fonds, recrutement) et opérationnelles (routines quotidiennes : réapprovisionnement, problèmes clients)."
+    },
+    {
+      "question": "Quelles sont les trois étapes du modèle de décision d'Herbert Simon ?",
+      "reponse": "1. Intelligence (collecter l'information sur l'entreprise et son environnement) ; 2. Design (décider des critères de décision) ; 3. Choice (choix de la meilleure solution parmi les alternatives et contraintes)."
+    },
+    {
+      "question": "Quelle est la hiérarchie data – information – knowledge – wisdom ?",
+      "reponse": "Donnée : mesure brute. Information : donnée structurée, avec sens et contexte. Connaissance : capacité à utiliser l'information de façon stratégique. Sagesse : capacité à choisir des objectifs avec des valeurs dans un contexte social plus large."
+    },
+    {
+      "question": "Que signifie GIGO ?",
+      "reponse": "Garbage In, Garbage Out : si les données en entrée du traitement sont mauvaises, le résultat l'est aussi. La précision du traitement ne garantit pas la validité des résultats."
+    },
+    {
+      "question": "Quelles sont les quatre fonctions d'un système d'information ?",
+      "reponse": "Collecter (collect), traiter (process), mémoriser (memorise) et transmettre/diffuser (transmit) l'information."
+    },
+    {
+      "question": "Quels sont les quatre composants d'une infrastructure technologique ?",
+      "reponse": "La matérialité (equipment), les données, les logiciels (software) et le réseau (network)."
+    }
+  ],
+  "questions": [
+    {
+      "enonce": "En quelle année un ordinateur a-t-il été utilisé pour la première fois dans une entreprise (General Electric), et pour quel usage ?",
+      "reponses": [
+        "1944, pour des calculs militaires",
+        "1954, pour automatiser des calculs comptables",
+        "1960, pour le suivi de la production",
+        "1981, pour la gestion de la paie"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "En 1954, General Electric utilise l'EDP pour automatiser des calculs comptables, contexte adapté car il comportait de nombreuses tâches répétitives."
+    },
+    {
+      "enonce": "Qu'est-ce qui distingue le MIS de l'EDP ?",
+      "reponses": [
+        "Le MIS ne traite pas les données automatiquement",
+        "Le MIS vise à fournir aux managers l'information dont ils ont besoin pour les opérations et la décision, alors que l'EDP ne fait que traiter les données",
+        "Le MIS concerne uniquement la comptabilité",
+        "Le MIS est réservé aux États"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "Avec le MIS, on passe à une approche orientée but : fournir la bonne information à la bonne personne au bon moment, alors que l'EDP ne fait que traiter automatiquement les données."
+    },
+    {
+      "enonce": "Pourquoi l'approche information-driven est-elle jugée presque irréaliste ?",
+      "reponses": [
+        "Parce qu'elle ne s'intéresse pas à la qualité de l'information",
+        "Parce qu'elle ignore les décisions des managers",
+        "Parce qu'elle est trop coûteuse en matériel",
+        "Parce qu'il est souvent très difficile de définir un besoin d'information à l'avance, il n'est souvent reconnu qu'ex post"
+      ],
+      "indexBonneReponse": 3,
+      "explication": "Le cours explique que l'on réalise souvent le besoin d'information seulement lorsqu'un problème survient, comme dans l'exemple du crash d'avion."
+    },
+    {
+      "enonce": "Selon Robert Solow, que montre le paradoxe de la productivité ?",
+      "reponses": [
+        "L'investissement en IT augmente toujours la productivité",
+        "L'investissement en IT ne se traduit pas nécessairement par une hausse de productivité",
+        "La productivité baisse uniquement dans le secteur public",
+        "Les SI n'ont aucun coût"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "Solow constate un écart entre les mesures d'investissement en IT et les mesures de production : l'investissement n'augmente pas nécessairement la productivité."
+    },
+    {
+      "enonce": "Quelles sont, selon Herbert Simon, les trois étapes de la prise de décision ?",
+      "reponses": [
+        "Planification, exécution, contrôle",
+        "Collecte, stockage, diffusion",
+        "Stratégie, tactique, opérationnel",
+        "Intelligence, design, choix"
+      ],
+      "indexBonneReponse": 3,
+      "explication": "Le modèle de Simon comprend l'intelligence (collecte d'information), le design (critères) et le choix de la meilleure solution. Stratégie/tactique/opérationnel correspond aux types de décisions d'Ansoff."
+    },
+    {
+      "enonce": "Dans l'exemple du directeur SI, « très forte hausse des problèmes liée à l'arrivée des intérimaires » correspond à quel niveau de la hiérarchie ?",
+      "reponses": [
+        "Une donnée (data)",
+        "Une connaissance (knowledge)",
+        "Une information",
+        "De la sagesse (wisdom)"
+      ],
+      "indexBonneReponse": 2,
+      "explication": "Les chiffres bruts (56 interventions, 197 arrêts, 10 intérimaires) sont les données ; leur mise en relation donne l'information ; l'explication par le manque de formation est la connaissance."
+    },
+    {
+      "enonce": "Que résume l'acronyme GIGO ?",
+      "reponses": [
+        "Une donnée de mauvaise qualité en entrée produit un résultat de mauvaise qualité en sortie",
+        "Un traitement automatisé est toujours valide",
+        "L'information doit être stockée de façon globale",
+        "Il faut garder l'information en interne"
+      ],
+      "indexBonneReponse": 0,
+      "explication": "GIGO (Garbage In, Garbage Out) souligne que l'informatique peut traiter des informations fausses avec une précision trompeuse : fiabilité du traitement et validité des résultats sont différentes."
+    },
+    {
+      "enonce": "Quelle est la valeur d'une information qui coûte 100 et ne rapporte ou n'économise que 10 ?",
+      "reponses": [
+        "Positive, car elle est précise",
+        "Nulle, car elle est stockée",
+        "Négative, car son coût dépasse le bénéfice qu'elle apporte",
+        "Elle ne peut pas être évaluée"
+      ],
+      "indexBonneReponse": 2,
+      "explication": "Le cours indique que le coût de l'information ne doit pas dépasser le bénéfice qu'on en tire ; sinon sa valeur est négative."
+    },
+    {
+      "enonce": "Qu'est-ce qui différencie un système d'information d'un simple système informatique ?",
+      "reponses": [
+        "Le SI inclut aussi les ressources humaines et les données",
+        "Le SI exclut les logiciels",
+        "Le SI n'existe que dans les grandes entreprises",
+        "Le SI ne concerne que les réseaux"
+      ],
+      "indexBonneReponse": 0,
+      "explication": "Le cours précise qu'un SI est très différent d'un système informatique seul car il comprend aussi des ressources humaines et des données."
+    },
+    {
+      "enonce": "Combien de valeurs différentes un byte (8 bits) peut-il représenter ?",
+      "reponses": [
+        "8",
+        "64",
+        "256",
+        "1 000"
+      ],
+      "indexBonneReponse": 2,
+      "explication": "Un byte combine 8 bits et représente 2^8 = 256 valeurs différentes."
+    }
+  ]
+}

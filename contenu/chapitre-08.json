@@ -1,0 +1,169 @@
+{
+  "numero": 8,
+  "titre": "Le schéma directeur",
+  "description": "Ce chapitre présente le schéma directeur (master plan) du système d'information : son rôle pour aligner le SI sur la stratégie, sa structure (objectifs, axes, projets) et son contenu. Il l'applique ensuite au cas ELAN (fusion de trois bailleurs sociaux en « Haute-Loire Habitat »).",
+  "fiches": [
+    {
+      "titre": "I. Le contenu (The contents)",
+      "contenu": "**Compétence attendue :** comprendre les liens entre le schéma directeur (*master plan*) et la stratégie IT.\n\n### Définitions\n\n- **Schéma directeur (master plan)** : document pluriannuel, établi par la direction informatique (*IT department*) et adopté par la direction générale, qui définit la **cible** à atteindre, les **différentes phases de développement** pour y parvenir, ainsi que les **éléments budgétaires** correspondants.\n- **Planification du SI (IT planning)** : définir ce qui sera fait avant de le faire ; elle vise à définir les buts à atteindre par le développement et la mise en œuvre du SI, ainsi que les ressources matérielles et humaines nécessaires, dans un délai donné.\n- **Schéma directeur général (general master plan)** de l'organisation : fournit de façon prospective des orientations stratégiques, définit l'articulation de l'atteinte des grands objectifs dans le temps, les priorités et la visibilité sur les ambitions de l'organisation.\n- **Portefeuille de projets (project portfolio)** : ensemble des projets par lesquels le schéma directeur planifie les évolutions attendues du SI.\n\n### Points clés\n\n**Contexte**\n\n- Les projets d'une organisation s'inscrivent dans une logique d'évolution maîtrisée du SI : améliorer l'existant et introduire de nouvelles applications à forte valeur ajoutée. Les évolutions du SI répondent aux choix de stratégie d'entreprise (chaîne de valeur, conditions de présence sur un marché), avec pour conséquences possibles : meilleure prise de décision grâce à un SI stratégique, gain de parts de marché, options (diversification, internationalisation, externalisation), simple survie par alignement sur la concurrence, adaptation à l'environnement (ex. télétravail lors d'une crise sanitaire), excellence des processus.\n- Les choix sont guidés par les **bonnes pratiques (best practices)**. Exemples cités : **BYOD** (*Bring Your Own Device*), objets connectés, Big Data, blockchain, intelligence, technologies **SMAC** (Social, Mobile, Analytics, Cloud). Le cours indique que ces sujets seront résumés dans le cours 4.\n- Les changements du SI peuvent viser à modifier la stratégie (numériser les pratiques pour réduire les coûts et baisser les prix) ou constituer eux-mêmes le choix stratégique (numériser l'entreprise pour permettre le télétravail complet).\n- **Risque** : face aux nombreuses opportunités de changement, perdre de vue la vision à long terme et réagir plutôt qu'agir. Pour l'éviter, l'entreprise doit créer un schéma directeur.\n\n**A. Vue d'ensemble (overview)**\n\n- Structure traditionnelle : **objectifs** → décomposés en **axes** → soutenus par des **projets** (budgétés).\n- Exemple d'université : 3 objectifs (1. placer les TIC au cœur de la stratégie ; 2. e-learning et eCampus ; 3. sécurité de l'infrastructure et des données). L'objectif 2 comporte 5 axes (pédagogie numérique ; aide à l'insertion professionnelle ; TIC au service de la politique documentaire ; puissance de calcul ; mobilité des utilisateurs). L'axe 1 « pédagogie numérique » comporte 6 projets (systèmes d'enseignement hybrides ; production de ressources numériques ; migration vers une nouvelle plateforme pédagogique ; usage des podcasts ; visioconférence et webconférence ; politique éditoriale des ressources pédagogiques).\n- Le schéma directeur peut s'appuyer sur différents concepts liés au SI : aspects technologiques, informationnels et choix stratégiques, qui sont interdépendants. On peut parler de schéma directeur IT, du SI ou de la stratégie SI.\n\n![Le schéma directeur : informatique, systèmes d'information et stratégie SI, avec leurs composantes](/figures/fhh-p105-1.png)\n*Figure : le schéma directeur et les concepts associés au SI — source : FHH.pdf, p. 105*\n\n```mermaid\nflowchart TD\n    A[\"Schéma directeur\"] --> B[\"Objectifs\"]\n    B --> C[\"Axes\"]\n    C --> D[\"Projets budgétés\"]\n    E[\"Exemple : objectif 2 e-learning et eCampus\"] --> F[\"Axe 1 : pédagogie numérique\"]\n    F --> G[\"Projet 3 : migration vers une nouvelle plateforme pédagogique\"]\n```\n\n*Schéma : structure objectifs, axes, projets et exemple de l'université — d'après FHH.pdf, p. 104*\n\n**B. Les sections principales (the main sections)**\n\n- Le schéma directeur est le document clé qui assiste la direction des SI dans sa mission de **gouvernance du SI (IS governance)**. Il doit s'ajuster à la stratégie d'entreprise, en constante évolution, afin d'**aligner le SI sur la stratégie**.\n- **But** : définir les axes de développement du SI nécessaires à son alignement sur la stratégie et piloter les évolutions. Il formalise les évolutions, généralement sur **1 à 6 ans**, permet de définir les priorités, de lister les projets à réaliser pour atteindre les objectifs et de bâtir un calendrier de mise en œuvre.\n- Il pose deux questions : **Quels objectifs ?** (à quoi servira le SI) et **Quelles ressources ?** (comment le mettre en œuvre).\n- Il ne peut se faire sans **analyse de l'existant** : architectures organisationnelle, métier, fonctionnelle, applicative et technique, ainsi qu'une réflexion préalable sur les processus métier. La modélisation des processus permet de préciser rôles et responsabilités, d'identifier les chevauchements de tâches, de rationaliser les circuits d'information, de croiser les besoins fonctionnels et d'analyser les interactions internes et externes.\n- **Niveau stratégique** : les grandes lignes du schéma directeur SI et les investissements sont approuvés par le **comité de direction (management committee)**, qui suit l'avancement des projets. Le schéma directeur général est élaboré par un **comité de pilotage (steering committee / strategic committee)** de représentants de la direction générale ; dans les grandes structures, il peut prendre la forme d'un plan stratégique regroupant plusieurs schémas directeurs distincts, dont celui du SI.\n- **Niveau opérationnel** : des **comités fonctionnels (functional committees)** sont constitués une fois le schéma directeur SI créé ; ils font les choix concrets, mettent en œuvre les orientations du comité de direction, assurent la cohérence entre la stratégie et les besoins des unités métier, dans le respect du budget alloué.\n- Le schéma directeur doit aussi prendre en compte les besoins du réseau d'information interne et des réseaux externes reliant l'entreprise à ses parties prenantes (ex. échanges de données informatisés avec un fournisseur).\n\n```mermaid\nflowchart TD\n    A[\"Niveau stratégique\"] --> B[\"Comité de direction : approuve les grandes lignes et les investissements et suit l'avancement\"]\n    A --> C[\"Comité de pilotage : élabore le schéma directeur général\"]\n    C --> D[\"Schéma directeur du SI\"]\n    D --> E[\"Niveau opérationnel\"]\n    E --> F[\"Comités fonctionnels : choix concrets et mise en œuvre dans le budget alloué\"]\n```\n\n*Schéma : niveaux stratégique et opérationnel de gouvernance du schéma directeur — d'après FHH.pdf, p. 106*\n\n### Exemples / formules\n\n**Le schéma directeur comprend le plus souvent :**\n\n- une **feuille de route (roadmap)** : grandes étapes de transformation et risques associés (métier, organisationnels, techniques) ;\n- un **portefeuille de projets** à réaliser : priorisation, objectifs, méthodes d'évaluation ;\n- un **calendrier global** des projets ;\n- un **engagement de ressources** : formalisation des ressources matérielles et humaines nécessaires ;\n- un **plan d'action par projet** : objectifs, contraintes, périmètre, allocation des ressources, etc.\n\n**Exemples d'objectifs d'un schéma directeur SI** : réduction des coûts IT, déploiement multi-sites, création d'indicateurs de gestion, modernisation de l'infrastructure, refonte des méthodes de gouvernance du SI.\n\n```mermaid\nflowchart LR\n    A[\"Contenu du schéma directeur\"] --> B[\"Feuille de route\"]\n    A --> C[\"Portefeuille de projets\"]\n    A --> D[\"Calendrier global\"]\n    A --> E[\"Engagement de ressources\"]\n    A --> F[\"Plan d'action par projet\"]\n```\n\n*Schéma : les cinq éléments du schéma directeur — d'après FHH.pdf, p. 107*"
+    },
+    {
+      "titre": "II. La mise en œuvre du schéma directeur (Implementation of the master plan)",
+      "contenu": "Cette partie est un cas d'application : **le cas de la loi ELAN**.\n\n### Définitions\n\n- **Loi ELAN (2018)** : loi sur l'évolution du logement, de l'aménagement et du numérique. Elle a obligé les bailleurs sociaux de moins de **12 000 logements** à se regrouper avant le **01/01/2021**, soit par fusion, soit par la création d'une **Société Anonyme de Coordination (SAC)**, qui fonctionne comme une coopérative où chaque bailleur est représenté à égalité.\n- **Bailleurs sociaux** : propriétaires de l'immobilier qu'ils louent à des ménages modestes pour un loyer modéré ; contribuent à la construction, l'acquisition, la rénovation de logements collectifs, à l'installation des occupants et à la gestion locative. Ils reçoivent des subventions et aides fiscales (TVA réduite en cas de travaux, pas de taxe foncière, prêts à taux réduit de la Caisse des dépôts et consignations).\n- **Haute-Loire Habitat** : nouvelle organisation issue de la fusion, le 01/01/2021, de trois bailleurs du département de la Haute-Loire (de forme juridique **ESH**, Entreprise sociale pour l'Habitat). Avant la fusion, chacun était indépendant (gouvernance, structure juridique, comptabilité, SI). Les choix de gouvernance et d'organisation du SI restent à définir.\n- **Énoncé** : vous êtes conseiller de la direction des SI ; deux questions : (1) décrire les organisations possibles du SI de la future direction des SI ; (2) rappeler la définition d'un schéma directeur puis l'établir pour une des organisations de la question 1.\n\n### Points clés\n\n**Annexes : les trois organisations**\n\n- **HPG** : un seul site ; 8 000 logements (pas de construction neuve) ; 6 000 factures annuelles ; un directeur des SI assisté d'un technicien. Serveurs internes : IBM iSeries AS/400 en fin de vie, machines virtuelles Windows 2008 (non supportées), NAS de sauvegarde. ERP immobilier « Sivara » : très économique, évolutif de façon limitée, répond aux besoins, faible taux d'anomalies ; connexion possible avec la GED « Xpert » (Ruza) sur le même environnement AS400.\n- **Organisation 2** : deux sites ; 11 000 logements et deux constructions en cours ; 18 000 factures annuelles ; un directeur des SI assisté de deux techniciens. AS/400 de mi-vie réorganisable, mini-datacenter (Windows 2008, 2012, 2016), espace pour développer l'infrastructure. ERP « Soki » : très coûteux à acquérir et maintenir (éditeur réputé, leader), lent à évoluer, répond aux besoins, faible taux d'anomalies ; connexion à la GED « Xpert ».\n- **BH** : trois sites ; 3 000 logements et une construction en cours ; 3 000 factures annuelles ; **aucune personne en informatique (externalisé)**. SI externalisé auprès d'un prestataire sous contrat **SaaS**, accès par client léger (type Citrix). ERP « Habitat Gestion » en environnement web : adapté aux petits bailleurs, économique car tout est intégré dans un seul outil ; mises à jour obligatoires et **personnalisations des processus métier non permises**.\n\n**Correction – Question 1 : organisations possibles du SI**\n\n1. **SI fusionné (merged)** entre les trois organisations : centralisation des composants du SI sur un seul site (infrastructure, progiciels, membres de la DSI) ; il faut choisir une organisation d'accueil et interconnecter le réseau ; le projet consiste à sélectionner et consolider les solutions dans un seul SI.\n2. **SI réparti (divided)** entre les trois organisations : DSI répartie mais **un seul SI** ; infrastructures interconnectées, membres de la DSI non nécessairement regroupés ; fourniture de services partiellement fusionnée (certains outils métier regroupés, d'autres séparés, ex. serveurs d'impression).\n3. **SI indépendant** entre les trois organisations : SI séparés, car la loi ELAN permet le regroupement dans une SAC sans imposer la fusion ; chaque DSI reste indépendante ; un service complémentaire de « **group reporting** » peut être mis en place dans la SAC pour les aspects réglementaires.\n4. **SI externalisé (outsourced)** : auprès d'un prestataire externe ou d'un **CSP (centre de services partagés / shared service center)** ; libère de certaines contraintes d'investissement (via SaaS) mais impose une réorganisation profonde de la DSI avec des rôles centrés sur la « consommation de services » ; le SI reste unique donc un projet de fusion de SI est nécessaire. Un centre de services partagés peut apporter des synergies avec d'autres bailleurs nationaux ; l'externalisation permet de se libérer de l'infrastructure.\n\n```mermaid\nflowchart TD\n    A[\"Organisations possibles du SI\"] --> B[\"SI fusionné\"]\n    A --> C[\"SI réparti entre les trois organisations\"]\n    A --> D[\"SI indépendant\"]\n    A --> E[\"SI externalisé\"]\n    B --> B1[\"Composants centralisés sur un seul site\"]\n    C --> C1[\"Un seul SI, DSI répartie\"]\n    D --> D1[\"SI séparés, group reporting dans la SAC\"]\n    E --> E1[\"Prestataire externe ou centre de services partagés\"]\n```\n\n*Schéma : les quatre organisations possibles du SI de Haute-Loire Habitat — d'après FHH.pdf, p. 110*\n\n**Correction – Question 2 : le schéma directeur**\n\n- Définition : document de synthèse qui définit le SI actuel, le **SI cible** et les **transformations** à réaliser pour atteindre les objectifs ; établi par la DSI et validé par la direction générale ; il doit permettre l'**alignement** de la stratégie SI sur la stratégie de l'organisation. Il est nécessaire lorsque la DSI mène une transformation significative de son organisation ou des composants internes de son SI.\n- Le schéma directeur permet d'obtenir un ensemble de projets : il faut donc approfondir le **portefeuille de projets** et leur mise en œuvre (chapitres suivants).\n\n### Exemples / formules\n\n**Plan de transformation en 4 phases (cas d'un SI indépendant devenant un nouveau SI) :**\n\n| Phase | Durée | Situation | Objectifs | Acteurs | Livrables |\n|---|---|---|---|---|---|\n| 1 | 3 mois | SI actuel indépendant | Cadrage et lancement du projet ; choix des prestataires et fournisseurs ; validation des budgets | Les trois directeurs des SI | PAQ (Plan d'Assurance Qualité) ; présentation du projet et réunion de lancement (kick-off) ; contractualisation avec les acteurs externes |\n| 2 | 3 mois | Projet de transformation | Audit du SI actuel ; définition des besoins et fonctionnalités du nouveau SI ; contrôle de l'infrastructure ou des services | L'équipe projet | Bilan et synthèse des audits ; *Book* (libellé tel quel dans le cours) ; contractualisation pour l'acquisition de produits et services |\n| 3 | 4 mois | Projet de transformation | Modélisation (conception) du nouveau SI ; mise en place des solutions ; recette technique | L'équipe projet | Installation de la nouvelle infrastructure ; définition de la nouvelle organisation ; mise en place des solutions du nouveau SI |\n| 4 | 2 mois | Préparation de la bascule vers le nouveau SI | Recette fonctionnelle et métier ; « run à blanc » (*run a white*) du Go/NoGo de bascule ; bascule vers le nouveau SI | L'équipe projet et les utilisateurs clés | PV de recette (validation d'aptitude) ; synthèse et validation de la bascule ; scénario (*storyboard*) de bascule ; rapport de bascule (*Switchover Report*) |\n\n![Tableau du plan de transformation en 4 phases : durées, situation, objectifs, acteurs, livrables](/figures/fhh-p111-1.png)\n*Figure : plan de transformation en 4 phases — source : FHH.pdf, p. 111*\n\n```mermaid\ntimeline\n    title Plan de transformation en quatre phases\n    Phase 1 - 3 mois : Cadrage et lancement du projet : Choix des prestataires et fournisseurs : Validation des budgets\n    Phase 2 - 3 mois : Audit du SI actuel : Définition des besoins et fonctionnalités : Contrôle de l'infrastructure ou des services\n    Phase 3 - 4 mois : Modélisation du nouveau SI : Mise en place des solutions : Recette technique\n    Phase 4 - 2 mois : Recette fonctionnelle et métier : Run à blanc du Go/NoGo : Bascule vers le nouveau SI\n```\n\n*Schéma : enchaînement des quatre phases et de leurs durées — d'après FHH.pdf, p. 111*\n\n- **Acteurs** : les trois directeurs des SI (phase 1) ; l'équipe projet (phases 2 et 3) ; l'équipe projet et les utilisateurs clés (phase 4)."
+    }
+  ],
+  "flashcards": [
+    {
+      "question": "Qu'est-ce qu'un schéma directeur (master plan) ?",
+      "reponse": "Un document pluriannuel établi par la direction informatique et adopté par la direction générale, qui définit la cible à atteindre, les phases de développement pour y parvenir et les éléments budgétaires correspondants."
+    },
+    {
+      "question": "Comment le schéma directeur est-il traditionnellement structuré ?",
+      "reponse": "Autour d'objectifs, décomposés en axes, eux-mêmes soutenus par des projets budgétés."
+    },
+    {
+      "question": "Quelle est la finalité du schéma directeur du SI ?",
+      "reponse": "Définir les axes de développement du SI nécessaires à son alignement sur la stratégie de l'entreprise et piloter les évolutions, généralement sur 1 à 6 ans. Il aide la DSI dans sa mission de gouvernance du SI."
+    },
+    {
+      "question": "Quelles deux questions pose le schéma directeur ?",
+      "reponse": "Quels objectifs ? (à quoi servira le SI) et quelles ressources ? (comment le mettre en œuvre)."
+    },
+    {
+      "question": "Quels éléments comprend le plus souvent un schéma directeur ?",
+      "reponse": "Une feuille de route (roadmap), un portefeuille de projets, un calendrier global, un engagement de ressources et un plan d'action par projet."
+    },
+    {
+      "question": "Qui approuve et qui met en œuvre le schéma directeur ?",
+      "reponse": "Les grandes lignes et investissements sont approuvés par le comité de direction (niveau stratégique) ; des comités fonctionnels font les choix concrets et mettent en œuvre les orientations (niveau opérationnel)."
+    },
+    {
+      "question": "Que signifie BYOD et à quoi renvoie SMAC ?",
+      "reponse": "BYOD (Bring Your Own Device) : possibilité d'utiliser ses propres équipements. SMAC : technologies fondées sur les réseaux sociaux (Social), le mobile (Mobile), les outils d'analyse (Analytics) et le cloud."
+    },
+    {
+      "question": "Que prévoit la loi ELAN (2018) pour les bailleurs sociaux de moins de 12 000 logements ?",
+      "reponse": "Ils devaient se regrouper avant le 01/01/2021, par fusion ou par la création d'une Société Anonyme de Coordination (SAC), qui fonctionne comme une coopérative où chaque bailleur est représenté à égalité."
+    },
+    {
+      "question": "Quelles organisations du SI sont proposées dans le cas Haute-Loire Habitat ?",
+      "reponse": "Un SI fusionné, un SI réparti entre les trois organisations (un seul SI), un SI indépendant (avec un service de group reporting dans la SAC) et un SI externalisé (prestataire ou centre de services partagés)."
+    },
+    {
+      "question": "Quelles sont les 4 phases du plan de transformation proposé, et leurs durées ?",
+      "reponse": "Phase 1 : cadrage et lancement du projet, choix des prestataires et fournisseurs, validation des budgets (3 mois) ; phase 2 : audit du SI actuel, définition des besoins et fonctionnalités du nouveau SI (3 mois) ; phase 3 : modélisation (conception) du nouveau SI, mise en place des solutions et recette technique (4 mois) ; phase 4 : recette fonctionnelle et métier, Go/NoGo et bascule vers le nouveau SI (2 mois)."
+    }
+  ],
+  "questions": [
+    {
+      "enonce": "Quelle est la définition correcte du schéma directeur (master plan) ?",
+      "reponses": [
+        "Un document annuel établi par la direction générale pour fixer le budget des projets",
+        "Un document pluriannuel établi par la DSI et adopté par la direction générale, définissant la cible, les phases de développement et les éléments budgétaires",
+        "Un rapport d'audit externe sur la sécurité du SI",
+        "Un contrat de service signé avec un prestataire SaaS"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "Le cours définit le schéma directeur comme un document pluriannuel établi par la DSI et adopté par la direction générale, avec cible, phases et éléments budgétaires."
+    },
+    {
+      "enonce": "Quel est l'ordre de décomposition traditionnel d'un schéma directeur ?",
+      "reponses": [
+        "Projets → axes → objectifs",
+        "Axes → objectifs → projets",
+        "Objectifs → axes → projets",
+        "Phases → budgets → axes"
+      ],
+      "indexBonneReponse": 2,
+      "explication": "Le schéma directeur est organisé autour d'objectifs, décomposés en axes, eux-mêmes soutenus par des projets."
+    },
+    {
+      "enonce": "Sur quelle période le schéma directeur du SI formalise-t-il généralement les évolutions à réaliser ?",
+      "reponses": [
+        "De 1 à 6 ans",
+        "De 1 à 6 mois",
+        "Toujours 10 ans",
+        "Exactement 3 ans"
+      ],
+      "indexBonneReponse": 0,
+      "explication": "Le cours indique que le schéma directeur formalise les évolutions à réaliser généralement sur une période de 1 à 6 ans."
+    },
+    {
+      "enonce": "Quel élément du schéma directeur définit les grandes étapes de transformation et les risques associés (métier, organisationnels, techniques) ?",
+      "reponses": [
+        "Le plan d'action par projet",
+        "L'engagement de ressources",
+        "Le calendrier global",
+        "La feuille de route (roadmap)"
+      ],
+      "indexBonneReponse": 3,
+      "explication": "La roadmap définit les grandes étapes de transformation et les risques associés ; le plan d'action détaille chaque projet (objectifs, contraintes, périmètre, ressources)."
+    },
+    {
+      "enonce": "Quel organe approuve les grandes lignes du schéma directeur SI et les investissements ?",
+      "reponses": [
+        "Les comités fonctionnels",
+        "Le comité de direction (management committee)",
+        "Les utilisateurs clés",
+        "Le prestataire externe"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "Au niveau stratégique, le comité de direction approuve les grandes lignes et suit l'avancement ; les comités fonctionnels interviennent au niveau opérationnel."
+    },
+    {
+      "enonce": "Pourquoi une entreprise doit-elle créer un schéma directeur face aux nombreuses opportunités de changement ?",
+      "reponses": [
+        "Pour éviter de perdre de vue la vision à long terme et de réagir plutôt que d'agir",
+        "Pour supprimer toute évolution du SI",
+        "Pour remplacer la stratégie d'entreprise",
+        "Pour éviter d'utiliser les bonnes pratiques"
+      ],
+      "indexBonneReponse": 0,
+      "explication": "Le risque est de perdre de vue la vision long terme et de réagir au lieu d'agir ; le schéma directeur y répond."
+    },
+    {
+      "enonce": "Selon la loi ELAN, quelle alternative à la fusion est offerte aux bailleurs sociaux de moins de 12 000 logements ?",
+      "reponses": [
+        "La liquidation de l'organisation",
+        "La création d'une Société Anonyme de Coordination (SAC)",
+        "L'externalisation obligatoire de la gestion locative",
+        "Le passage à un statut associatif"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "La loi ELAN permet de se regrouper par fusion ou par la création d'une SAC, qui fonctionne comme une coopérative où chaque bailleur est représenté à égalité."
+    },
+    {
+      "enonce": "Dans le cas Haute-Loire Habitat, qu'implique le choix d'un SI externalisé ?",
+      "reponses": [
+        "Aucun changement pour les membres de la DSI",
+        "La multiplication des SI indépendants",
+        "Une réorganisation profonde de la DSI vers des rôles de « consommation de services », et un projet de fusion de SI car le SI reste unique",
+        "L'obligation de conserver tous les serveurs internes"
+      ],
+      "indexBonneReponse": 2,
+      "explication": "L'externalisation (prestataire ou centre de services partagés) libère des contraintes d'investissement mais demande une réorganisation de la DSI, et le SI restant unique impose un projet de fusion."
+    },
+    {
+      "enonce": "Quelle organisation du SI maintient une DSI répartie sur les trois organisations mais avec un seul SI ?",
+      "reponses": [
+        "Le SI fusionné",
+        "Le SI indépendant",
+        "Le SI externalisé",
+        "Le SI réparti (divided) entre les trois organisations"
+      ],
+      "indexBonneReponse": 3,
+      "explication": "Dans le SI réparti, les infrastructures restent interconnectées et la fourniture de services est partiellement fusionnée, avec un SI unique."
+    },
+    {
+      "enonce": "Dans le plan de transformation en 4 phases, que comprend la phase 4 (2 mois) ?",
+      "reponses": [
+        "Le cadrage et l'audit du SI actuel",
+        "Le choix des prestataires et la validation des budgets",
+        "La mise en place des solutions et la recette technique",
+        "La préparation de la bascule, le Go/NoGo et la bascule vers le nouveau SI"
+      ],
+      "indexBonneReponse": 3,
+      "explication": "La phase 4 (2 mois) porte sur la préparation de la bascule, le Go/NoGo et la bascule ; ses livrables sont la synthèse/validation, le storyboard et le rapport de bascule."
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "numero": 8,
+  "titre": "The master plan",
+  "description": "This chapter presents the master plan of the information system: its role in aligning the IS with the strategy, its structure (objectives, axes, projects) and its content. It then applies it to the ELAN law case (merger of three social landlords into \"Haute-Loire Habitat\").",
+  "fiches": [
+    {
+      "titre": "I. Contents",
+      "contenu": "**Expected competency:** understand the links between the master plan and the IT strategy.\n\n### Definitions\n\n- **Master plan**: a multi-year document, established by the IT department and adopted by general management, which defines the **target** to be achieved and the **different phases of development** to achieve this target, as well as the corresponding **budgetary elements**.\n- **IT planning**: defining what will be done before doing it; it aims to define the goals to be achieved through the development and implementation of the information system, as well as the material and human resources required to achieve these goals, within a given timeframe.\n- **General master plan** of an organisation: provides strategic directions in a prospective manner in order to generally define the articulation of the achievement of the main objectives over time, the priorities, and visibility on the organisation's ambitions.\n- **Project portfolio**: the set of projects through which the master plan plans the expected developments of the IS.\n\n### Key points\n\n**Context**\n\n- The projects that an organisation will be able to implement are part of a logic of controlled evolution of the information system: enhancing the existing system and introducing new applications with high added value. IS developments are the response to business strategy choices (value chain, conditions of presence on a market), which lead to various consequences: better decision-making thanks to a strategic information system, market share gain, options (diversification, internationalisation, outsourcing, etc.), simple survival in a context of alignment with the competition, adaptation to environmental requirements (e.g. teleworking in the context of a health crisis), excellence of processes.\n- Business choices are guided by **best practices**. Examples cited: **BYOD** (Bring Your Own Device), connected objects, Big Data, the blockchain, intelligence, the **SMAC** technologies (social networks, mobile, analysis tools, cloud). The course says these will be summarised in Course 4.\n- Changes to the information system may aim to modify the strategy (digitise practices to reduce costs and lower prices) or they may constitute the strategic choice in themselves (digitise the firm to enable full teleworking).\n- **Risk**: when faced with numerous opportunities for change, losing sight of the long-term bigger picture and reacting rather than being proactive. To avoid this, the company must create a master plan.\n\n**A. Overview**\n\n- Traditional structure: **objectives**, which are broken down into **axes**, themselves supported by **projects** (budgeted).\n- University example: 3 objectives (1. place ICT at the heart of the university's strategy; 2. e-learning and eCampus; 3. security of infrastructure and data). Objective 2 is broken down into five axes (digital pedagogy; assistance with professional integration; ICT in the service of documentary policy; computing power; user mobility). Axis 1 \"digital pedagogy\" has 6 projects (develop hybrid teaching systems; expand the production of digital resources; migrate to a new educational platform; promote the use of podcasts; develop the uses of videoconferencing and webconferencing; establish an editorial policy for educational resources).\n- The master plan can be based on the different concepts associated with the IS: technological aspects, informational aspects and the strategic choices themselves, which are interdependent. One can speak of an IT master plan, an information system master plan, or an IS strategy master plan.\n\n![The master plan: computing, information systems and IS strategy, with their components](/figures/fhh-p105-1.png)\n*Figure: the master plan and the concepts associated with the IS — source: FHH.pdf, p. 105*\n\n```mermaid\nflowchart TD\n    A[\"Master plan\"] --> B[\"Objectives\"]\n    B --> C[\"Axes\"]\n    C --> D[\"Budgeted projects\"]\n    E[\"Example: objective 2 e-learning and eCampus\"] --> F[\"Axis 1: digital pedagogy\"]\n    F --> G[\"Project 3: migrate to a new educational platform\"]\n```\n\n*Schema: structure of objectives, axes, projects and the university example — based on FHH.pdf, p. 104*\n\n**B. The main sections**\n\n- The master plan is the key document to assist the information systems department in its mission of **IS governance**. It must adjust to the constantly evolving business strategy in order to **align the information system with the strategy**.\n- **Purpose**: to define the areas of development of the information system necessary for its alignment with the company's strategy and to manage developments. It formalises the developments to be carried out, generally over a period of **1 to 6 years**; it allows priorities to be defined and the projects to be carried out to achieve the objectives to be listed; it also allows for the implementation of a schedule of implementations.\n- It asks two questions: **What are the objectives?** (what the information system will be used for) and **What resources are needed?** (how to implement the information system).\n- It cannot be carried out without an **analysis of the existing situation**: organizational, business, functional, application and technical architectures, as well as a preliminary reflection on business processes. Process modeling makes it possible to specify the roles and responsibilities of each person, to identify areas of overlap in terms of tasks, to streamline information circuits, to cross-reference functional needs and to analyze internal and external interactions.\n- **At the strategic level**: the main lines of the information system master plan and the resulting investments are approved by the **management committee**, which monitors the progress of projects. The general master plan is developed by a **steering committee (or strategic committee)** bringing together representatives of the organisation's senior management; in the case of large structures, it can be broken down into a strategic plan bringing together several separate master plans, including the information system master plan.\n- **At the operational level**: **functional committees** are set up once the information system master plan has been created; they are responsible for making the concrete choices of the master plan and implementing the guidelines decided by the management committee, while ensuring consistency between the strategy and the purpose of the needs expressed by the business units, while respecting the budget allocated to them.\n- The master plan must also take into account the requirements of the internal information network, but also the external networks that connect the company to its stakeholders (e.g., computerized data exchanges set up with a supplier).\n\n```mermaid\nflowchart TD\n    A[\"Strategic level\"] --> B[\"Management committee: approves the main lines and the investments and monitors progress\"]\n    A --> C[\"Steering committee: develops the general master plan\"]\n    C --> D[\"Information system master plan\"]\n    D --> E[\"Operational level\"]\n    E --> F[\"Functional committees: concrete choices and implementation within the allocated budget\"]\n```\n\n*Schema: strategic and operational levels of governance of the master plan — based on FHH.pdf, p. 106*\n\n### Examples / formulas\n\n**The master plan most often includes:**\n\n- a **roadmap**: the major stages of transformation and the associated risks (business, organizational and technical);\n- a **portfolio of projects** to be carried out: prioritization of projects, objectives, and evaluation methods;\n- an **overall project schedule**;\n- a **commitment of resources**: a formalization of the material and human resources necessary;\n- an **action plan per project**: objectives, constraints, scope, allocation of resources, etc.\n\n**Examples of objectives of an information system master plan**: reduction of IT costs, a multi-site deployment, creation of management indicators, modernization of the infrastructure, overhaul of the IS governance methods.\n\n```mermaid\nflowchart LR\n    A[\"Content of the master plan\"] --> B[\"Roadmap\"]\n    A --> C[\"Portfolio of projects\"]\n    A --> D[\"Overall project schedule\"]\n    A --> E[\"Commitment of resources\"]\n    A --> F[\"Action plan per project\"]\n```\n\n*Schema: the five elements of the master plan — based on FHH.pdf, p. 107*"
+    },
+    {
+      "titre": "II. Implementation of the master plan",
+      "contenu": "This part is an application case: **the ELAN law case**.\n\n### Definitions\n\n- **ELAN law (2018)**: law on the evolution of housing, planning and digital technology. It gave social landlords with fewer than **12,000 housing units** in their portfolio the obligation to regroup until **01/01/2021**, either by merging or by creating a coordination limited company (**Société Anonyme de Coordination, SAC**), which operates like a cooperative and in which each landlord is equally represented.\n- **Social landlords**: own the real estate they rent to low-income households for a moderate rent; they contribute to the construction, acquisition, and renovation of collective housing, as well as to the installation of occupants and rental management. They receive subsidies and tax assistance (reduced VAT in the event of work, no property tax, low-interest loans from the Caisse des dépôts et consignations).\n- **Haute-Loire Habitat**: new organisation created by the merger, on 01/01/2021, of three landlords in the Haute-Loire department (of the legal form **ESH**, Entreprise sociale pour l'Habitat). Before the merger, each organisation was independent in terms of governance, legal structure, accounting and information system. The choices relating to the governance and organisation of the information system remain to be defined.\n- **Statement**: you are an advisor to the information systems department; two questions: (1) describe the two possible organizations of the information system of the future information systems department; (2) recall the definition of a master plan, then establish the master plan for this transformation in one of the cases presented in the previous question.\n\n### Key points\n\n**Annexes: the three organisations**\n\n- **HPG**: a single site; 8,000 housing units (no new construction planned); 6,000 annual invoices; an information systems director assisted by an IT technician. Internally hosted servers: an end-of-life IBM iSeries AS/400, virtual machines running Windows 2008 (not supported), a NAS for backups. Real estate ERP \"Sivara\": very economical, limited in terms of evolution, meets the needs, low anomaly rate; can connect with the Electronic Document Management system \"Xpert\" (Ruza) on the same AS400 environment.\n- **Organisation 2**: two sites; 11,000 housing units and two new construction projects in progress; 18,000 annual invoices; an information systems director assisted by two IT technicians. A mid-life IBM iSeries AS/400 that can be reorganized, a mini-datacenter (Windows 2008, 2012 and 2016), space to develop infrastructure. ERP \"Soki\": very expensive to acquire and maintain (reputable supplier, leader in its sector), slow in terms of evolution, meets the needs, low anomaly rate; connects with the Electronic Document Management system \"Xpert\".\n- **BH**: three locations; 3,000 housing units and one construction project in progress; 3,000 annual invoices; **no person in the IT department (outsourced)**. The information system is outsourced to a service provider under a **SaaS** contract, with a thin client such as Citrix. ERP \"Habitat Gestion\" in a web environment: suited to small landlords, economical because it integrates all the required features into a single tool; product upgrades are required and **customizations to business processes are not permitted**.\n\n**Correction – Question 1: possible organisations of the IS**\n\n1. **A merged information system** between the three organizations: centralizing the information system's components on a single site (infrastructure, software packages, IT department members); an organization must be selected to host it and the network interconnected; the merger project involves selecting and consolidating the solutions within a single information system.\n2. **An information system divided** between the three organizations: maintaining an information systems department spread across the three organizations, but with **a single information system**; infrastructures remain interconnected, members of the IT department are not necessarily grouped together; the provision of services is partially merged (some business tools grouped together, others separate, such as print servers).\n3. **An independent information system** between the three organizations: separate information systems, since the ELAN law allows for the consolidation of organizations within a SAC and does not necessarily require a merger; each IT department remains independent; a complementary \"**group reporting**\" service can be implemented within the SAC for regulatory matters.\n4. **An outsourced information system**: to an external service provider or a **CSP (shared service center)**; it allows freedom from certain investment constraints (through SaaS) but requires a profound reorganization of the members of the IT department with new roles more focused on \"service consumption\"; the information system remains unique, so an IS merger project is necessary. A shared service center could bring synergies with other national donors; outsourcing could free the organization from the infrastructure necessary for the information system.\n\n```mermaid\nflowchart TD\n    A[\"Possible organisations of the IS\"] --> B[\"Merged IS\"]\n    A --> C[\"IS divided between the three organisations\"]\n    A --> D[\"Independent IS\"]\n    A --> E[\"Outsourced IS\"]\n    B --> B1[\"Components centralised on a single site\"]\n    C --> C1[\"A single IS, IT department spread out\"]\n    D --> D1[\"Separate ISs, group reporting within the SAC\"]\n    E --> E1[\"External service provider or shared service center\"]\n```\n\n*Schema: the four possible organisations of the Haute-Loire Habitat IS — based on FHH.pdf, p. 110*\n\n**Correction – Question 2: the master plan**\n\n- Definition: a summary document that defines the current information system, the target information system, and the transformations to be made to meet the set objectives; established by the IT department and validated by senior management; it must allow the alignment of the information system strategy with the organization's strategy. A master plan is necessary when the IT department carries out a significant transformation of its organization or the internal components of its information system.\n- The master plan allows for a set of projects to be obtained: it is therefore necessary to explore the concept of a project portfolio and the implementation of these projects in greater depth (following chapters).\n\n### Examples / formulas\n\n**Transformation plan in 4 phases (case of an independent IS becoming a new IS):**\n\n| Phase | Period | Situation | Goals | Actors | Deliverables |\n|---|---|---|---|---|---|\n| 1 | 3 months | Current IS independent | Framing and project start; choice of the service providers and suppliers; validation of budgets | The three IT Directors | PAQ (Quality Assurance Plan); presentation of the project and kick-off meeting; contracting with the external actors |\n| 2 | 3 months | Project of transformation | Audit of current IS; definition of needs and functionalities of the new IS; infrastructure control or services | The project team | Balance sheet and synthesis of audits; *Book* (wording as found in the course); contracting for the acquisition of products and services |\n| 3 | 4 months | Project of transformation | Modeling (design) of the new IS; setting up solutions; technical recipe | The project team | Installation of new infrastructure; definition of the new organization; setting up the solutions of the new IS |\n| 4 | 2 months | Preparation for the switch to the new IS | Functional and business recipe; \"run a white\" of the Go/NoGo of the switch; switch to the new IS | The project team and key users | PV of recipe (validation of aptitude); synthesis and validation of the switchover; storyboard; Switchover Report |\n\n![Table of the 4-phase transformation plan: period, situation, goals, actors, deliverables](/figures/fhh-p111-1.png)\n*Figure: 4-phase transformation plan — source: FHH.pdf, p. 111*\n\n```mermaid\ntimeline\n    title Transformation plan in four phases\n    Phase 1 - 3 months : Framing and project start : Choice of the service providers and suppliers : Validation of budgets\n    Phase 2 - 3 months : Audit of current IS : Definition of needs and functionalities : Infrastructure control or services\n    Phase 3 - 4 months : Modeling of the new IS : Setting up solutions : Technical recipe\n    Phase 4 - 2 months : Functional and business recipe : Run a white of the Go/NoGo : Switch to the new IS\n```\n\n*Schema: sequence of the four phases and their durations — based on FHH.pdf, p. 111*\n\n- **Actors**: the three IT Directors (phase 1); the project team (phases 2 and 3); the project team and key users (phase 4)."
+    }
+  ],
+  "flashcards": [
+    {
+      "question": "What is a master plan?",
+      "reponse": "A multi-year document established by the IT department and adopted by general management, which defines the target to be achieved, the phases of development to achieve it and the corresponding budgetary elements."
+    },
+    {
+      "question": "How is the master plan traditionally structured?",
+      "reponse": "Around objectives, which are broken down into axes, themselves supported by budgeted projects."
+    },
+    {
+      "question": "What is the purpose of the information system master plan?",
+      "reponse": "To define the areas of development of the information system necessary for its alignment with the company's strategy and to manage developments, generally over 1 to 6 years. It assists the IS department in its mission of IS governance."
+    },
+    {
+      "question": "What two questions does the master plan ask?",
+      "reponse": "What are the objectives? (what the information system will be used for) and what resources are needed? (how to implement it)."
+    },
+    {
+      "question": "What does a master plan most often include?",
+      "reponse": "A roadmap, a portfolio of projects, an overall project schedule, a commitment of resources and an action plan per project."
+    },
+    {
+      "question": "Who approves and who implements the master plan?",
+      "reponse": "The main lines and investments are approved by the management committee (strategic level); functional committees make the concrete choices and implement the guidelines (operational level)."
+    },
+    {
+      "question": "What does BYOD stand for and what does SMAC refer to?",
+      "reponse": "BYOD (Bring Your Own Device): the possibility for members of the organization to use their own equipment. SMAC: technologies based on social networks (SOCIAL), mobile (MOBILE), analysis tools (ANALYTICS) and the cloud."
+    },
+    {
+      "question": "What does the ELAN law (2018) provide for social landlords with fewer than 12,000 housing units?",
+      "reponse": "They had to regroup until 01/01/2021, by merging or by creating a coordination limited company (Société Anonyme de Coordination, SAC), which operates like a cooperative in which each landlord is equally represented."
+    },
+    {
+      "question": "Which IS organisations are proposed in the Haute-Loire Habitat case?",
+      "reponse": "A merged IS, an IS divided between the three organizations (a single IS), an independent IS (with a group reporting service within the SAC) and an outsourced IS (service provider or shared service center)."
+    },
+    {
+      "question": "What are the 4 phases of the proposed transformation plan, and how long are they?",
+      "reponse": "Phase 1: framing and project start, choice of the service providers and suppliers, validation of budgets (3 months); phase 2: audit of the current IS, definition of the needs and functionalities of the new IS (3 months); phase 3: modeling (design) of the new IS, setting up the solutions and technical recipe (4 months); phase 4: functional and business recipe, Go/NoGo and switch to the new IS (2 months)."
+    }
+  ],
+  "questions": [
+    {
+      "enonce": "What is the correct definition of the master plan?",
+      "reponses": [
+        "An annual document established by general management to set the budget of projects",
+        "A multi-year document established by the IT department and adopted by general management, defining the target, the phases of development and the budgetary elements",
+        "An external audit report on IS security",
+        "A service contract signed with a SaaS provider"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "The course defines the master plan as a multi-year document established by the IT department and adopted by general management, with target, phases and budgetary elements."
+    },
+    {
+      "enonce": "What is the traditional order of decomposition of a master plan?",
+      "reponses": [
+        "Projects → axes → objectives",
+        "Axes → objectives → projects",
+        "Objectives → axes → projects",
+        "Phases → budgets → axes"
+      ],
+      "indexBonneReponse": 2,
+      "explication": "The master plan is organized around objectives, which are broken down into axes, themselves supported by projects."
+    },
+    {
+      "enonce": "Over what period does the IS master plan generally formalise the developments to be carried out?",
+      "reponses": [
+        "From 1 to 6 years",
+        "From 1 to 6 months",
+        "Always 10 years",
+        "Exactly 3 years"
+      ],
+      "indexBonneReponse": 0,
+      "explication": "The course states that the master plan formalizes the developments to be carried out, generally over a period of 1 to 6 years."
+    },
+    {
+      "enonce": "Which element of the master plan defines the major stages of transformation and the associated risks (business, organizational, technical)?",
+      "reponses": [
+        "The action plan per project",
+        "The commitment of resources",
+        "The overall project schedule",
+        "The roadmap"
+      ],
+      "indexBonneReponse": 3,
+      "explication": "The roadmap defines the major stages of transformation and the associated risks; the action plan covers in detail each project (objectives, constraints, scope, allocation of resources)."
+    },
+    {
+      "enonce": "Which body approves the main lines of the IS master plan and the investments?",
+      "reponses": [
+        "The functional committees",
+        "The management committee",
+        "The key users",
+        "The external service provider"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "At the strategic level, the management committee approves the main lines and monitors progress; the functional committees act at the operational level."
+    },
+    {
+      "enonce": "Why must a company create a master plan when faced with numerous opportunities for change?",
+      "reponses": [
+        "To avoid losing sight of the long-term bigger picture and reacting rather than being proactive",
+        "To eliminate any evolution of the IS",
+        "To replace the business strategy",
+        "To avoid using best practices"
+      ],
+      "indexBonneReponse": 0,
+      "explication": "The risk is losing sight of the long-term bigger picture and reacting instead of acting; the master plan addresses this."
+    },
+    {
+      "enonce": "Under the ELAN law, what alternative to merging is offered to social landlords with fewer than 12,000 housing units?",
+      "reponses": [
+        "Liquidation of the organisation",
+        "Creation of a coordination limited company (SAC)",
+        "Mandatory outsourcing of rental management",
+        "Switching to an association status"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "The ELAN law allows regrouping by merging or by creating a SAC, which operates like a cooperative in which each landlord is equally represented."
+    },
+    {
+      "enonce": "In the Haute-Loire Habitat case, what does the choice of an outsourced IS imply?",
+      "reponses": [
+        "No change for the members of the IT department",
+        "The multiplication of independent ISs",
+        "A profound reorganization of the IT department towards \"service consumption\" roles, and an IS merger project because the IS remains unique",
+        "The obligation to keep all internal servers"
+      ],
+      "indexBonneReponse": 2,
+      "explication": "Outsourcing (service provider or shared service center) frees the organization from investment constraints but requires a reorganization of the IT department, and since the IS remains unique, an IS merger project is necessary."
+    },
+    {
+      "enonce": "Which IS organisation keeps an IT department spread across the three organisations but with a single information system?",
+      "reponses": [
+        "The merged IS",
+        "The independent IS",
+        "The outsourced IS",
+        "The IS divided between the three organisations"
+      ],
+      "indexBonneReponse": 3,
+      "explication": "In the divided IS, infrastructures remain interconnected and the provision of services is partially merged, with a single information system."
+    },
+    {
+      "enonce": "In the 4-phase transformation plan, what does phase 4 (2 months) include?",
+      "reponses": [
+        "Framing and audit of the current IS",
+        "Choice of service providers and validation of budgets",
+        "Setting up the solutions and the technical recipe",
+        "Preparation of the switch, the Go/NoGo and the switch to the new IS"
+      ],
+      "indexBonneReponse": 3,
+      "explication": "Phase 4 (2 months) covers the preparation of the switch, the Go/NoGo and the switch; its deliverables are the synthesis and validation, the storyboard and the Switchover Report."
+    }
+  ]
+}

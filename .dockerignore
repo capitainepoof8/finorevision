@@ -1,0 +1,11 @@
+node_modules
+.nuxt
+.output
+.data
+.multipleview
+.git
+*.pdf
+*.zip
+sources
+.env
+.env.*

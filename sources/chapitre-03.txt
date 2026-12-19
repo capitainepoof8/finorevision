@@ -1,0 +1,608 @@
+=== PAGE 49 ===
+49
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+ chapter
+ 3.  Processes
+Expected competencies
+Participate in the creation of an organisation's application mapping.
+In the Management of Information System class, the process appears to be an essential 
+notion.
+ I. The concept of process
+ A.  DEFINITION
+A process is defined as a set of actions or steps taken in order to achieve a particular end.
+A process uses different inputs or resources:
+ ∙ material resources;
+ ∙ human resources;
+ ∙ informational resources.
+A process ends with a product or service intended for a customer or a user. The process is 
+replicable and therefore constitutes the basis on which an organisation, company, adminis-
+tration, or any other actor can exist and create value.
+In practice, many processes can be linked to each other in organisations. The inputs may 
+come from an internal or the upstream process, while the outputs may be external or a 
+downstream process.
+A process-based approach is about carrying out complementary activities in order to satisfy 
+users. It seems obvious, but it is not! This perspective does not reflect how most companies 
+work. Companies are usually organised around functions dedicated to specific tasks. It is 
+called a hierarchical-functional organisational structure.
+ 
+Sale AccountingProductionProcurement
+CEO
+
+=== PAGE 50 ===
+50 51
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+ ∙ The Procurement function is in charge of purchasing materials and other consumables.
+ ∙ The Production function is responsible for manufacturing goods or creating services for sales.
+ ∙ The Sales function is responsible for customer relations and marketing.
+ ∙ The Administration function is responsible for the overall management.
+Thus, for a single sale to a customer, different functions could be involved in a functional 
+order, transversal, or even more complicated way. Since the current trend is towards just-
+in-time production, which means after a specific order is made and not in advance, the 
+company must be fast and keep the quality high. The company must execute their processes 
+correctly to ensure client satisfaction.
+Example
+Illustration of a transversal process
+The functions of the company
+Customer 
+Service
+Sales 
+Department
+Finance 
+Department
+Procurement 
+Department
+Production 
+Department
+Delivery 
+Service
+The steps of a personalised customer order
+Taking 
+the order
+Submit 
+a quote
+Solvency 
+check
+Purchase of 
+the required 
+materials
+Making 
+the offer
+Deliver to 
+the customer
+The process is a step-by-step set of activities that aim to achieve the desired result using 
+available resources.
+ B.  CLASSIFICATION OF PROCESSES
+There are many processes in companies. They can be grouped into different categories. There 
+are three basic categories.
+∙
+1. Business processes
+Business processes correspond to the company's core competency and how these processes 
+contribute to achieving it. They are linked to customer needs and satisfaction.
+The business dimension is also linked to the context in which the process has to be thought. 
+This dimension is a priority since it is the one that is likely to enable the company to create 
+value in relation to its competitors. For example, an online retailer could shape three busi -
+ness processes:
+ ∙ carry out the customer order;
+ ∙ stocking products in shops;
+ ∙ and deliver the order.
+In the end, there are not many business processes type, and they are quite similar from one 
+company to another. During the final test, the candidate must demonstrate a good under -
+standing of business processes. It is helpful to understand the context in which the organi-
+sation is, and the analyses should be conducted accordingly.
+
+=== PAGE 51 ===
+51
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+∙
+2. Supporting processes
+Supporting is the set of processes that provide resources to other processes. And in particu-
+lar, to business processes.
+They transcribe an internal activity, generally transversal, which ensures the smooth run -
+ning of the company. The support processes do not create value that can be directly per -
+ceived by the customer. However, they contribute to the success of business processes by 
+providing the means to run the company, and they are vital. They relate to human resources, 
+infrastructure, the working environment, and the provision of information.
+Some examples of supporting processes are:
+ ∙ provision of resources (especially, financial);
+ ∙ human resources management: training, recruitment, etc.;
+ ∙ management, maintenance of infrastructure;
+ ∙ and management of the working environment.
+∙
+3. Control processes
+Control processes (also called management processes) concern the company's managers 
+and the system in which they lead the organisation towards its strategic goals. Managers can 
+check the consistency of the decisions made compared to the pursued objectives and the 
+future. The result of this process is a decision. The primary resource is information. We find 
+the elements described in Chapter 1.
+This diagram shows the interactions between these three kinds of processes:
+ 
+Need Activity 1 Activity 2 Activity… Results
+ C. THE LINK BETWEEN PROCESS 
+AND INFORMATION SYSTEM
+The role of processes in the company has become essential. And in this context, the role 
+of the information system is also crucial: it is thanks to the information system that an 
+organisation manages to carry out processes. Indeed, a process is a sequence of activities 
+carried out by different people. A process, therefore, requires coordination to avoid delays 
+and errors. This coordination is only possible with information flow!
+It is the information system that helps people coordinate prior to any process.
+In addition, as a means of traceability and proof, the information system helps to follow the 
+progress of a physical process. Information, therefore, plays a crucial role:
+ ∙ it triggers the process or its components;
+ ∙ it allows for control of the process;
+ ∙ it is often the result provided by the process.
+
+=== PAGE 52 ===
+52 53
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+Studying information processing processes is similar to the study of physical processes, and 
+it supports our understanding of the production system. Information system methodologies 
+also help to design or map the production cycles and processes.
+These links between functions and activities will lead to a fundamental relationship between 
+data and processing: during these processes, data has to be processed. These treatments, 
+which will constitute the processes themselves, are based on database manipulation and is 
+only available to administrators.
+In any processing, it is crucial to define which rights to provide to individuals on the data 
+processing. There are four fundamental rights in this respect:
+ ∙ the right to question;
+ ∙ the right to create records;
+ ∙ the right to update;
+ ∙ the right to delete.
+ II. Reminders on process modelling
+Modelling is a vital stage in the process definition. During improvement phases, it helps to 
+figure out the actual world and activities in an organisation.
+ A.  THE RESULT EVENT APPROACH WITH MERISE
+The modelling of processes can be based on different approaches and different IS designs. 
+Following the course UE 118 Management Information Systems, we remind what the 
+Merise method is through the enriched treatments. This model, known as conceptual, aims 
+to show WHAT the process is through its different activities. Its modelling is based on three 
+fundamental notions.
+∙
+1. The basic concepts
+The modelling method, used to represent the dynamics of the information system, is based 
+on three concepts: the event, the synchronisation, and the operation, which can contain 
+emission rules and aims to provide results.
+a. The event modelling
+An event is a change agent or stimulus that has consequences linked to the information 
+systems.
+An event can be external: it comes from the outside world. It is an event because the 
+company set up some rules to treat the event. A complaint is an external event if there is 
+an organised procedure for dealing with customer complaints. If not, actors improvise using 
+associated personal feelings.
+An event can also be internal. It means that the stimulus is generated either within the pro-
+cess itself or the functional area.
+
+=== PAGE 53 ===
+53
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+An event can be temporal. In this case, it has a specific deadline (the end of the year, for 
+example) or recurrent ones (the end of each month), to which a reaction from the organisa-
+tion is associated.
+Temporal events result from:
+ ∙ the company's choice: "A reminder notification is issued at the end of a 30-days period". The company must have genuine reasons to generate a notification after 30 days of the 
+trial period. The "30 days" is a contingent value of how the company's administration 
+work. The conceptual event will be the end of the deadline;
+ ∙ the law: the choice of year-end for a balance sheet is a decision made by regulators. If this date is the 31st of December, the company does not want to violate the law. It has no 
+choice except to respect this deadline.
+The set of properties that characterise the event is named a message.
+The event creates a pattern of steps to follow. It carries information that may be managed by 
+the database system or may result in data disclosure internally or externally.
+Example
+Events
+ ∙ Externals: ‒ the sales department receives a new order,
+ ‒ booking a room in a hotel;
+ ∙ Internals: ‒ create a delivery note,
+ ‒ balance settlement notice;
+ ∙ Temporal: ‒ at the end of the day,
+ ‒ at the end of the month,
+ ‒ deadline.
+Design used
+ 
+orOrder Order
+b. Synchronisation
+In some cases, several events may be necessary to generate an action. It is crucial to syn -
+chronise events. Thanks to the concept of synchronisation.
+Synchronisation is the continual process of keeping a record type identical between two 
+or more systems. It assures congruence between each source of data and its different end -
+points. The events must check activation rules to trigger an operation.
+These activation rules are logical statements made of AND and OR.
+=== PAGE 54 ===
+54 55
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+The design is as follows:
+ 
+Order
+accepted
+AND
+Supplier
+delay
+Conﬁrmation
+Order
+confirmation
+Always
+c. The operation
+An operation is a set of actions performed by the information system in response to an event 
+or a triggered event.
+This set of actions is continuous, i.e. it should not expect new events or show in-between 
+results. The operation is a set of autonomous tasks. The consequence of an operation is to 
+provide results which can become events for new operations.
+An operation produces one or more internal events or results as output. Events only appear 
+upon conditions called emission rules. It justifies the conditions for producing these events.
+This operation is identified by a name. The figure below illustrates an operation:
+ 
+Event a
+Event b Event c
+Operation Name
+Rule 1 Rule 2
+Trigger event
+Operatioin
+Emiision rule
+Resulting events
+=== PAGE 55 ===
+55
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+APPLICATION  Noo1 
+In a university, the following business rules are applied to manage student equivalences:
+ ∙ management rule 1: all student applicants must be screened for eligibility;
+ ∙ management rule 2: the jury can only take place after an assessment by a professor acting as a reviewer;
+ ∙ management rule 3: at the end of the jury, equivalence is accepted or rejected;
+ ∙ business rule 4: the equivalence jury meets the 1st Monday of the month.
+ 
+Request for
+an equivalence
+Screening
+Equivalence Jury
+AND
+OK OK
+Equivalence 
+accepted
+Date:
+1st Monday
+of month
+Equivalence 
+rejected
+Reject
+RejectAccept
+Awaiting
+file
+Check 
+the file
+Reviewer 
+assignment
+Emission rule 
+of the resulting events Emission ruleof the resulting events
+Resulting event 
+for external use Resulting event 
+for external use
+Resulting event 
+for external use
+Resulting event 
+for internal use
+External event
+External event
+Operation
+Operation
+No line
+Synchronisation 
+to start operation
+CTM (conceptual treatment model)
+=== PAGE 56 ===
+56 57
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+ B.  UML NOTATION
+The UML offers 13 different standardised diagrams. Some of them are more specific to pro-
+cess modelling.
+∙
+1. Use case diagrams
+A use case diagram is a specific way of using a system.
+UML design follows specific modelling: the title of the diagram must appear on the top. It 
+isolates the system from the external world.
+ 
+ATM
+Example of a system representation
+Users or actors are represented outside the frame. There are two ways to represent actors: 
+with little man symbols with names underneath or rectangles with the actor stereotype and 
+name underneath.
+ 
+Actor name Client
+CEO
+“actor”
+M Someone
+Actor role
+“actor”
+Actor Nameor
+Representation of an actor in different ways
+Use cases can be represented in two ways:
+ ∙ ellipses: ellipses represent actions within a system. They usually have text describing the action they represent inside or above them. It can also contain role status as well as other 
+attributes. Use Case diagram ellipses shapes;
+ 
+“stereotype”
+Activity name
+Series of attributes.
+Can be empty
+Register
+Ellipse representation of a use case and an example
+
+=== PAGE 57 ===
+57
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+ ∙ squares: it has two parts. The upper part contains the name of the case with a small node. The bottom part, which is optional, is used to contain attributes.
+ 
+Activity name
+Attributes
+Register
+Rectangular representation of a use case and an example
+Let's put all these elements together. Consider the example of a student who registers for a 
+course. He has to fill in the registration form, pay the tuition fees, study, and attend exams. 
+Here is the result of the use case diagram:
+ 
+Enrol
+Pay the fees
+Study
+Exams
+Course
+Student
+Simple use case diagram
+There is no specific order to follow.
+In order to clarify the use case diagram, UML allows relationship establishments between 
+cases. There are two types of relationships: stereotypical dependency and generalisation/
+specialisation.
+In the first type, the stereotype defines the meaning of a model element. The two primary 
+stereotypes used are:
+ ∙ inclusion: case X is included in case Y if the behaviour described by case X is included in the behaviour of case Y. This dependency is symbolised by the stereotype include above 
+a dotted arrow. For example, driving a car includes having a licence and, therefore, being 
+of age. Inclusions also offer the possibility of breaking down a complex case into simpler 
+sub-cases;
+ ∙ extension: if the behaviour of X can be extended by the behaviour of Y, A is said to extend to B. An extension is often conditional and represented by a note.
+=== PAGE 58 ===
+58 59
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+ 
+Get your license
+Get behind the wheel
+Majority
+Start
+Direct
+Stop
+Driving a vehicle
+Driver
+« include »
+Inclusion relationships between use cases
+ 
+Remove his/her order
+Verify Identity
+Check delivery
+Withdrawing an order
+Customer
+« include »
+« include »
+Relationship between cases: complex decomposition
+∙
+2. The interaction diagrams
+A use case diagram is applied to map out how actors interact in a system. It provides a func-
+tional and external view of how the system works. A class diagram describes the core of this 
+system by modelling the classes and relationships. In both cases, it offers a static and struc-
+tured vision of a system.
+An interaction diagram bridges the gap between the activity and class diagram approaches. 
+It maps how instances within a system interact to achieve specific functionality.
+There are multiple and various types of interactions. We need a rich language to express 
+them. For this aim, the UML developed several diagrams. For instance, there is the sequence 
+diagram, the communication diagram, and the timing diagram. Three components allow the 
+modelling of the dynamics system.
+=== PAGE 59 ===
+59
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+a. Interactions
+A use case diagram illustrates interactions between external actors with the main functions 
+of a system, but these interactions are not limited to actors. In a particular system, objects 
+also interact with each other when information is shared.
+Participants, who are interacting, are represented by a lifeline.
+Modelling interactions with UML results in two primary diagrams, the sequence diagram 
+and the communication diagram. The same interaction can be modelled by either one or the 
+other.
+A timing diagram is for systems that are constrained by time. Time plays a vital role in this. 
+In this case, we speak of a real-time system. It is the case, for example, of an entrance badge 
+reader. The door must be opened, almost, as soon as the badge is presented to the appropri-
+ate reader.
+Both diagrams map interactions between lifelines. A sequence diagram offers a more tem -
+poral view and focuses attention on the occurrence time of events causing changes in the 
+modelled condition of the lifelines. A communication diagram maps lifelines with special 
+shapes.
+An interaction diagram, whether sequence or communication, is represented by a rectangle 
+with a pentagon in its upper left-hand with the text sine die (sd) in the case of a sequence 
+diagram or com in the case of a communication diagram. In either case, it is followed by the 
+name of the interaction, which is being modelled.
+The list of lifelines in the modelled interaction can eventually follow the name of this 
+interaction. On the other hand, attributes can be mentioned near the top of the rectangle 
+containing the diagram. In this case, the syntax of these attributes is identical to the attri-
+butes in a class.
+Lifelines are represented by a rectangle at the top with a vertical dotted line at the bottom. 
+The upper rectangle contains an ID.
+An interaction diagram starts from the top and ends at the bottom.
+=== PAGE 60 ===
+60 61
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+b. Work sequence diagram
+ 
+sd Cash withdrawal lifeline: client: ATM: Bank
+Customer
+introduce card
+Time
+EnterPin (pin)
+DeliverCash
+TakeCash
+WithdrawCard
+EnterPin
+BankAgree
+:ATM
+DisplayScreenEnterPin
+:Bank
+pin : full (readvalue 1000 < pin < 9999
+Interaction attribute constrain the value of the attribute
+Swimlane
+Starting Execution
+Event
+Task operation
+Response message
+Sequence diagram of a cash withdrawal from an ATM
+Apart from the response message, UML can differentiate two types of messages: synchro -
+nous and asynchronous. The former corresponds to the case where the sender is blocked 
+until it has the response, but not the latter.
+Synchronous and asynchronous messages have the same shape in the diagram. However, as 
+represented below, for the synchronous messages, the arrow is closed. And for the asynchro-
+nous message, it is open.
+Synchronous and asynchronous message
+An unexpected or abnormal interruption is symbolised by a cross at one end.
+Unexpected interruption
+ 
+c. Communication diagram
+While a sequence diagram illustrates temporal sequencing, with time flowing from top 
+to bottom, it does not show the spatial organisation of the participants in the modelled 
+interaction.
+=== PAGE 61 ===
+61
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+A communication diagram shows the relationships between the lifelines that communicate 
+with each other. It represents interactions from a spatial perspective. This type of diagram is 
+generally used in a use case or in a specific operation description.
+ 
+theDriver: AutomaticDriver theCar: car
+theEngine: Engine
+start
+turn on
+ComDrive
+Communication diagram of an automatic line
+∙
+3. The activity diagrams
+They allow the modelling of sequential processes. They are similar to object-oriented pro -
+gramming languages. While they are well suited to the detailed specification of these pro -
+cesses in the implementation phase, they are also helpful for the informal description of 
+high-level action sequences, particularly for the detailed description of use cases.
+Models are primarily used to express how a system works by providing an abstract view of 
+its behaviour. However, UML 2 is not limited to a simple informal description. It is intended 
+to offer an in-depth description of a particular system, which eventually has to be executed. 
+It is directly in line with the Model Driven Architecture or MDA developed by the Object 
+Management Group (OMG), which aims, among other things, to focus the development of 
+systems on their model.
+Finally, the aim is to provide a specification language that is detailed enough to allow us to 
+remove programming languages. In the future, developers will be able to use only UML to 
+develop systems without ever having to use programming languages.
+If activity models allow mapping, many elements close to programming, such as procedure 
+calls or processing, it also allow the modelling of the control flows. And it is only from this 
+point of view that we will discuss activity models.
+a. Control flow
+Within an activity diagram centred on control flows, there are two primary elements:
+ ∙ activities, represented by a rounded rectangle describe an activity. In the rectangle, there is a textual description of the basic actions performed by the activity or the name, and 
+that is if the level of specification is not needed. A control flow remains in the activity 
+until processing is complete. You can associate local variables with an activity and also 
+manipulate all variables, local or not, accessible from the context of an activity. Activities 
+can be nested hierarchically within each other. And it is referred to as a composite activity;
+ ∙ transitions, represented by solid arrows, connect activities to each other. An activity is triggered as soon as the source activity is completed, and the transitions determine the 
+next activity to be triggered. Unlike activities, transitions are crossed atomically with no 
+discernible duration.
+=== PAGE 62 ===
+62 63
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+ 
+[change]
+[validate]
+Make a quote
+Check Availability
+To invoice
+Prepare the order
+Pricing
+[cancel]
+Make an order
+Validate
+Client Accounting Store
+Quote
+Initial status
+Swimlane
+Under-activity
+Composite foam
+Transition
+Guards
+Fork
+Final status
+Activity
+Extract from an activity diagram centred on control flows
+b. Conditional control structure
+A natural way to express conditions is to use transitions with a guard. Such transitions only 
+occur if the associated guard evaluates to "true". A guard can be perceived as a test, which 
+can involve the variables accessible from the context of the activity.
+A guard can be added to any transition in an activity diagram. It is noted in square brackets. 
+If several transitions are simultaneously passable, the choice of the selected transition is 
+indeterminate. It is, therefore, preferable to ensure that only one transition at a time is tra-
+versable. Finally, it is also possible to use a [else] clause in a guard. It will only be validated if 
+and only all the other guards of the transitions having the same source are false.
+It is possible to put guards on transitions whose source is an activity. However, in order to 
+better emphasise conditional branching, a junction point symbolised by a diamond can be 
+used. Such a junction point expresses a control flow switch. It can have several transitions 
+in and out. These are so-called "control" states where the control flow does not linger. The 
+crossing of a transition between two activities is atomic, even when crossing junction points.
+ 
+Insert pin
+Check pin
+disconnect
+Wrong pin & attempts < 4
+[else]
+[Pin correct]
+Extract from an activity diagram with control flow
+=== PAGE 63 ===
+63
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+c. Process improvement
+Process modelling allows us to understand the content of each process and then consider 
+improvements. This improvement approach refers to process reconfiguration. The objective 
+of this reconfiguration is to improve the efficiency of these processes by looking for various 
+consequences:
+ ∙ save on the means used;
+ ∙ reduce the time needed;
+ ∙ improve quality;
+ ∙ improve customer value.
+Information system tools are proving to be invaluable in enabling this reconfiguration: 
+shared databases, digitisation, character recognition tools, expert systems, etc. The possi -
+bilities are endless.
+Accounting
+RECONFIGURATION PROCESS
+Supplier
+Goods
+Bill
+Payment
+Document
+reception
+Copy of order
+Purchase
+Reception
+Before Purchase order
+Documents processed sequentially
+by three functions 500 people
+to carry out all intermediate tasks
+Accounting 
+RECONFIGURATION PROCESS
+Supplier
+Goods
+Payment
+Database
+Reception
+Purchase Order
+125 people
+Distributed database allowing
+to remove intermediate steps 
+and a sequential paper flow
+=== PAGE 64 ===
+65

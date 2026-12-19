@@ -1,0 +1,139 @@
+{
+  "numero": 7,
+  "titre": "Urbanisation du système d'information (urbanisation of the IS)",
+  "description": "Pourquoi les systèmes d'information deviennent ingérables (spaghetti computing) et comment l'urbanisation, approche technique fondée sur la décomposition, le découplage et l'intermédiation, permet de les rendre modulaires et évolutifs.",
+  "fiches": [
+    {
+      "titre": "I. Pourquoi urbaniser ? (Why urbanise?)",
+      "contenu": "**Compétences visées :** participer à l'élaboration de la cartographie applicative d'une organisation (application mapping) ; soutenir un processus visant à rendre cohérents les systèmes d'information inter-organisationnels.\n\nToutes les entreprises disposent d'une infrastructure technologique. Pour réussir leurs projets stratégiques, elles doivent innover régulièrement. Le défi est de préserver l'infrastructure existante tout en introduisant de nouvelles applications à forte valeur ajoutée. C'est là qu'intervient l'**urbanisation**.\n\n### Définitions\n- **Spaghetti computing (spaghetti IT)** : situation où les liens entre applications sont si nombreux et dans toutes les directions qu'il devient impossible d'identifier précisément les liens entre deux applications.\n- **Macro-carte (macro-map)** : carte des systèmes et des flux, demandée par certains DSI pour représenter le SI.\n- **Liens ad hoc** : liens non planifiés, correspondant à un ensemble hétérogène de technologies, des transferts de fichiers par lots (batch) aux liaisons synchrones de type requête/réponse.\n- **Urbanisation (IS urbanisation)** : approche de re-ingénierie d'architecture du SI, qui s'appuie sur trois principes : décomposition, découplage et intermédiation.\n- **Intégration d'applications (Enterprise Application Integration, EAI)** : problème né lorsque la même information client devait être partagée entre plusieurs applications (logistique, facturation, etc.).\n\n### Points clés\n\n**A. Le spaghetti computing**\n- Dans la plupart des grandes organisations, les macro-cartes présentent les mêmes caractéristiques : beaucoup d'applications (des rectangles) et un nombre encore plus grand de liens entre elles.\n- Le problème ne vient pas du nombre de boîtes, mais du nombre de liens et de leur direction : ils forment des chaînes correspondant à une logique métier, sans contrôle central, au lieu de former des îlots de sous-systèmes fortement connectés.\n\n**Conséquences du spaghetti computing :**\n- **reprise après sinistre (disaster recovery)** : la complexité des flux de données rend la reprise difficile, d'autant plus que la logique des enchaînements de liens n'est pas représentée en dehors du planning d'exploitation ;\n- **coût d'évolution** : un changement d'application se répercute sur les liens ; plus un système est connecté, plus il faudra modifier ses interfaces avec l'extérieur ;\n- **gestion de la complexité** : la complexité des liens devient rapidement un facteur bloquant pour l'évolution, la réponse étant le plus souvent la création de nouveaux systèmes ou de nouveaux liens ;\n- **risques de ralentissements, voire de blocages** : les liens synchrones créent des couplages forts, qui rendent la gestion des performances délicate.\n\n```mermaid\nflowchart TD\n    A[\"Liens ad hoc entre applications\"] --> B[\"Couplages forts (synchrones)\"]\n    A --> C[\"Coût d'évolution élevé\"]\n    A --> D[\"Reprise après sinistre difficile\"]\n    B --> E[\"Ralentissements ou blocages\"]\n```\n*Schéma : conséquences du spaghetti computing — d'après FHH.pdf, p. 95*\n\n**B. Les causes**\n- Les organisations connaissent de grands changements (fusions et acquisitions, changements internes, processus collaboratifs), auxquels leur héritage informatique n'est pas préparé.\n- Les SI datent des grandes applications des mainframes, de la première génération client/serveur, jusqu'aux vastes domaines confiés aux ERP. On y trouve souvent de nombreuses petites applications, plus ou moins connectées, reliées par des interfaces bricolées.\n- Les données de référence redondantes et la multiplicité des objets informatiques sont courantes. Cela génère des coûts supplémentaires pour les produits IT et augmente les coûts de mise à niveau et de maintenance.\n- Les SI ont été mis en place progressivement, sans structuration ni documentation solides, en mêlant technologies, langages et architectures différents, sans compter le départ des spécialistes de l'époque.\n- L'héritage est souvent mal connu, ce qui rend difficile l'insertion d'un nouveau projet ou la prévision des conséquences d'un changement inévitable.\n- Les SI deviennent plus complexes et exigent davantage d'intégration, alors que les budgets sont fortement réduits et que les retours sur investissement doivent être justifiés. Le besoin d'une vision transversale grandit.\n- Les cycles de vie des technologies, des organisations et des stratégies s'accélèrent, ce qui crée un besoin urgent d'évolution permanente des SI : les systèmes vieillissent prématurément.\n- Il est impensable de tout arrêter, tout mettre au rebut et repartir de zéro : les anciens SI doivent être remplacés progressivement.\n\n**C. Pourquoi l'urbanisation ?**\n- L'urbanisation est souvent perçue comme une démarche stratégique, mais elle est avant tout une **approche technique** fondée sur trois principes simples : la **décomposition**, le **découplage** et l'**intermédiation**.\n- Elle répond à des objectifs classiques : flexibilité, mutualisation, maintenabilité, scalabilité (capacité d'adaptation), résilience.\n- C'est une approche d'**architecture de SI** et non d'architecture logicielle, même si elle a des conséquences sur les composants logiciels. Elle est pragmatique et facile à comprendre.\n- Elle est adaptée à l'intégration de progiciels, de logiciels hérités (legacy) et de composants hétérogènes.\n\n**D. Historique**\n- L'urbanisation est née du besoin d'intégrer des applications dans un environnement hétérogène. On est passé d'applications indépendantes, à des applications intégrées dans un environnement commun (le mainframe), puis à un calcul distribué sur des serveurs dédiés.\n- Quand le nombre d'applications augmente, le défi se déplace de la faisabilité technique vers la cohérence, le contrôle et la capacité à évoluer.\n- La phase technique de l'intégration d'applications commence à la fin des années 1980, avec l'apparition des bus de composants. La notion d'urbanisation, qui correspond à une vision systémique, apparaît à la fin des années 1990.\n- L'urbanisation est l'évolution naturelle des méthodologies de construction d'applications : elle reprend des idées développées depuis plus de 30 ans (analyse fonctionnelle, processus, formalisation des interfaces, définition des rôles, analyse des flux de données). Ce n'est pas une révolution conceptuelle, mais une maturation progressive.\n- Cette maturation a été accompagnée par des progrès technologiques, dont l'introduction de CORBA (Common Object Request Broker Architecture) ; à partir de 1998, les approches d'urbanisation se sont développées dans la plupart des grandes entreprises françaises.\n\n```mermaid\ntimeline\n    title Origines de l'urbanisation\n    Fin des années 1980 : Apparition des bus de composants\n    Fin des années 1990 : L'urbanisation devient une vision systémique\n    À partir de 1998 : Essor des approches d'urbanisation dans les grandes entreprises françaises\n```\n*Schéma : repères chronologiques de l'urbanisation — d'après FHH.pdf, p. 96-97*"
+    },
+    {
+      "titre": "II. Le processus d'urbanisation (The urbanisation process)",
+      "contenu": "**Compétence visée :** soutenir un processus visant à rendre cohérents les systèmes d'information inter-organisationnels.\n\n### Définitions\n- **Décomposition hiérarchique (hierarchical decomposition)** : découpage du SI en sous-systèmes et composants, de façon que les interactions entre composants soient limitées au profit de celles à l'intérieur de chaque composant.\n- **Modularité (modularity)** : propriété qui permet à chaque composant d'évoluer de la façon la plus indépendante et autonome possible.\n- **Processus (process)** : modèle de la séquence d'activités, représenté par un graphe dont les nœuds sont les activités et les liens les transitions.\n- **Modèle d'affaires (business model)** : langage commun du SI, qui structure tous les échanges.\n- **Intermédiation (intermediation)** : introduction d'un intermédiaire technique entre un couple client/serveur, par exemple un proxy ou un bus de communication.\n- **Point d'attache vide (empty socket)** : point auquel un composant peut être connecté ultérieurement, avec une sémantique d'interaction prédéfinie.\n\n### Points clés\n\n**A. L'objectif à atteindre : un SI urbanisé a quatre caractéristiques**\n- il est organisé autour des **processus métier** de l'entreprise ;\n- il repose sur une **décomposition hiérarchique** en sous-systèmes et composants ;\n- ses **échanges** entre sous-systèmes et composants sont **standardisés** autour d'un modèle d'affaires ;\n- il est construit sur une **architecture ouverte** pour faciliter son évolution.\n\n```mermaid\nmindmap\n  root((SI urbanisé))\n    Organisé autour des processus métier\n    Décomposition hiérarchique\n    Échanges standardisés autour d'un modèle d'affaires\n    Architecture ouverte\n```\n*Schéma : les quatre caractéristiques d'un SI urbanisé — d'après FHH.pdf, p. 97*\n\n**1. Architecture à base de composants.** La décomposition peut se faire de haut en bas (top-down), à partir de l'analyse métier, pour dériver les composants fonctionnels par une approche récursive : des macro-fonctions aux fonctions détaillées. Elle peut aussi se faire de bas en haut (bottom-up) : après avoir établi la liste des activités ou fonctions élémentaires, on part du graphe d'interactions et on identifie les îlots de forte connectivité.\n\n**2. Urbanisation autour des processus métier.** Le processus sert d'outil de modélisation pour décrire la logique d'une séquence d'activités entre plusieurs acteurs.\n\n**3. Standardisation des échanges.** Comme pour les réseaux de transport ou d'eau et d'électricité, les échanges et interfaces doivent être standardisés : la technologie d'échange et les formats échangeables doivent l'être.\n\n```mermaid\nflowchart LR\n    A[\"Réseaux de transport, d'eau et d'électricité\"] --> B[\"Échanges standardisés\"]\n    B --> C[\"Urbanisation du SI\"]\n```\n*Schéma : l'analogie avec la ville et la standardisation des échanges — d'après FHH.pdf, p. 98*\n\n**4. Architecture ouverte.** Elle propose des mécanismes simples pour apporter des modifications ou des extensions. Le premier paradigme est celui de l'interface standardisée et normalisée. Pour aller plus loin en extensibilité, on utilise l'**intermédiation** : un intermédiaire technique entre client et serveur permet de créer et de défaire des connexions dynamiquement, sans changer les composants client et serveur. Un bus de communication est une forme d'intermédiation : il découple les composants grâce à des adaptateurs et permet de modifier les connexions par simple paramétrage.\n\n**B. Vocabulaire et démarche**\n\nLa démarche est difficile et demande une approche modeste : la définition des objets et processus métier est itérative (plusieurs itérations sont nécessaires), et la phase de déploiement soulève de nombreuses difficultés techniques de performance et de validation des échanges.\n\n**Première étape : le modèle d'affaires.** Il doit :\n- se prêter naturellement à la description des activités et des processus de l'entreprise ;\n- couvrir les cas complexes ou difficiles ; il doit décrire 100 % de l'activité ;\n- évoluer avec l'activité, par exemple grâce à une hiérarchie de classes.\n\nDéfinir ce modèle permet aussi de s'accorder sur le sens des mots, un bénéfice indépendant de l'informatisation.\n\n**Deuxième étape : la cartographie (mapping).** Elle joue le rôle de définition de la cible, de mode d'emploi et d'outil de communication. Comme l'urbanisation est progressive, la cartographie décrit la situation existante, l'objectif final et les étapes de transition. On distingue quatre niveaux :\n- **cartographie métier (business mapping)** : niveau stratégique, structuration du SI par les activités métier et les processus. Les activités se décomposent en une hiérarchie, du domaine large (par exemple la gestion clients) jusqu'à l'activité la plus élémentaire (par exemple « créer un client ») ;\n- **cartographie fonctionnelle (functional mapping)** : définition hiérarchique des fonctions, les grandes fonctions étant des blocs et les fonctions détaillées des sous-blocs. Elle peut être enrichie par les flux d'échange, dont la complexité est une mesure de la qualité de la cartographie. Elle permet de mesurer l'impact des modifications fonctionnelles et d'identifier les parties d'applications réutilisables ;\n- **cartographie applicative (application mapping)** : éléments logiciels qui réalisent les fonctions, ainsi que les éléments d'infrastructure qui supportent les flux d'échange de données et de contrôle. Elle décrit les applications (données et traitements) et les messages qu'elles échangent ;\n- **cartographie physique (physical mapping)** : machines qui hébergent les applications, outils de stockage et de communication (serveurs, postes clients, systèmes d'exploitation, SGBD, réseaux).\n\n```mermaid\nflowchart TD\n    A[\"Modèle d'affaires : langage commun du SI\"] --> B[\"Cartographie : cible, mode d'emploi, communication\"]\n    B --> C[\"Cartographie métier\"]\n    B --> D[\"Cartographie fonctionnelle\"]\n    B --> E[\"Cartographie applicative\"]\n    B --> F[\"Cartographie physique\"]\n```\n*Schéma : les deux premières étapes et les quatre niveaux de cartographie — d'après FHH.pdf, p. 99-100*\n\n### Exemples / formules\n- Les quatre couches d'un SI présentées dans le chapitre : **cadre de référence** (règles d'urbanisation, standards et normes, règles de management), **systèmes d'information et organisations**, **systèmes informatiques et portefeuille applicatif**, **infrastructure technique**. Elles sont mises en relation avec la stratégie métier, l'évolution technologique, les clients, les fournisseurs et les partenaires.\n![Les quatre couches d'un système d'information](/figures/fhh-p100-1.png)\n*Figure : les quatre couches d'un système d'information — source : FHH.pdf, p. 100*\n\n**C. Ce que permet l'urbanisation**\n- fédérer les briques existantes du SI autour d'une architecture et de principes globaux, pour gagner en flexibilité et en réactivité face aux contraintes du marché ou de l'environnement ;\n- traiter rapidement et efficacement les demandes de développement critiques, grâce à une démarche allégée ;\n- concentrer les efforts de développement sur les fonctionnalités nouvelles à forte valeur ajoutée, et réutiliser la plus grande partie du système existant.\n\nUne fois l'urbanisation réalisée, le SI peut accueillir toute nouvelle structure respectant les règles de planification établies, et les changements ont un impact prévisible et maîtrisé.\n\nLe processus avance d'un SI existant vers un SI cible en étapes successives correspondant à des états stables, et vise la maîtrise des risques en introduisant des niveaux contrôlables dans les contextes très complexes. L'opération consiste à réorganiser un système dont les frontières entre blocs ne sont pas efficaces, pour le rendre modulaire et évolutif.\n\n**D. Facteurs de réussite et d'échec**\n\nFacteurs de **réussite** : l'adhésion des parties prenantes (stakeholder buy-in) ; une méthodologie comprise et partagée par tous ; des modes et supports de communication adaptés aux différents acteurs ; une structure de projet aussi durable que possible, impliquant toutes les compétences nécessaires (représentants de tous les métiers) ; la présence d'un plan qualité (QAP) précisant la gestion du projet (qui fait quoi et quand ?) et sa production (comment et quoi faire ?).\n\nFacteurs d'**échec** : mauvaise compréhension du périmètre de l'étude ; objectifs métier contradictoires ou irréalistes ; équipe projet sous-dimensionnée ; manque de disponibilité des métiers et de décideurs ; absence de sponsor ; informations collectées inexploitables ; documentation insuffisante sur la situation existante ; résistance au changement ; absence de structure de pilotage du SI ; cible irréaliste par rapport à la situation existante.\n\nEnfin, l'urbanisation structure l'évolution du SI, et le cours suivant montrera que la forme de développement la plus adaptée est la mise en œuvre de projets, qui nécessitent un **schéma directeur** (master plan), c'est-à-dire un plan pluriannuel qui découpe les grands projets selon des axes préalablement choisis."
+    }
+  ],
+  "flashcards": [
+    {
+      "question": "Qu'est-ce que le spaghetti computing (spaghetti IT) ?",
+      "reponse": "C'est une situation où les liens entre applications sont très nombreux et vont dans toutes les directions, sans contrôle central, de sorte qu'il est impossible d'identifier précisément les liens entre deux applications. Le problème vient du nombre et de la direction des liens, non du nombre de boîtes."
+    },
+    {
+      "question": "Quels sont les trois principes sur lesquels repose l'urbanisation ?",
+      "reponse": "La décomposition, le découplage et l'intermédiation. L'urbanisation est d'abord une approche technique, qui répond à des objectifs de flexibilité, de mutualisation, de maintenabilité, de scalabilité et de résilience."
+    },
+    {
+      "question": "Quelles sont les quatre caractéristiques d'un SI urbanisé ?",
+      "reponse": "Il est organisé autour des processus métier, repose sur une décomposition hiérarchique en sous-systèmes et composants, ses échanges sont standardisés autour d'un modèle d'affaires, et il est construit sur une architecture ouverte pour faciliter son évolution."
+    },
+    {
+      "question": "Qu'est-ce que l'intermédiation (intermediation) ?",
+      "reponse": "C'est l'introduction d'un intermédiaire technique entre un couple client/serveur, par exemple un proxy ou un bus de communication. Elle permet de créer ou défaire des connexions dynamiquement sans modifier les composants client et serveur."
+    },
+    {
+      "question": "Quel est le rôle du modèle d'affaires (business model) dans l'urbanisation ?",
+      "reponse": "Il constitue le langage commun du SI : il structure tous les échanges, se prête à la description des activités et processus, doit couvrir 100 % de l'activité et évoluer avec l'entreprise. Définir ce modèle permet aussi de s'accorder sur le sens des mots."
+    },
+    {
+      "question": "Quels sont les quatre niveaux de cartographie d'un SI ?",
+      "reponse": "La cartographie métier (business mapping), fonctionnelle (functional mapping), applicative (application mapping) et physique (physical mapping), qui décrivent respectivement les activités métier, les fonctions, les applications et leurs messages, et les machines et moyens de communication."
+    },
+    {
+      "question": "Quelle est la différence entre l'approche top-down et bottom-up de la décomposition ?",
+      "reponse": "En top-down, on part de l'analyse métier et on dérive les composants fonctionnels des macro-fonctions vers les fonctions détaillées. En bottom-up, on part de la liste des activités élémentaires, puis du graphe d'interactions, pour identifier les îlots de forte connectivité."
+    },
+    {
+      "question": "Quels sont les principaux facteurs de réussite d'un projet d'urbanisation ?",
+      "reponse": "L'adhésion des parties prenantes, une méthodologie comprise et partagée, une communication adaptée aux différents acteurs, une structure de projet durable impliquant toutes les compétences, et la présence d'un plan qualité (QAP) définissant la gestion et la production du projet."
+    }
+  ],
+  "questions": [
+    {
+      "enonce": "Dans une macro-carte de SI, qu'est-ce qui caractérise le « spaghetti computing » ?",
+      "reponses": [
+        "Un trop petit nombre d'applications représentées par des rectangles",
+        "Un nombre très élevé de liens qui vont dans toutes les directions",
+        "Une organisation en îlots de sous-systèmes fortement connectés",
+        "Une absence totale de flux entre les applications"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "Le texte précise que le problème n'est pas le nombre de boîtes mais le nombre de liens et leur direction, qui forment un enchevêtrement sans contrôle central."
+    },
+    {
+      "enonce": "Lequel de ces éléments n'est pas l'un des trois principes de l'urbanisation ?",
+      "reponses": [
+        "La décomposition",
+        "Le découplage",
+        "L'intermédiation",
+        "La duplication des données"
+      ],
+      "indexBonneReponse": 3,
+      "explication": "Le chapitre indique que l'urbanisation repose sur trois principes : décomposition, découplage et intermédiation."
+    },
+    {
+      "enonce": "Pourquoi les liens synchrones posent-ils problème selon le chapitre ?",
+      "reponses": [
+        "Ils ne fonctionnent qu'avec des fichiers par lots",
+        "Ils créent des couplages forts qui compliquent la gestion des performances",
+        "Ils suppriment la nécessité de documenter les interfaces",
+        "Ils empêchent toute reprise après sinistre"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "Le texte explique que les liens synchrones créent des couplages forts, ce qui rend la gestion des performances délicate car de nombreux systèmes doivent être pris en compte."
+    },
+    {
+      "enonce": "Quel est le rôle de l'intermédiation dans une architecture ouverte ?",
+      "reponses": [
+        "Remplacer le modèle d'affaires par une architecture logicielle",
+        "Introduire un intermédiaire technique qui permet de créer ou défaire des connexions sans modifier client et serveur",
+        "Fusionner tous les composants en une seule application",
+        "Supprimer les interfaces standardisées"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "L'intermédiation consiste à placer un intermédiaire technique entre un client et un serveur, ce qui permet de brancher et débrancher des composants dynamiquement."
+    },
+    {
+      "enonce": "Selon le chapitre, quel est le premier levier pour atteindre l'objectif d'un SI urbanisé ?",
+      "reponses": [
+        "Acheter de nouveaux serveurs physiques",
+        "Définir une cible métier en termes d'objets et de processus métier",
+        "Supprimer toutes les anciennes applications",
+        "Confier l'ensemble du SI à un prestataire externe"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "Le texte indique que la première étape est de définir une cible métier en termes d'objets et de processus, car le modèle d'affaires structurera tous les échanges."
+    },
+    {
+      "enonce": "Quel niveau de cartographie décrit les machines qui hébergent les applications, ainsi que les moyens de communication ?",
+      "reponses": [
+        "La cartographie métier (business mapping)",
+        "La cartographie fonctionnelle (functional mapping)",
+        "La cartographie applicative (application mapping)",
+        "La cartographie physique (physical mapping)"
+      ],
+      "indexBonneReponse": 3,
+      "explication": "La cartographie physique contient le mapping des machines, des outils de stockage et de communication, ainsi que des logiciels de base comme les systèmes d'exploitation et les SGBD."
+    },
+    {
+      "enonce": "Pourquoi le chapitre dit-il que l'urbanisation n'est pas une révolution conceptuelle ?",
+      "reponses": [
+        "Parce qu'elle reprend des idées développées depuis plus de 30 ans et représente une maturation progressive",
+        "Parce qu'elle a été inventée à la fin du XXe siècle sans antécédent",
+        "Parce qu'elle ne concerne que les grandes entreprises françaises",
+        "Parce qu'elle abandonne toutes les méthodologies existantes"
+      ],
+      "indexBonneReponse": 0,
+      "explication": "Le texte explique que l'urbanisation est l'évolution naturelle des méthodologies de construction d'applications, qui reprennent des idées développées depuis plus de 30 ans."
+    },
+    {
+      "enonce": "Lequel de ces éléments figure parmi les facteurs d'échec d'un projet d'urbanisation ?",
+      "reponses": [
+        "L'adhésion des parties prenantes",
+        "Une équipe projet suffisamment dimensionnée",
+        "L'absence de sponsor",
+        "Une méthodologie partagée par tous"
+      ],
+      "indexBonneReponse": 2,
+      "explication": "Le chapitre cite l'absence de sponsor parmi les facteurs d'échec, alors que l'adhésion des parties prenantes et une méthodologie partagée sont des facteurs de réussite."
+    }
+  ]
+}

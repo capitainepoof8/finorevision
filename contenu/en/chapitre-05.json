@@ -1,0 +1,173 @@
+{
+  "numero": 5,
+  "titre": "The information system and strategy",
+  "description": "This chapter studies the triple link between the information system (IS) and strategy: the IS provides strategic information, it can influence strategic choices, and it can itself become a competitive advantage, with the question of its sustainability and of strategic agility.",
+  "fiches": [
+    {
+      "titre": "I. The strategic information system",
+      "contenu": "### Expected competencies\n\n- Characterise the IS strategy of an organisation.\n- Implement the main steps of a planning process.\n- Contribute to the consistency between the IS and the overall strategy of the organisation.\n\nIn the final exam, topics always involve strategic thinking combining corporate strategy and its interactions with the IS.\n\n### The IS / strategy link: a triple link\n\n- **Every strategic decision requires strategic information**: the role of the IS is to provide it.\n- **The IS can influence strategic choices**: the models and knowledge from other courses must be mobilised, in particular the *Management and Control* UE.\n- **The IS can be the object of the strategic orientation** of a company: it contributes to its competitive advantage (examples in the course: Amazon's supply chain management, or a distance bank relying almost exclusively on the IS).\n\n```mermaid\nflowchart TD\n    A[\"The IS and strategy\"] --> B[\"1. The IS provides strategic information\"]\n    A --> C[\"2. The IS can influence strategic choices\"]\n    A --> D[\"3. The IS can be the object of the strategic orientation\"]\n    D --> E[\"Competitive advantage\"]\n```\n*Schema: the triple link between the IS and strategy — based on FHH.pdf, p. 76*\n\n### A. Unstructured decisions\n\nIn the **IMC (Intelligence – Modelisation – Choice)** model, Herbert Simon (1916-2001) identifies three types of decisions:\n\n- **Structured decision**: no problem either in the *intelligence* phase (understanding) or in the *modelisation* phase (designing the solution); several alternatives exist and the choice is simple (e.g. finding a room for a meeting).\n- **Semi-structured decision**: no problem in intelligence, but modelisation is more problematic because alternative solutions must be built before choosing (e.g. designing a school timetable).\n- **Unstructured decision**: problematic in all three phases (defining the problem, building alternatives, choosing). It concerns choices dealt with in depth by management:\n  - entering a market with a generic strategy of cost domination, differentiation or focus;\n  - diversifying or remaining specialised;\n  - growing internally, externally or through partnerships;\n  - remaining local or going international;\n  - integrating activities or outsourcing.\n\n**Role of the IS and of the technology infrastructure in unstructured decisions:**\n\n- it supports the *intelligence* phase by helping the decision-maker build a representation of the problem (mind maps, modelling tools);\n- it facilitates the building of alternatives thanks to simulation tools (e.g. Excel's scenario manager);\n- it rarely intervenes in the *choice*, the prerogative of the manager, which also reflects risk-taking;\n- it provides managers with relevant information, indispensable for an informed decision (internal and external dimensions).\n\n### B. The internal dimension\n\n- The strategic IS must collect internal operational information to build the most accurate representation possible of how the company works: every strategic decision must take into account strengths and weaknesses (**SWOT**: Strengths, Weaknesses, Opportunities, Threats).\n- **Vertical aggregation**: the IS must aggregate information to give managers synthetic elements reflecting the proper functioning of the whole organisation. In theory, this is what a stock market investor has when reading financial reports prepared according to IFRS standards.\n- This synthetic information makes it possible to break down turnover, costs and results according to different criteria: geographical area, type of product, type of customer, type of distribution channel, or any criterion directly used by managers.\n- Example in the course: extract from the L'Oréal financial report (quarterly turnover by division and by geographical area, with comparable and published evolution).\n\n  ![Table of quarterly turnover by division and by geographical area](/figures/fhh-p078-1.png)\n  *Figure: quarterly turnover by division and by geographical area (extract from the L'Oréal financial report) — source: FHH.pdf, p. 78*\n\n- **Horizontal aggregation**: a cross-functional approach that makes it possible to overcome the **silo mentality**, i.e. the strict compartmentalisation between the purchasing, production, sales, etc. functions. Each function keeps its information in its silo; the ability to break down information barriers is a major quality of the strategic IS.\n- This double aggregation must create value for the decision-maker:\n  - **fast enough**: accounting systems provide this information through consolidated accounts, but far too late; strategic decisions require real-time information;\n  - **without inconsistencies**: assumptions and simplifications are made at each level of aggregation, which can create inconsistencies at the next level; one then sometimes obtains compilations of hardly credible assumptions rather than a real representation of the organisation.\n\n### C. The external dimension\n\n#### 1. The challenges\n\n- To decide, managers need **internal and external** information about the company's environment (the SWOT model is a pillar of the study of strategic choices).\n- Knowing the environment is difficult: it constantly changes, signals can be weak, and sources are multiple and heterogeneous.\n- Technological advances make the task easier: almost unlimited storage capacity, robots that compile and aggregate information from the Internet (e.g. sites aggregating travel prices), automated processing tools based on artificial intelligence.\n- The web is the main source, but other sources must be followed (trade fairs, press, patents...).\n- Difficulties of monitoring: a large number of official and unofficial sources; important role of individual data (reviews, comments, social networks); varied forms (photos, text, sound, video); large volume of data; need to cross-check sources.\n- The three dimensions of difficulty, called the **three Vs**: **Volume**, **Variety**, **Velocity** of data (processing is covered in course 3, Big Data chapter).\n- The external dimension of the IS takes shape through two practices: **strategic watch / monitoring** and **economic intelligence**.\n\n#### 2. Monitoring and economic intelligence\n\n- **Strategic intelligence**: search, processing and dissemination of information likely to guide the company's strategic decisions. It is **anticipative**: it monitors the environment to foresee threats and opportunities in the short and long term.\n- It includes several types: competitive intelligence, technology monitoring, business and marketing intelligence, legal monitoring, e-reputation.\n- Its interest: it goes much further than a one-off search answering a momentary problem; it collects and analyses the most recent information from the environment.\n- Monitoring follows a procedure corresponding to a **permanent learning process** requiring adjustments: definition/redefinition of the purposes and areas of supervision, definition of useful information typologies, identification and selection of sources of information, monitoring, data treatment and analysis, validation and readjustment, sharing the monitoring findings, review and perspective.\n\n  ![Monitoring approach: competencies and steps of the process](/figures/fhh-p080-1.png)\n  *Figure: the monitoring approach (competencies to master and steps of the process) — source: FHH.pdf, p. 80*\n\n- **Economic intelligence**: a more global notion, defined as the set of collective actions of search, processing and dissemination of information useful to economic actors. It concerns the use of information, targets the company as a whole or a State within a national economic strategy, also monitors internal data and is used to make recommendations to decision-makers.\n- Strategic intelligence is **a component** of economic intelligence: the two are linked but distinct.\n\n**Levels (table in the course):**\n\n- *Tactics*: specialised or sectoral monitoring (legal, competitive, commercial, technological environment, etc.).\n- *Strategic*: strategic or global monitoring, a global approach federating the different monitoring activities of the company and integrating the strategic dimension, more decision and action-oriented.\n- *Business intelligence*: incorporates influencing and lobbying actions, involves a wide range of people in the company, develops a collective information culture, a real management style.\n\n![Monitoring levels: tactics, strategic and business intelligence](/figures/fhh-p080-2.png)\n*Figure: the monitoring levels and their actions — source: FHH.pdf, p. 80*\n\n```mermaid\nflowchart LR\n    A[\"Tactics: specialised or sectoral monitoring\"] --> B[\"Strategic: strategic or global monitoring\"]\n    B --> C[\"Business intelligence\"]\n```\n*Schema: gradation of the monitoring levels — based on FHH.pdf, p. 80*\n\nStrategic intelligence and economic intelligence place high expectations on decision-makers' strategic IS."
+    },
+    {
+      "titre": "II. The impact on strategy",
+      "contenu": "### Key points\n\n- It is useful to understand corporate strategy, because it can influence the strategic decisions made for the IS strategy.\n- In each model applied, we see how crucial a role the IS can play. Technological developments regularly shake up strategies by calling certain balances into question.\n- Candidates can draw on their knowledge from management courses.\n\n### Porter's competitive forces model\n\nPorter identifies the factors that explain the intensity of rivalry within a sector:\n\n- the threat of **new entrants**;\n- **substitutes**;\n- the bargaining power of **suppliers**;\n- the bargaining power of **buyers**;\n- the **government** (government and regulators).\n\nInformation technology (IT) can change the balance of an entire sector and, depending on the case, favour one or another of these factors.\n\n![Porter's competitive forces and the role of IT](/figures/fhh-p081-1.png)\n*Figure: Porter's competitive forces model and the possible influence of IT — source: FHH.pdf, p. 81*\n\n```mermaid\nflowchart TD\n    A[\"Rivalry among existing competitors\"]\n    B[\"New entrants\"] --> A\n    C[\"Substitutes\"] --> A\n    D[\"Suppliers\"] --> A\n    E[\"Buyers\"] --> A\n    F[\"Government and regulators\"] --> A\n    G[\"IT\"] -.-> A\n```\n*Schema: factors explaining the intensity of rivalry within a sector — based on FHH.pdf, p. 81*\n\n**Examples in the course:**\n\n- videoconferencing is a substitute for transport;\n- locking customers in with proprietary solutions increases the cost of change;\n- marketplaces offer some suppliers greater opportunities to sell;\n- via the Internet, many actors can become potential new entrants in your market.\n\n### A. Generic strategies\n\nThe IS can support the corporate strategy; generic strategies can rely on the IS and on technical infrastructures.\n\n1. **Cost domination**: the IS reduces operating costs and prices. Example: Walmart and its continuous replenishment system: point-of-sale terminals record the bar code of each item and transmit the transaction to the central computer at headquarters, which centralises store orders and, after summarising and checks, transmits them electronically to suppliers; suppliers can access Walmart's sales and inventory data via web technologies. Walmart thus avoids the high cost of managing inventory in its own warehouses and adjusts its purchases to demand. Figures in the course: overheads of 16.6% of sales at Walmart against 24.9% at Sears (on average 20% of sales in retail).\n2. **Differentiation**: the IS makes it possible to launch new products and services or to significantly change customer comfort. Examples: Google and its unique search services that are difficult to imitate (e.g. Google Maps); online banks (possibility of concluding a contract online, signature included).\n3. **Focusing**: the IS makes it possible to reach a specific market and serve it better than competitors, by analysing customers' buying habits, tastes and preferences to target advertising and marketing campaigns at ever finer market subsets. The data come from varied sources: credit card transactions, demographic data, information recorded at checkout or when connecting to websites; from smartphones, geolocation increases the volume. This phenomenon is called **Big Data**. Algorithms identify patterns and deduce rules useful for decision-making, which favours **personalised marketing**.\n4. **Making change difficult (lock-in)**: the IS strengthens links with suppliers and customers. Examples: Renault, Volkswagen Audi Group and Toyota give their suppliers direct access to the production schedule (suppliers can decide when and how to ship parts); Amazon.com tracks customer preferences and recommends products bought by other customers. Strong links increase **exit costs**, i.e. the cost of switching to a competing product, and loyalty.\n\n```mermaid\nflowchart LR\n    A[\"IS and technical infrastructures\"] --> B[\"Cost domination\"]\n    A --> C[\"Differentiation\"]\n    A --> D[\"Focusing\"]\n    A --> E[\"Making change difficult (lock-in)\"]\n```\n*Schema: the four generic strategies supported by the IS — based on FHH.pdf, p. 82-83*\n\n### B. The value chain\n\n- Porter's analysis model that allows each company to understand the factors behind its competitiveness. For each link, the IS can have a major impact.\n- IT influences each activity (in its physical and informational components) but also the way the links between activities are exploited, internally and externally. It changes cost conditions, creates new synergies and enables better coordination with customers and suppliers.\n- The diagram distinguishes **support activities** and **primary activities**. Examples in the course:\n  1. *Firm infrastructure*: office automation with messaging, a planning tool and videoconferencing to improve the productivity of the management infrastructure.\n  2. *Human resources management*: a staff allocation support system based on a database of employee skills (IT services company).\n  3. *Technology development*: computer-aided design; a small flag manufacturing company almost eliminated its competitors, with a response time to customers reduced to less than 48 hours.\n  4. *Procurement*: **EDI (Electronic Data Interchange)** with suppliers, hence savings in time and administrative costs (elimination of \"paper\").\n  5. *Inbound logistics*: automated warehouses, permanently monitored inventory, suppliers automatically alerted.\n  6. *Operations*: flexible computer-aided workshops, faster response to customers' specific requests.\n  7. *Outbound logistics*: online order-taking, at any time, recorded immediately.\n  8. *Marketing and sales*: sales forces equipped with portable terminals that can be connected (specifications, inventory, prices...).\n  9. *Services*: expert systems for fault diagnosis, sometimes remote diagnosis, for a better and cheaper service.\n- With respect to the value chain, the effect is twofold: a **direct gain** in cost or differentiation in the activity concerned, and an **indirect coordination gain** (IT makes it possible to \"recover\" the information created and communicate it where it is needed).\n\n### C. The degree of impact\n\nThe impact of the IS on strategy is twofold: the **depth of the change** generated and the **extent of the spin-offs**. Five situations, from the most local to the most global (they are found in exam topics):\n\n1. **Local operation**: automating a process to improve efficiency, speed and quality (e.g. automating the replenishment calculation on a stock alert).\n2. **Internal integration**: the process is integrated with other existing processes (e.g. the order is automatically transmitted to the supplier).\n3. **New design of management processes**: the IS generates new offerings, to proceed differently.\n4. **Redefining the business network**: the company can broaden its suppliers and customers via a marketplace.\n5. **Redefining the scope of activity**: an opportunity for diversification, such as a supermarket that markets the data acquired on the buying behaviour of its customers.\n\n```mermaid\nflowchart LR\n    A[\"1. Local operation\"] --> B[\"2. Internal integration\"]\n    B --> C[\"3. New design of management processes\"]\n    C --> D[\"4. Redefining the business network\"]\n    D --> E[\"5. Redefining the scope of activity\"]\n```\n*Schema: the five degrees of impact of the IS, from the most local to the most global — based on FHH.pdf, p. 84*"
+    },
+    {
+      "titre": "III. The IS as strategy",
+      "contenu": "### Definitions\n\n- The IS can be considered as a **lever to obtain a competitive advantage**.\n- **Competitive advantage** (definition retained, Bakos and Treacy, 1986): the advantage that a firm can obtain thanks to its ability to exert leverage on the customer, while having advantageous comparative results; the firm can thus be profitable over time.\n- **Strategic agility**: the capacity of firms that use their IS to maintain, adapt, change and develop new competencies.\n\n### A. A sustainable competitive advantage?\n\n- In some situations, the corporate strategy does not rely on the IS, but the hierarchy is **reversed**: it is the IS and its apparent dimension that becomes the competitive advantage in itself.\n- The course's diagram links competitive advantage to elements such as: comparative and interorganisational results, internal results, unique product characteristics, information search costs, buyers' bargaining power and switching costs.\n- **The advantages offered by strategic systems do not always last long enough** to ensure long-term profitability: competitors can counter-attack by copying the systems; the advantage is not sustainable. The Internet can very quickly eradicate a competitive advantage, because almost all companies know how to use this technology.\n- Traditional strategic systems benefited from being pioneers: **Sabre** (American Airlines' reservation system) and **La Redoute**'s delivery tracking system; then rival systems appeared.\n- Taken in isolation, the IS does not provide a sustainable competitive advantage: intended to be strategic, they have often become essential survival tools. They are **necessary but not sufficient**.\n\n```mermaid\nflowchart TD\n    A[\"The IS as a lever for competitive advantage\"] --> B[\"Competitors can copy the systems\"]\n    B --> C[\"Advantage not sustainable\"]\n    C --> D[\"Necessary but not sufficient\"]\n    D --> E[\"Strategic agility\"]\n```\n*Schema: sustainability of the competitive advantage provided by the IS — based on FHH.pdf, p. 85-86*\n\n#### Nicholas Carr\n\n- Carr (American author, *The Shallows*, 2010) considers that the attitude must change: access to technology is not restricted, so any competitor can access it once it has proven itself. He considers that technology infrastructures have **no impact** (they can be imitated) and that it is better to minimise the risks and weaknesses of the existing infrastructure than to aim for permanent innovation.\n- He advocates **five attitudes** towards IT:\n  - delay investments as long as possible;\n  - do not innovate, but follow;\n  - develop the ability to be second;\n  - focus priorities on reducing risks;\n  - direct investments towards core businesses (marketing, research, personnel), comparatively more wealth-generating.\n- The course notes that these recommendations tend to confuse technology infrastructures with the IS itself, but that they have a precise accuracy: investment in infrastructure must rely on a rigorous approach to quantifying gains and costs, without permanently overestimating the former or minimising the latter (a topic taken up in course 2).\n- If infrastructure cannot guarantee the sustainability of an advantage, some firms manage to reinvent themselves and keep a sustainable lead; many authors associate this with the notion of **strategic agility**.\n\n### B. Strategic agility\n\n- Strategy can be **deliberate, planned or anticipated**, but also **emergent**: in certain unforeseen circumstances, the company will or will not be able to seize the opportunity that arises, or resist the threat. The coronavirus crisis is an illustration: many firms had to react, with more or less success.\n- Developing strategic agility is one of the major contributions of IS. It takes **two forms**:\n  - **anticipating changes (proactivity)**: the importance of the IS is understood in providing strategic information, monitoring and economic intelligence;\n  - **responding as well as possible to imposed changes (responsiveness)**.\n- The use of IT resources combined with other resources enables the firm to obtain real specific competencies, which it can apply to become more efficient. The course's diagram: IT resources and other resources form the **organizational capability (coordinated resources)**, which produces the **core competency (embedded in routines)**; with the knowledge in place, this leads to **organizational performance**.\n\n```mermaid\nflowchart TD\n    A[\"IT resources\"] --> C[\"Organizational capability\"]\n    B[\"Other resources\"] --> C\n    C --> D[\"Core competency\"]\n    D --> E[\"Organizational performance\"]\n    F[\"Knowledge in place\"] --> E\n```\n*Schema: from IT resources to organizational performance — based on FHH.pdf, p. 87*\n\n### Conclusion\n\nCorporate strategies and the IS are closely linked. The managers' challenge is to organise the IS to carry out their strategic projects. The next chapter deals with strategic alignment."
+    }
+  ],
+  "flashcards": [
+    {
+      "question": "What is the triple link between the IS and strategy?",
+      "reponse": "1) Every strategic decision requires strategic information, which the IS provides; 2) the IS can influence strategic choices; 3) the IS can be the object of the strategic orientation and contribute to competitive advantage."
+    },
+    {
+      "question": "What are the three types of decisions in Herbert Simon's IMC model?",
+      "reponse": "Structured, semi-structured and unstructured decisions. The IMC model distinguishes the phases of intelligence (understanding), modelisation (designing the solution) and choice (Intelligence – Modelisation – Choice)."
+    },
+    {
+      "question": "What is the role of the IS in an unstructured decision?",
+      "reponse": "It helps build a representation of the problem (intelligence phase) and build alternatives through simulation, but rarely intervenes in the choice, the prerogative of the manager, which reflects risk-taking."
+    },
+    {
+      "question": "What are vertical aggregation and horizontal aggregation of information?",
+      "reponse": "Vertical: summarising operational information into management elements for managers. Horizontal: aggregating across functions to overcome the silo mentality between functions (purchasing, production, sales...)."
+    },
+    {
+      "question": "What are the \"three Vs\" of the difficulty of processing external information?",
+      "reponse": "Volume, Variety and Velocity of data."
+    },
+    {
+      "question": "What is the difference between strategic intelligence and economic intelligence?",
+      "reponse": "Strategic intelligence is anticipative: it monitors the environment to detect threats and opportunities. Economic intelligence is a more global notion, centred on the use of information, of which strategic intelligence is a component."
+    },
+    {
+      "question": "Which factors of Porter's competitive forces model are cited in the course?",
+      "reponse": "Threat of new entrants, substitutes, bargaining power of suppliers, bargaining power of buyers and the government (government and regulators), which explain the intensity of rivalry within a sector."
+    },
+    {
+      "question": "What are the four generic strategies supported by the IS presented in the course?",
+      "reponse": "Cost domination, differentiation, focusing and making change difficult (lock-in)."
+    },
+    {
+      "question": "What are the five situations of degree of impact of the IS on strategy, from the most local to the most global?",
+      "reponse": "1) Local operation; 2) internal integration; 3) new design of management processes; 4) redefining the business network; 5) redefining the scope of activity."
+    },
+    {
+      "question": "Why does the IS alone not provide a sustainable competitive advantage, and which notion makes it possible to maintain a lead?",
+      "reponse": "Competitors can copy strategic systems, which become \"necessary but not sufficient\". Some firms reinvent themselves thanks to strategic agility (proactivity and responsiveness)."
+    }
+  ],
+  "questions": [
+    {
+      "enonce": "According to Herbert Simon's IMC model, what is a semi-structured decision?",
+      "reponses": [
+        "A decision that is problematic in all three phases (intelligence, modelisation, choice)",
+        "A decision with no intelligence problem, but whose modelisation phase is problematic because alternatives must be built before choosing",
+        "A simple decision where the choice between several alternatives is obvious",
+        "A decision made solely by the IS without manager intervention"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "In the course, a semi-structured decision has no problem in intelligence but modelisation is problematic (e.g. designing a school timetable)."
+    },
+    {
+      "enonce": "In which phase of an unstructured decision does the IS intervene least often?",
+      "reponses": [
+        "The intelligence phase",
+        "The phase of building alternatives through simulation",
+        "The choice phase",
+        "The phase of representing the problem"
+      ],
+      "indexBonneReponse": 2,
+      "explication": "The course specifies that the IS rarely intervenes in the choice, the prerogative of the manager, which also reflects risk-taking."
+    },
+    {
+      "enonce": "Why are the consolidated accounts of an accounting system not sufficient as strategic information?",
+      "reponses": [
+        "They are too detailed by function",
+        "They contain no financial data",
+        "They provide the information far too late whereas strategic decisions require real-time information",
+        "They are only prepared for stock market investors"
+      ],
+      "indexBonneReponse": 2,
+      "explication": "The course states that accounting systems obtain information through consolidated accounts, but far too late: real-time information is needed, without inconsistencies."
+    },
+    {
+      "enonce": "What does the \"silo mentality\" that horizontal aggregation must overcome refer to?",
+      "reponses": [
+        "The strict compartmentalisation between the purchasing, production, sales, etc. functions",
+        "The vertical stacking of hierarchical levels",
+        "The storage of data in a single warehouse",
+        "The concentration of information in a single decision-maker"
+      ],
+      "indexBonneReponse": 0,
+      "explication": "The horizontal (cross-functional) approach aims to overcome the compartmentalisation between functions where each keeps its information in its silo."
+    },
+    {
+      "enonce": "Which of these elements is one of the three Vs cited for the difficulty of monitoring external information?",
+      "reponses": [
+        "Validity",
+        "Velocity",
+        "Value",
+        "Visibility"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "The course's three Vs are Volume, Variety and Velocity of data."
+    },
+    {
+      "enonce": "In the Walmart example, which type of generic strategy is supported by the continuous replenishment system?",
+      "reponses": [
+        "Differentiation",
+        "Focusing",
+        "Lock-in",
+        "Cost domination"
+      ],
+      "indexBonneReponse": 3,
+      "explication": "The course illustrates cost domination with Walmart: the IS reduces operating costs and prices (overheads of 16.6% of sales against 24.9% at Sears)."
+    },
+    {
+      "enonce": "In the course, why are strong links with customers and suppliers (lock-in strategy) advantageous?",
+      "reponses": [
+        "They eliminate the bargaining power of suppliers",
+        "They increase exit costs (cost of switching) and loyalty",
+        "They replace the value chain",
+        "They make any information system unnecessary"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "The course states that strong links with customers and suppliers increase exit costs, i.e. the cost of switching to a competing product, as well as loyalty."
+    },
+    {
+      "enonce": "Which example from the course corresponds to the 5th situation of degree of impact, \"redefining the scope of activity\"?",
+      "reponses": [
+        "Automating the replenishment calculation on a stock alert",
+        "Automatically transferring the order to the supplier",
+        "Broadening its suppliers and customers via a marketplace",
+        "A supermarket that markets the data on the buying behaviour of its customers"
+      ],
+      "indexBonneReponse": 3,
+      "explication": "Redefining the scope of activity is an opportunity for diversification, like the supermarket that markets its customers' data; the other examples correspond to levels 1, 2 and 4."
+    },
+    {
+      "enonce": "Why does the course consider that the IS taken in isolation does not offer a sustainable competitive advantage?",
+      "reponses": [
+        "Because competitors can copy strategic systems; they become necessary but not sufficient",
+        "Because the IS has no impact on the value chain",
+        "Because only accounting systems are strategic",
+        "Because the Internet protects pioneers against imitation"
+      ],
+      "indexBonneReponse": 0,
+      "explication": "According to the course, competitors can counter-attack by copying, and the Internet can very quickly eradicate an advantage: the IS is \"necessary but not sufficient\"."
+    },
+    {
+      "enonce": "What are the two forms that strategic agility takes?",
+      "reponses": [
+        "Cost reduction and differentiation",
+        "Internal integration and redefining the business network",
+        "Vertical aggregation and horizontal aggregation",
+        "Proactivity (anticipating changes) and responsiveness (responding to imposed changes)"
+      ],
+      "indexBonneReponse": 3,
+      "explication": "The course distinguishes the ability to anticipate changes (proactivity) and the ability to respond as well as possible to imposed changes (responsiveness)."
+    }
+  ]
+}

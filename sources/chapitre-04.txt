@@ -1,0 +1,512 @@
+=== PAGE 65 ===
+65
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+ chapter
+ 4.  The IS function
+Expected competencies
+ ∙ Identify the types of organization of an ISD.
+ ∙ Characterise the organization of an ISD.
+As its importance to organizations has grown, the IT function − as it was originally 
+known − has gradually acquired a position that reflects its usefulness to the organization. Its 
+content has gradually been structured around primary tasks. And although many companies 
+cannot afford to have such a function, alternative solutions exist through the use of external 
+service providers.
+ I. The place of the function
+ A.  DEVELOPMENTS IN THE IS FUNCTION
+In 1954, the first computer was used in companies to facilitate accounting processing. Quite 
+rapidly, large companies acquired this heavy computer equipment at a high price in order 
+to have the technical resources necessary to automate payroll and accounting processing. 
+At the time, its function was not yet recognised. The very term "IT" appeared in 1962, and 
+everything was linked to the accounting function.
+Executive Management
+Finance
+Department
+IT
+department
+Accounting
+Department …
+Purchasing
+Department
+Operation
+Management
+Sales
+Management
+Research
+Department
+The hard disk and transistor technology revolutions of the 1960s led to a growth in its power, 
+portability, and use of computers. The mainframe era (network with a central server and pas-
+sive terminals) of the 1960s and 1970s brought computer technology into the mainstream 
+of business. Data storage technologies led to questions about how to store information so 
+it could be retrieved quickly when required. In the 1970s, the methods for modelling data -
+bases were then gradually disseminated. These different developments, which led to a vital 
+
+=== PAGE 66 ===
+66 67
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+distinction between technical support and the data, enabled the IT function to gain autonomy 
+and acquire its own place inside the structure of the firm. Besides, the technical dimension has 
+lost its importance. Indeed, even if the fundamentals remain the same − writing, searching, 
+modification and deletion of information − the emphasis on data has led computer scientists 
+to take an interest in the business, in the ﬂux of information, in the actors, in the firm, and to 
+carry out functional analyses upstream of programming. The business dimension thus became 
+increasingly important. Before programming, it was necessary to understand the functions 
+expected by the business managers. These IT functions became a function in their own right, 
+with the same hierarchical importance as the other business functions.
+Executive Management
+Finance
+Department
+Purchasing
+Department
+IS
+department
+Operation
+Management
+Sales 
+Management
+Research
+Department
+The function has gradually evolved to become the ISD: information systems department. This 
+shift from IT towards the notion of IS reflects the transversal aspects acquired by this function. 
+Because it concerns the entire company and requires the de-compartmentalisation of these 
+various functions, the ISD must have a proper position in the organization chart that provides 
+authority and vision to influence any business manager. In this way, it becomes an advisory 
+function to general management in the same way a legal function would be.
+Executive Management
+Finance and
+Administration Department IS department
+Purchasing
+Department
+Operation
+Management
+Sales
+Management
+Research
+Department
+ B.  THE DIFFERENT NAMES
+The change of department names tell a lot about the way the function changed. This change 
+from IT management to information systems management (ISM) reflects a decline in 
+technical skills in favour of information issues. Today, the following names can replace the 
+expression ISD, which is currently the most widespread name:
+ ∙ IT department: the initial name corresponds to the beginnings of the function within organizations. It is linked with the main technical dimension at that time when equipment 
+played an essential role;
+
+=== PAGE 67 ===
+67
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+ ∙ IT management: this name reflects the growing power of IS within companies materialised by a place on the management committees;
+ ∙ Management of Information Systems department: the addition of the term management reflects the vital link between the information system and the company’s structures. 
+Indeed, any change within a department of a company has an immediate impact on the 
+company’s information system. Conversely, any significant change in the information 
+system requires a readjustment of the firm’s organization;
+ ∙ Chief Information Officer (CIO): this is a term in trendy nowadays and reflects the new responsibilities and priorities of the information system. The technologies associated 
+with information systems are enabling a profound transformation in the practices of 
+certain organizations, to the point where the dematerialised aspects are taking on a 
+predominant role. In this context, some companies are adopting this expression, which 
+better reflects the increased importance of IS in the organization.
+APPLICATION  Noo2 
+Foncia
+As soon as the new website, https://fr.foncia.com, was launched in September 2015, feed -
+backs were positive. The company’s brand image has been strengthened, marking a first step 
+for both customers and employees towards a digital transformation of the company. The 
+launch of the MyFoncia.com extranet in July 2016 marks a second evolution in the project.
+This new approach to digital strategy was the first materialisation of the company’s digital 
+transformation, moving from a marketing project to a more global and transverse strategic 
+project. The influence on the organization of the company was significant as the Digital 
+and Customer Relations Department was created to serve the company’s digital ambitions. 
+(extract from the IT FOR BUSINESS magazine.)
+APPLICATION  Noo3 
+The Government
+The naming of the function at the level of the French government services is a good reflec -
+tion of this evolution:
+ ∙ 2011: Interministerial Directorate of State Information and Communication Systems;
+ ∙ 2015: Interministerial Directorate of Digital and State Information and Communication Systems;
+ ∙ 2019 : Interministerial Digital Directorate.
+DINUM’s mission is to develop the digital strategy of the French State and to steer its imple-
+mentation. Here are the traditional tasks:
+ ∙ to develop common frameworks for the development of IS of state administrations and the management of their performance;
+ ∙ directing, leading, and coordinating actions to improve the quality, effectiveness, efficiency, and reliability of the service provided by these IS;
+=== PAGE 68 ===
+68 69
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+ ∙ organising and leading consultation on the development of general reference systems (interoperability and accessibility, security, etc.);
+ ∙ defining rules and procedures for outsourcing, subcontracting, and purchasing hardware, software, and services;
+ ∙ pilot or co-pilot certain pooling operations between administrations.
+The tasks of the digital directorate go beyond the pooling of resources. It is responsible for 
+developing and managing the implementation of the state’s digital strategy. As such, it is 
+responsible for, among other things:
+ ∙ developing and supporting innovative products, services, and programmes for integration into government departments;
+ ∙ the development and provision of shared digital resources, methods, and tools for common use.
+New areas of work have been entrusted to it in this context. These include:
+ ∙ promoting “open, agile, and iterative” working methods;
+ ∙ awarding labels to solutions and services that respect the principles and rules of urbanisation and construction of public IS;
+ ∙ on the open data side, pay particular attention to the issue of source codes.
+ C. THE CURRENT PLACE OF THE ISD IN ORGANIZATIONS
+Players have many choices in the way they organise their IT functions. Numerous studies 
+detail them in order to understand them better. These choices are generally associated with 
+the notion of IS governance.
+According to a 2017 survey by Le Monde Informatique magazine:
+ ∙ 41% of CIOs are attached to the general management;
+ ∙ 35% of CIOs are attached to the administrative and financial departments;
+ ∙ 24% of CIOs are attached to another department (technical, organization, etc.);
+ ∙ in terms of IS governance, less than one in two companies has set up an IS steering committee, which meets on average four times a year.
+Executive
+Management
+Finance
+department
+Administration Operation
+Department
+Support 
+Services
+Others
+35
+30
+25
+20
+15
+10
+5
+0
+
+=== PAGE 69 ===
+69
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+ II. The missions of the IS function
+ A.  OVERVIEW OF THE FUNCTION
+The remit of the ISD is evolving and can be detailed to a greater or lesser extent. The Cigref 
+(Cigref is a network of big French companies aiming to resolve and inform digital transfor -
+mation) share studies and frameworks relating to the IS very useful to understanding the IS 
+principles.
+Cigref summarises the role of IS in three key areas:
+ ∙ operating the information system: the RUN;
+ ∙ create new applications: the BUILD;
+ ∙ thinking about strategy: VISION.
+Service
+providers
+Roles of the 
+IS Department
+Business
+partners
+Strategist
+Operational excellence 
+of all services in place
+ISD commissions
+Execution of projects
+within the scope 
+of the budget and deadlines
+Development
+of the information system
+evolution strategy
+RUN
+BUILD
+VISION
+David Autissier (Performance de la fonction système d’information) identifies five key compo-
+nents of the information system function:
+ ∙ steering, which allows strategic aspects to be taken into account;
+ ∙ infrastructure management: workstations, servers, databases, telecom networks;
+ ∙ user relations: assistance, training, support;
+ ∙ application maintenance (see Chapter 6 below);
+ ∙ application development, i.e. the design and implementation of new solutions.
+
+=== PAGE 70 ===
+70 71
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+Steering
+– Strategy and master plan
+– Subcontracting management
+– IS performance management
+– Monitoring, forecasting, quality and audit
+SI
+Application maintenance
+– Operation follow-up
+– Anomaly management
+– Documentation management
+– Quality and ethics
+Application development
+– Project management
+– Design, deployment 
+and commissioning
+– Town planning
+– Project owner management 
+User relations
+– Change management
+– User support
+– Training
+– Analyse of needs
+Infrastructure management
+– Workstations and servers
+– Information storage
+technologies
+– Networks and telecoms
+– Security
+ B.  THE ORGANIZATION OF THE FUNCTION
+∙
+1. The different organizational solutions
+Depending on the size of the company or organization, the ISD is divided into sub-depart -
+ments, corresponding to the main tasks associated with the function as a whole.
+Example 1
+Research Department
+Grand projects Applicative
+domains
+Operation
+Administrative staﬀ
+Network
+systems
+Operation Management
+ISD
+The ISD is structured around two fundamental missions: the design of applications and the 
+operation of these applications. The usefulness of this organization is to distinguish a team 
+in charge of the operation of IT equipment from another team in charge of its development 
+through various projects.
+
+=== PAGE 71 ===
+71
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+Example 2
+ISD
+Technical
+Manager
+Engineering
+manager
+Project
+owner
+Technical project manager
+Business project manager
+Developers
+Network/System
+Database
+Exploitation
+IT Equipment
+and oﬀices
+This organization creates an additional body: the project owner, this is the contractor, which 
+in the company may correspond to a business department, for example, the sales depart -
+ment for a loyalty card project. The project owner must express needs and rigorously moni-
+tor the project’s progress. This additional function facilitates the project management mode 
+by capitalising on good practices.
+Example 3
+Directeur
+SecrétariatGestion
+Support
+utilisateurs
+Hot line
+Décisionnel
+Bureautique
+Production
+Planning/
+préparation
+Administration
+réseaux et
+systèmes
+Pilotage
+infogérance
+Post traitement
+Infrastructure
+Architectures
+Systèmes
+Réseaux
+MOE
+Déploiements
+Méthodes/qualité
+compétences
+Veille technologique
+et managériale (BI)
+Sécurité (RSSI)
+Domaines applicatifs
+(MOE et AMOA Projets)
+Projets
+Cycle d’exploitation
+(achats, prod., V&D)
+Projets
+Gestion ressources
+(RH & actifs)
+Assistance
+développement
+contenus
+Développements
+spécifiques
+Projets
+Applications métiers
+Projets
+Flux financiers
+This organization distinguishs the missions around the corresponding sub-divisions. Some 
+departments are cross-functional and provide direct support to the IS Director (security, 
+technology intelligence, quality).
+=== PAGE 72 ===
+72 73
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+The specific bodies for project management are again present and reflect the importance of 
+the project-based management mode, which is a preferred management mode. A distinction 
+is made between:
+ ∙ project ownership or project management assistance to help define needs;
+ ∙ project management for the development of projects in their concrete dimension.
+ Note
+Project-related concepts will be discussed in the next chapter.
+∙
+2. Contingency factors
+Organizational choices regarding the structuring of the ISD function are based on the spe -
+cificities of the underlying organization. This link between a specific context and a manage-
+ment choice is called a contingency factor, which is often essential to identify the context 
+of examination subjects in order to provide contextualised answers. The main factors are 
+discussed below:
+a. Size of the company
+The organization must be large enough to justify the creation of an ISD, as it could be costly. 
+The smaller the size, the more technical and operational dimensions of the IT department’s 
+tasks will stand out If the size of the organization increases, the CIO’s role accounts more to 
+the organization. His or her role is often more functional than technical. He or she actively 
+contribute in the company’s strategy development and is heavily involved in the organiza -
+tion process. As the size of the company increases, so does the number of employees who 
+need to be managed, it leads to a shift in tasks towards human resources management.
+b. The informational level of the activity
+Depending on the company’s activity, the elements related to the information system may 
+be more or less crucial.
+The degree of informational importance and − in so doing − the possible impact of digitalisa-
+tion and digital technology can be understood by crossing two criteria:
+ ∙ the weight of information in the production process itself: it is low in the manufacture of cement and very high in medical consultation;
+ ∙ the possibility of dematerialisation: in some activities, dematerialisation appears to be very limited (e.g. cleaning service), and in others, it may be very high (e.g. distance learning).
+By crossing these two dimensions, we can identify the situations that are more or less 
+concerned with digital aspects.
+c. Digital maturity 
+Digital transformation is defined as the creation, use, and sharing of digital data to create 
+new services for external or internal use.
+Digital transformation is now an essential indicator for measuring a company’s economic 
+performance. Indeed, unlike the Internet bubble of the 1990s, digital transformation is not 
+=== PAGE 73 ===
+73
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+as a trend. It reflects a company’s ability to survive in an ever-changing environment. As 
+part of a statutory going concern audit, an auditor have to measure the digital maturity 
+of an organization. Consequently, adapting the company to this digital evolution must be 
+one of the major priorities for managers who want their company to remain competitive. 
+Consequently, the ISD will play an even greater role by interacting with the main elements 
+concerned, which are:
+ ∙ offers and business models;
+ ∙ management styles;
+ ∙ human resources management;
+ ∙ relations with customers and suppliers;
+ ∙ technologies.
+This maturity can be determined by means of questionnaires available on an Internet plat -
+form specially dedicated to this topic, which helps companies measure and improve their 
+digital maturity.
+Examples
+Commercial configurator
+CRM (Customer Relationship Management)
+ERP
+Customer extranet
+Electronic document management
+3D printing
+Intranet
+Collaborative tools
+3D design tools
+Quality management and management tool
+Project management tools
+Financial management tools
+Other
+Which of the following tools have already been deployed within your company?
+Design oﬀice  (CAD, technical data management, etc.)
+Yes
+Have you digitized some of your business processes?
+Trade/marketing (CRM, online orders, automated maketing, etc.)
+Finance (purchase request, e-invoiving, etc.)
+Production (transmission of manufacturing order, predictive maintenance, etc.)
+Quality (non-conformity, audit...)
+Human resources (annual leave request, expense report, skills management,
+employee onboarding...)
+Customer service (ticket, warranty activation, spare parts, etc.)
+IT service (hosting, outsourcing, backup, etc.)
+Some of them No
+=== PAGE 74 ===
+74 75
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+d. The degree of outsourcing
+The tasks of an IT department can be outsourced to varying degrees. Historically, the IT 
+functions included teams member with developing skills able to customised solutions. 
+Increasingly, companies are using specialised software publishers, offering a variety of 
+software packages covering all the needs of the company. Pre-existing solutions have largely 
+taken over from customised solutions. Moreover, this outsourcing has also shifted to all the 
+components of the IT department. The particularity of the IS is that it is both vital to the 
+company and, at the same time, relies on the possibility of almost total outsourcing.
+IT outsourcing can take different forms and names:
+ ∙ outsourcing;
+ ∙ cloud;
+ ∙ offshore;
+ ∙ third-party maintenance.
+A specific chapter will be devoted to this in Course 3.
+e. The impact of technological and managerial changes
+The CIO profession is affected by recent technological developments that tend to make infor-
+mation systems and their management more complex. Mobile technology, cloud computing 
+etc., bring new issues to be integrated into IT policy: information security, web security, 
+national and international legal standards, ecological standards, etc.
+Furthermore, the arrival on "genY" employees, already skilled to usecomputers, smart -
+phones and/or tablets, dirupt the workplace and, considerably, changing the nature of the 
+services that the CIO used to provide to its users. The CIO must be reactive and respond to 
+ever-increasing and ever-changing demands: an increase in the number of short projects 
+with faster returns on investment.
+Faced with increased demands from management on the one hand and users on the other, 
+the CIO is in a critical position. It is not uncommon for the CIO to change during the imple-
+mentation of large-scale projects.
+∙
+3. The typical CIO profile
+Being a CIO requires a number of skills, knowledge, and know-how.
+For example, CIGREF details the CIO function as follows:
+" Missions
+The Chief Information Officer ensures the information system’s alignment 
+with company strategy, and is responsible for the design, implementation 
+and operational maintenance of the information system, along with its 
+security and quality. To this end, he is responsible for marketing the IS 
+and the IT Department, both within the company and externally.
+He sets and approves the major changes to the company’s IT. He anticipates 
+the necessary changes according to the company’s strategy and control costs.
+He determines investments to make the desired technological leaps. He 
+ensures the information system is effective and manages risks approve. 
+=== PAGE 75 ===
+75
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+Activities and tasks
+Definition and supervision and implementation of IT policy
+• Sets the company’s strategic direction for IT.
+• Advises and defines the company’s IT policy.
+• Monitors all IT activities.
+• Allocates the IT department’s resources (research, resources, budget, 
+investments, etc.).
+Promote quality in relationship with internal partners
+• Organises, leads and monitors consultations and exchanges between 
+general management and the information system managers.
+• Ensures the quality of the customer-supplier relationship.
+• Defines and ensures compliance with service contracts.
+Defines and implementes a "make or buy" policy
+• Negotiates, controls and monitors sub- contracting agreements and 
+their implementation.
+• Analyses the market, evaluates subcontracting offers and makes 
+proposals to general management.
+• Analyses performance and monitors sub-contractor. 
+Quality Internal communication, motivation, and coordination of IT 
+department staff
+• Defines and supervises the general management and organization of 
+the ISD.
+• Manages and arbitrates multi-disciplinary projects involving 
+geographically dispersed actors.
+• Implements change management actions for IT staff.
+Supervision of relations with external service providers and partners
+• Manages relations with IT partners.
+• Monitors relations with external partner organizations.
+Ensures IT security 
+• Defines and implements the IT risk management policy.
+• Ensures the reliability, conf identiality, and integrity of information 
+systems. "
+https:/ /www.cigref.fr/it-job-profiles-nomenclature-2022-version 
+Summarising the CIO’s tasks to the core elements, three key elements can be identified:
+ ∙ technical knowledge. It is not the most important factor, but it is still very useful in linking the technical aspects of solutions with their impact on the company’s business;
+ ∙ the ability to manage teams, i.e. all those involved in the ISD function;
+ ∙ the ability to buy. In many situations, the IT outsourcing process requires the CIO to develop purchasing skills and the capability of negotiating rates and influencing contracts.
+The strong trend towards outsourcing and project-based management requires a specific 
+study of project implementation and monitoring.

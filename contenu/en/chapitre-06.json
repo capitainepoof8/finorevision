@@ -1,0 +1,139 @@
+{
+  "numero": 6,
+  "titre": "Strategic alignment",
+  "description": "The dynamic alignment process between business strategy and the information system, the Strategic Alignment Model (SAM) of Venkatraman and Henderson, and the clues that reveal a misalignment of the IS.",
+  "fiches": [
+    {
+      "titre": "I. The SAM model (Strategic Alignment Model)",
+      "contenu": "**Expected competency:** supporting a strategic alignment process.\n\n### Definitions\n- **Strategic alignment**: when the alignment process stabilises, it is called strategic alignment. It corresponds to the coherence between business choices and the other aspects of the company, especially when it concerns the IS.\n- **Alignment process**: a dynamic, adaptive process that allows the technology (IT) to help the strategy be deployed without losing opportunities.\n- **Strategic Alignment Model (SAM)**: the model of Venkatraman and Henderson, the best-known alignment model.\n- **Co-alignments**: each step of the alignment concerns three domains of the company.\n- **Contingency theory**: the theory used to explain the link between strategy and structure.\n\n### Key points\n\n**The alignment process** has four steps:\n- **step 1**: a strategic project requires a coherent IS;\n- **step 2**: the IS is adjusted;\n- **step 3**: the adjustment offers new strategic perspectives, at the cost of a further adjustment;\n- **step 4**: the IS is re-adjusted.\n\n```mermaid\nflowchart TD\n  A[\"Step 1: a strategic project requires a coherent IS\"] --> B[\"Step 2: the IS is adjusted\"]\n  B --> C[\"Step 3: new strategic perspectives\"]\n  C --> D[\"Step 4: the IS is re-adjusted\"]\n```\n*Schema: sequence of the steps of the alignment process — based on FHH.pdf, p. 88*\n\n**The SAM model** holds that the company must align four major blocks:\n- **the company's strategy (business strategy)**, as described in the previous chapter;\n- **processes, skills and organisational structure**: a highly innovative company in a turbulent environment will probably adopt a more flexible structure than a bureaucracy (cf. contingency theory);\n- **the technological development strategy (IT strategy)**: choices concerning the acquisition of high-performance IT. These choices may be independent of the business strategy and correspond to an internal logic; for example, outsourcing IT provides certain advantages but also generates constraints on the IS, independent of the business strategy;\n- **IS-related infrastructures**: the IT resources that the company can mobilise to tackle its problems.\n\n![Complete SAM model (Strategic Alignment Model)](/figures/fhh-p089-1.png)\n*Figure: complete SAM model, with the strategy, IT and IS components — source: FHH.pdf, p. 89*\n\nThe four components are **interrelated**: any business strategy will fail if the resources that can be mobilised are not up to scratch or if the components come into conflict. Coherence between business choices and the other aspects of the company is therefore essential.\n\n**The three domains of each co-alignment:**\n- **anchor domain**: the most solid one, the one that drives the change;\n- **pivotal domain**: an intermediate domain, where the initial change is implemented;\n- **impact area**: the main object of the change, which will be the real beneficiary.\n\n```mermaid\nflowchart LR\n  A[\"Anchor domain: the most solid one, drives the change\"] --> B[\"Pivotal domain: where the initial change is implemented\"] --> C[\"Impact area: main object of the change\"]\n```\n*Schema: the three domains of a co-alignment — based on FHH.pdf, p. 89*\n\n**The four modes of alignment:**\n- **Alignment 1, strategy execution (strategic execution)**: technology serves and supports the business strategy. Alignment is easy because it comes from the initial business strategy. Example: low-cost airlines (Easyjet, Ryanair) replaced paper tickets, booking and retailers with online ticket purchases.\n- **Model 2, developing technological potential**: general management defines a new strategy that triggers a redefinition of the IS strategy. The CIO is evaluated on the ability to provide a technological innovation adapted to the need and to the time required for its implementation.\n\n![Perspectives 1 and 2 of the alignment](/figures/fhh-p090-1.png)\n*Figure: perspectives 1 (strategic execution) and 2 (new technology) — source: FHH.pdf, p. 90*\n\n- **Model 3, IS at the origin of the strategy**: a mode that prevails in technology-dominated sectors (telecommunications, automotive). The CIO's strategy initiates the overall company strategy; processes and business strategy derive from technological opportunities.\n- **Model 4, IS as a provider of operational services**: the IT department develops a strategy for organising infrastructures and processes in order to provide an excellent level of service (quality of service, user satisfaction). This mode is often found in companies whose business is evolving rapidly.\n\n![Perspectives 3 and 4 of the alignment](/figures/fhh-p090-2.png)\n*Figure: perspectives 3 (new competitive advantage based on technology) and 4 (improvement of the service quality) — source: FHH.pdf, p. 90*\n\n**Limitation of the model:** the SAM is considered too mechanistic. It helps understand the adaptive aspect of a successful alignment, but it does not allow us to detect whether, at a given moment, the IS is truly aligned. Misalignment must be the subject of a specific diagnosis (see fiche II).\n\n### Examples / formulas\n- **Accountancy firm**: a plan to set up several subsidiaries throughout Europe (business strategy) relies on a project structure (organisational infrastructure) to implement multilingual software (IS development).\n- **Supermarket**: a supermarket that wants to study the purchasing behaviour of its customers, without a more precise prior goal, will need data analysis tools, which will lead to the development of its technological infrastructure (model 2).\n- **Automotive industry**: innovations such as self-pilot, machine learning, onboard systems and GPS (model 3)."
+    },
+    {
+      "titre": "II. Identifying misalignment",
+      "contenu": "### Definitions\n- **Misalignment**: a situation in which the IS is unable to respond to a request from one of its stakeholders.\n- **Stakeholders**: a broad view of these actors is required. It includes business departments and general management, in addition to the traditional elements relating to Freeman's theory.\n- **IS department (ISD)**: it is itself a stakeholder.\n\n### Key points\n- **Criticism of the SAM**: the model does not take into account the dynamic aspects of adaptation. Alignment between the IS and the strategy is not achieved with a stroke of the pen, but through an adaptive process. Managers have no guarantee that their IS will be aligned at one time or another.\n- **Éric Fimbel's approach** (doctor in management sciences): identify specific clues or elements suggesting that the IS is misaligned.\n- **The IS as a necessary channel**: according to Fimbel, all of the company's interactions with one of its stakeholders first pass through the IS, through its formal materialisation in the IS department and through the function as it is carried out in the firm.\n\n![The ISD as stakeholder](/figures/fhh-p092-2.png)\n*Figure: the ISD as a stakeholder, in relation with the company and its stakeholders — source: FHH.pdf, p. 92*\n\n```mermaid\nflowchart LR\n  A[\"Stakeholders\"] --> B[\"Information system\"]\n  B --> C[\"ISD and the function as carried out in the firm\"]\n```\n*Schema: all interactions pass through the IS — based on FHH.pdf, p. 92*\n\n- **Role of the CIO**: it is through the successful or unsuccessful intervention of the CIO that misalignment can be definitively established.\n- **Stakeholders to consider**: financial markets (bankers, financial analysts); trade markets (clients, competitors); staff (managers, teams); laws and standards (government, authorities, standardisation bodies); the IT solutions market (service and IT providers); classic partners (suppliers, subcontractors, service providers); the company (executive management, board of directors, executive committee).\n\n![Stakeholders of the IS and of the company](/figures/fhh-p092-1.png)\n*Figure: stakeholders of the company, the IS and their environment — source: FHH.pdf, p. 92*\n\n- **Performance gap**: once the gap between expected and actual performance has been identified, which is not necessarily immediate, the realignment process can begin.\n\n```mermaid\nflowchart TD\n  A[\"Request from a stakeholder\"] --> B[\"The IS is unable to respond\"]\n  B --> C[\"Misalignment\"]\n  C --> D[\"Gap between expected and actual performance\"]\n  D --> E[\"Realignment process\"]\n```\n*Schema: from an unmet request to realignment — based on FHH.pdf, p. 92 to 93*\n\n- **Final question**: to what extent does the firm's information system and its technological infrastructure contribute to overall performance?\n- **Next step in the course**: evolve the technological infrastructure in an organised and efficient way. This general approach is called **urbanisation**, which is covered in the next chapter.\n\n### Examples / formulas\n- accounting software that does not meet a tax requirement;\n- the company's inability to meet the requirements of the General Data Protection Regulation (GDPR);\n- the inability of the system to meet a customer's need for traceability;\n- the inability to take part in a marketplace because of non-optimised databases;\n- the inability to telework;\n- the inability of a school to run massive parallel distance learning;\n- operating costs that are too high;\n- an information system that is too slow and unreliable."
+    }
+  ],
+  "flashcards": [
+    {
+      "question": "What is strategic alignment?",
+      "reponse": "It is the stabilised state of a dynamic, adaptive process by which technology (IT) and the IS are adjusted so that they help deploy the business strategy without losing opportunities. It corresponds to the coherence between business choices and the other aspects of the company."
+    },
+    {
+      "question": "What are the four steps of the alignment process?",
+      "reponse": "(1) A strategic project requires a coherent IS; (2) the IS is adjusted; (3) the adjustment offers new strategic perspectives, at the cost of a further adjustment; (4) the IS is re-adjusted."
+    },
+    {
+      "question": "What are the four blocks of the Strategic Alignment Model (SAM)?",
+      "reponse": "The company's strategy (business strategy); processes, skills and organisational structure; the technological development strategy (IT strategy); the IS-related infrastructures."
+    },
+    {
+      "question": "Why must a company's structure be consistent with its strategy?",
+      "reponse": "Because the study of the link between strategy and structure shows that the two notions must be consistent. For example, a highly innovative company in a turbulent environment will probably adopt a more flexible structure than a bureaucracy (cf. contingency theory)."
+    },
+    {
+      "question": "What does « Alignment 1 » (strategic execution) mean?",
+      "reponse": "Technology serves and supports the business strategy: alignment is easy because it comes from the initial strategy. Example given: low-cost airlines (Easyjet, Ryanair), which replaced paper tickets, booking and retailers with online purchases."
+    },
+    {
+      "question": "What is the main limitation of the SAM model noted in the chapter?",
+      "reponse": "It is considered too mechanistic: it does not allow us to detect whether, at a given moment, the IS is truly aligned. Misalignment must be the subject of a specific diagnosis."
+    },
+    {
+      "question": "What is misalignment of the IS?",
+      "reponse": "It occurs as soon as the IS is unable to respond to a request from one of the stakeholders. It is definitively established through the successful or unsuccessful intervention of the CIO."
+    },
+    {
+      "question": "What are the three domains involved in each co-alignment?",
+      "reponse": "The anchor domain (the most solid one, which drives the change); the pivotal domain (an intermediate domain where the initial change is implemented); the impact area (the main object of the change, the real beneficiary)."
+    }
+  ],
+  "questions": [
+    {
+      "enonce": "According to the chapter, when do we speak of « strategic alignment »?",
+      "reponses": [
+        "As soon as the IS is first adapted",
+        "When the alignment process stabilises",
+        "When the company outsources its IT",
+        "When the CIO approves the IT budget"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "The chapter states that when the dynamic alignment process is stabilised, it is called strategic alignment."
+    },
+    {
+      "enonce": "How many blocks does the Strategic Alignment Model of Venkatraman and Henderson require the company to align?",
+      "reponses": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "indexBonneReponse": 2,
+      "explication": "The SAM model holds that the company must align four major blocks: business strategy, processes/skills/structure, technology strategy and IS-related infrastructures."
+    },
+    {
+      "enonce": "What is the main limitation of the SAM model according to the chapter?",
+      "reponses": [
+        "It completely ignores business strategy",
+        "It is too mechanistic and cannot detect whether the IS is really aligned",
+        "It only concerns the telecommunications sector",
+        "It excludes IS-related infrastructures"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "The text considers the SAM too mechanistic: it cannot tell whether the IS is really aligned at a given moment, hence the need for a misalignment diagnosis."
+    },
+    {
+      "enonce": "How does Éric Fimbel's approach differ from the SAM?",
+      "reponses": [
+        "It measures the return on investment of each IT project",
+        "It removes the CIO from governance",
+        "It replaces business strategy with IT strategy",
+        "It looks for specific clues showing that the IS is misaligned"
+      ],
+      "indexBonneReponse": 3,
+      "explication": "Fimbel proposes identifying specific elements suggesting that the IS is misaligned, whereas the SAM describes alignment without making it possible to diagnose it."
+    },
+    {
+      "enonce": "Misalignment occurs when:",
+      "reponses": [
+        "the IS is unable to respond to a request from one stakeholder",
+        "the IS costs less than expected",
+        "the company changes its registered office",
+        "the IT strategy precedes the business strategy"
+      ],
+      "indexBonneReponse": 0,
+      "explication": "The text defines misalignment as the moment when the IS cannot respond to a request from one of the stakeholders."
+    },
+    {
+      "enonce": "In model 3 (« IS at the origin of the strategy »), which sectors are cited as examples?",
+      "reponses": [
+        "Food retail and retail banking",
+        "Telecommunications and the automotive industry",
+        "Distance education and healthcare",
+        "Tourism and hospitality"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "This alignment mode prevails in technology-dominated sectors, such as telecommunications and the automotive industry."
+    },
+    {
+      "enonce": "In a co-alignment, which domain is « the most solid one, the one that drives the change »?",
+      "reponses": [
+        "The pivotal domain",
+        "The impact area",
+        "The anchor domain",
+        "The IT strategy domain"
+      ],
+      "indexBonneReponse": 2,
+      "explication": "The anchor domain is the most solid one and drives the change, while the pivotal domain implements the initial change and the impact area is the beneficiary."
+    },
+    {
+      "enonce": "What role does the chapter assign to the CIO in the misalignment process?",
+      "reponses": [
+        "They alone establish the company strategy",
+        "Their successful or unsuccessful intervention definitively establishes the misalignment",
+        "They are excluded from realignment processes",
+        "They play no role in how the IS works"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "The text states that it is through the successful or unsuccessful intervention of the CIO that misalignment can be definitively established."
+    }
+  ]
+}

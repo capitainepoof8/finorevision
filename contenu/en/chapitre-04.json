@@ -1,0 +1,139 @@
+{
+  "numero": 4,
+  "titre": "The IS function",
+  "description": "This chapter traces the evolution of the IT function towards the information systems department (ISD), its place in the organisation and its missions (RUN, BUILD, VISION). It also presents the contingency factors that determine how the function is organised.",
+  "fiches": [
+    {
+      "titre": "I. The place of the function",
+      "contenu": "### Objectives\n- Identify the types of organisation of an ISD.\n- Characterise the organisation of an ISD.\n\n### Definitions\n- **IT department**: the initial name of the function, dating from its beginnings in organisations; it is linked to the technical dimension, where equipment played an essential role.\n- **IT management**: a name reflecting the growing power of the IS within companies, materialised by a seat on the management committees.\n- **Management of Information Systems (ISM)**: adding the term \"management\" reflects the vital link between the information system and the structures of the company.\n- **ISD (information systems department)**: today the most widespread name. It reflects the transversal aspects of the function.\n- **CIO (Chief Information Officer)**: a trendy term reflecting the new responsibilities and priorities of the IS, with dematerialisation taking a predominant role.\n- **IS governance**: the notion associated with the choices made in organising the IT function.\n\n### Key points\n- **History**: in 1954, the first computer was used in companies for accounting. Large companies used it to automate payroll and accounting. The term \"IT\" appeared in 1962, and the whole function was then attached to accounting.\n- **1960s and 1970s**: the revolutions in hard disk and transistor technology increased the power, portability and use of computers. The **mainframe** era (a network with a central server and passive terminals) brought computing into business. **Database modelling methods** spread in the 1970s.\n- **Autonomy**: the distinction between technical support and data allowed the function to gain autonomy and its own place in the structure of the company. The technical dimension lost importance in favour of data.\n- **A function in its own right**: before programming, IT specialists analyse the functions expected by business managers. The function therefore has the same hierarchical level as the other business functions.\n- **Transversality**: the function concerns the entire company and must break down silos. The ISD must therefore have its own position in the organisation chart, giving it authority and vision to influence any business manager. It becomes an **advisory function to general management**, in the same way as a legal function.\n- **Current position** (*Le Monde Informatique* survey, 2017):\n  - 41% of CIOs report to general management;\n  - 35% report to the administrative and financial departments;\n  - 24% report to another department (technical, organisation, etc.);\n  - fewer than one company in two has set up an **IS steering committee**, which meets on average four times a year.\n\n\n```mermaid\ntimeline\n    title Historical timeline of the IT function\n    1954 : First computer used in a company, for accounting\n    1960 : Mainframes, hard disk and transistor\n    1962 : The term IT appears\n    1970 : Database modelling methods\n```\n*Diagram: chronology of the IT function — based on FHH.pdf, p. 65-66*\n\n```mermaid\nflowchart TD\n    A[\"CIO (2017)\"] --> B[\"Reporting to general management: 41 %\"]\n    A --> C[\"Reporting to administrative and financial departments: 35 %\"]\n    A --> D[\"Reporting to another department: 24 %\"]\n```\n*Diagram: hierarchical reporting line of CIOs according to the 2017 survey — based on FHH.pdf, p. 68*\n\n### Examples / formulas\n- **Application no. 2: Foncia.** The new website was launched in September 2015 with positive feedback, followed by the MyFoncia.com extranet in July 2016. The project moved from a marketing project to a broader, transversal strategic project. It led to the creation of the Digital and Customer Relations Department.\n- **Application no. 3: the French government.** The name of the function evolved as follows: 2011, Interministerial Directorate of State Information and Communication Systems; 2015, Interministerial Directorate of Digital and State Information and Communication Systems; 2019, **Interministerial Digital Directorate (DINUM)**. Its traditional missions are to develop common frameworks for the IS of government departments, to steer the quality, effectiveness, efficiency and reliability of the services provided, to define rules for outsourcing, subcontracting and purchasing, and to pilot certain pooling operations. It also drives the State's digital strategy, promotes \"open, agile and iterative\" working methods, awards labels, and looks at source code in the context of open data."
+    },
+    {
+      "titre": "II. The missions of the IS function",
+      "contenu": "### Definitions\n- **RUN**: operating the information system.\n- **BUILD**: creating new applications.\n- **VISION**: thinking about strategy.\n- **Cigref**: a network of large French companies that seeks to resolve digital transformation issues and share them. It publishes studies and frameworks on the IS.\n- **Digital transformation**: the creation, use and sharing of digital data to create new services for external or internal use.\n- **Contingency factor**: the link between a specific organisational context and a management choice. Identifying this context makes it possible to give contextualised answers.\n- **Project owner**: the contractor, who expresses the needs and rigorously monitors the progress of the project.\n\n### Key points\n- **Three roles according to Cigref**:\n  - **RUN**: operational excellence of all the services in place;\n  - **BUILD**: executing projects within budget and deadlines;\n  - **VISION**: developing the strategy for the evolution of the IS, with the ISD acting as a strategist.\n\n\n```mermaid\nmindmap\n  root((IS function))\n    RUN\n      Operate the IS\n    BUILD\n      Create new applications\n    VISION\n      Think about strategy\n```\n*Diagram: the three roles of the IS function according to Cigref — based on FHH.pdf, p. 69*\n- **Five components** (David Autissier):\n  - **steering**: taking strategic aspects into account;\n  - **infrastructure management**: workstations, servers, databases, telecom networks;\n  - **user relations**: support, training, assistance;\n  - **application maintenance**: see Chapter 6;\n  - **application development**: design and implementation of new solutions.\n\n```mermaid\nflowchart LR\n    A[\"IS function\"] --> B[\"Steering\"]\n    A --> C[\"Infrastructure management\"]\n    A --> D[\"User relations\"]\n    A --> E[\"Application maintenance\"]\n    A --> F[\"Application development\"]\n```\n*Diagram: the five components of the IS function — based on FHH.pdf, p. 69*\n- **Detailed activities**:\n  - *Steering*: strategy and master plan, subcontracting management, IS performance management, monitoring, forecasting, quality and audit;\n  - *Maintenance*: operation follow-up, anomaly management, documentation management, quality and ethics;\n  - *Development*: project management, design, deployment and commissioning, town planning, project owner management;\n  - *User relations*: change management, user support, training, needs analysis;\n  - *Infrastructure*: workstations and servers, information storage technologies, networks and telecoms, security.\n- **Organisation into sub-departments**: depending on the size of the company, the ISD is divided into sub-departments corresponding to the main tasks of the function.\n  - *Example 1*: the ISD is structured around two fundamental missions, the **design of applications** and their **operation**. A team in charge of operating the IT equipment is distinct from the team in charge of developing it through projects.\n  - *Example 2*: this organisation creates an additional body, the **project owner**. It may correspond to a business department, for example the sales department for a loyalty card project. This function facilitates project management by capitalising on good practices.\n\n    ![Organisation chart of the ISD, example 2](/figures/fhh-p071-1.png)\n    *Figure: ISD organisation chart, example 2 — source: FHH.pdf, p. 71*\n  - *Example 3*: some cross-functional departments (security, technology intelligence, quality) provide direct support to the IS Director.\n\n    ![Organisation chart of the ISD, example 3](/figures/fhh-p071-2.png)\n    *Figure: ISD organisation chart, example 3 — source: FHH.pdf, p. 71*\n- **Project management**: the distinction between project ownership (or assistance to project ownership, to help define needs) and project management (for the concrete development) is essential. Project-based management is the preferred mode.\n\n### Examples / formulas\n- **Contingency factors**:\n\n```mermaid\nflowchart TD\n    A[\"ISD organisation\"] --> B[\"Size of the company\"]\n    A --> C[\"Informational level of the activity\"]\n    A --> D[\"Digital maturity\"]\n    A --> E[\"Degree of outsourcing\"]\n    A --> F[\"Technological and managerial changes\"]\n```\n*Diagram: contingency factors of the ISD organisation — based on FHH.pdf, p. 72-73*\n  - **Size of the company**: the smaller the company, the more the technical and operational dimensions of the ISD stand out. The larger it is, the more the CIO's role becomes functional and strategic, and oriented towards human resources management.\n  - **Informational level of the activity**: determined by crossing the weight of information in the production process (low in cement manufacturing, very high in medical consultation) with the possibility of dematerialisation (very limited for a cleaning service, very high for distance learning).\n  - **Digital maturity**: digital transformation has become an indicator of economic performance. Maturity is measured with questionnaires and affects offers and business models, management styles, human resources, relations with customers and suppliers, and technologies. In a statutory going-concern audit, the auditor must measure the digital maturity of the organisation.\n  - **Degree of outsourcing**: custom-built solutions have given way to software packages. Forms of outsourcing include outsourcing, cloud, offshore and third-party maintenance. The IS is both vital and almost entirely outsourceable.\n  - **Technological and managerial changes**: mobility, cloud, information and web security, legal and ecological standards, and the arrival of \"genY\" employees are transforming the profession. Demands multiply, with more short projects and faster returns on investment. The CIO is in a critical position and may change during large-scale projects.\n- **Typical CIO profile** (Cigref): the CIO aligns the IS with company strategy and is responsible for its design, implementation, operational maintenance, security and quality. The CIO markets the ISD internally and externally, approves major changes and controls costs. The CIO sets investment priorities and manages risks.\n- **Three key competencies**: technical knowledge (not the most important factor, but it links technical aspects to business impact), the ability to manage teams, and the ability to buy (negotiating rates and influencing contracts in outsourcing projects)."
+    }
+  ],
+  "flashcards": [
+    {
+      "question": "What are the three roles of the IS function according to Cigref?",
+      "reponse": "RUN (operating the information system), BUILD (creating new applications) and VISION (thinking about strategy)."
+    },
+    {
+      "question": "What allowed the IT function to gain its autonomy?",
+      "reponse": "The distinction between technical support and data. It allowed the function to acquire its own place in the structure of the company."
+    },
+    {
+      "question": "Why did the name ISD replace IT department?",
+      "reponse": "The name ISD (information systems department) reflects the transversal aspects of the function, which concerns the entire company and must break down silos."
+    },
+    {
+      "question": "What are the five components of the IS function according to David Autissier?",
+      "reponse": "Steering, infrastructure management, user relations, application maintenance and application development."
+    },
+    {
+      "question": "What is a contingency factor?",
+      "reponse": "A link between a specific organisational context and a management choice concerning how the IS function is organised. Identifying this context makes it possible to give contextualised answers."
+    },
+    {
+      "question": "What does digital transformation refer to?",
+      "reponse": "The creation, use and sharing of digital data to create new services for external or internal use."
+    },
+    {
+      "question": "What is the role of the project owner?",
+      "reponse": "The contractor expresses the needs and rigorously monitors the progress of the project. It may correspond to a business department."
+    },
+    {
+      "question": "What are the three key competencies of a CIO?",
+      "reponse": "Technical knowledge (not the most important factor, but useful to link technical aspects to business impact), the ability to manage teams, and the ability to buy (negotiating rates and contracts)."
+    }
+  ],
+  "questions": [
+    {
+      "enonce": "What allowed the IT function to gain its autonomy?",
+      "reponses": [
+        "The drop in the cost of accounting software",
+        "The distinction between technical support and data",
+        "The removal of central servers",
+        "The merger with the accounting department"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "The course states that distinguishing technical support from data allowed the function to gain autonomy and its own place in the structure of the company."
+    },
+    {
+      "enonce": "In which year did the term \"IT\" appear?",
+      "reponses": [
+        "1954",
+        "1960",
+        "1970",
+        "1962"
+      ],
+      "indexBonneReponse": 3,
+      "explication": "The course states that the term \"IT\" appeared in 1962, whereas the first computer was used in companies in 1954."
+    },
+    {
+      "enonce": "The shift from \"IT\" to \"IS\" mainly reflects:",
+      "reponses": [
+        "The transversal nature of the function",
+        "A decline in the importance of data",
+        "A return to a purely technical role",
+        "The disappearance of the function in small companies"
+      ],
+      "indexBonneReponse": 0,
+      "explication": "The course explains that the move to the notion of IS reflects the transversal aspects of the function, which concerns the entire company."
+    },
+    {
+      "enonce": "In the Cigref model, the RUN role corresponds to:",
+      "reponses": [
+        "Creating new applications",
+        "Defining the IS strategy",
+        "The operational excellence of the services in place",
+        "Negotiating subcontracting contracts"
+      ],
+      "indexBonneReponse": 2,
+      "explication": "According to the course, the RUN role consists of operating the IS, with the operational excellence of all the services in place. BUILD concerns creating applications and VISION concerns strategy."
+    },
+    {
+      "enonce": "According to the 2017 Le Monde Informatique survey, what percentage of CIOs report to general management?",
+      "reponses": [
+        "24%",
+        "35%",
+        "50%",
+        "41%"
+      ],
+      "indexBonneReponse": 3,
+      "explication": "The course states that 41% of CIOs report to general management, 35% to the administrative and financial departments and 24% to another department."
+    },
+    {
+      "enonce": "What is a contingency factor?",
+      "reponses": [
+        "A legal rule imposed on IT departments",
+        "A link between a specific organisational context and a management choice",
+        "A penalty applied when a project fails",
+        "A financial performance indicator"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "The course defines a contingency factor as the link between a specific context and a management choice. Identifying this context helps give contextualised answers."
+    },
+    {
+      "enonce": "What is the role of the project owner?",
+      "reponses": [
+        "Expressing the needs and rigorously monitoring the progress of the project",
+        "Carrying out the technical developments",
+        "Managing the network infrastructure",
+        "Training the users"
+      ],
+      "indexBonneReponse": 0,
+      "explication": "The course states that the project owner, or contractor, must express the needs and rigorously monitor the progress of the project."
+    },
+    {
+      "enonce": "When the size of the company increases, the role of the CIO becomes:",
+      "reponses": [
+        "More technical and more operational",
+        "More functional, with a part in strategy",
+        "Non-existent, as it is replaced by service providers",
+        "Limited to managing subcontracting contracts"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "The course states that in large organisations the role of the CIO is more functional than technical: the CIO contributes to the company's strategy and processes, and the human resources dimension gains importance."
+    }
+  ]
+}

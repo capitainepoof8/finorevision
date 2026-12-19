@@ -1,0 +1,169 @@
+{
+  "numero": 3,
+  "titre": "Les processus",
+  "description": "Ce chapitre définit la notion de processus (process), ses catégories (métier, support, pilotage) et son lien avec le système d'information. Il rappelle ensuite la modélisation des processus avec la méthode Merise (événement, synchronisation, opération) et la notation UML (cas d'utilisation, interactions, activités).",
+  "fiches": [
+    {
+      "titre": "I. Le concept de processus (The concept of process)",
+      "contenu": "**Compétence attendue :** participer à la création de la cartographie applicative (*application mapping*) d'une organisation. Dans le cours de management des systèmes d'information, le processus est une notion essentielle.\n\n### Définitions\n\n- **Processus (process)** : ensemble d'actions ou d'étapes accomplies pour atteindre une fin particulière.\n  - Il utilise différentes ressources (*inputs*) : ressources **matérielles**, **humaines** et **informationnelles**.\n  - Il se termine par un **produit ou service** destiné à un client ou un utilisateur.\n  - Il est **reproductible** (*replicable*) : c'est la base sur laquelle une organisation (entreprise, administration...) peut exister et créer de la valeur.\n- **Approche par les processus (process-based approach)** : réaliser des activités complémentaires afin de satisfaire les utilisateurs.\n- **Structure hiérarchico-fonctionnelle (hierarchical-functional organisational structure)** : organisation de la plupart des entreprises, autour de fonctions dédiées à des tâches spécifiques (ex. Achats/Procurement, Production, Vente/Sales, Comptabilité/Accounting, sous un CEO).\n\n### Points clés\n\n**A. Définition**\n\n- Dans la pratique, de nombreux processus sont liés entre eux : les entrées peuvent venir d'un processus interne ou amont (*upstream*), les sorties peuvent être externes ou aller vers un processus aval (*downstream*).\n- L'approche par les processus peut sembler évidente mais ne reflète pas le fonctionnement de la plupart des entreprises, organisées en fonctions.\n- Fonctions : *Procurement* (achat de matières et consommables), *Production* (fabrication de biens ou création de services pour la vente), *Sales* (relations clients et marketing), *Administration* (gestion générale).\n- Pour une seule vente, plusieurs fonctions peuvent intervenir dans un ordre fonctionnel, **transversal** ou plus complexe. La tendance est à la production en **juste-à-temps (just-in-time)**, c'est-à-dire après une commande précise et non à l'avance : l'entreprise doit être rapide, garder une qualité élevée et exécuter correctement ses processus pour assurer la satisfaction du client.\n- **Exemple de processus transversal** (commande client personnalisée) : prise de commande (service client) → établissement d'un devis (service commercial) → vérification de solvabilité (service financier) → achat des matières nécessaires (service achats) → réalisation de l'offre (production) → livraison au client (service livraison).\n\n![Illustration d'un processus transversal : fonctions de l'entreprise et étapes d'une commande client personnalisée](/figures/fhh-p050-1.png)\n*Figure : illustration d'un processus transversal — source : FHH.pdf, p. 50*\n\n```mermaid\nflowchart LR\n    A[\"Prise de commande : service client\"] --> B[\"Devis : service commercial\"]\n    B --> C[\"Solvabilité : service financier\"]\n    C --> D[\"Achat des matières : service achats\"]\n    D --> E[\"Réalisation de l'offre : production\"]\n    E --> F[\"Livraison au client : service livraison\"]\n```\n\n*Schéma : étapes d'une commande client personnalisée et fonctions concernées — d'après FHH.pdf, p. 50*\n\n**B. Classification des processus** (trois catégories de base)\n\n1. **Processus métier (business processes)** : correspondent à la compétence clé de l'entreprise et à la façon dont ils y contribuent ; liés aux besoins et à la satisfaction des clients. C'est la dimension prioritaire car elle peut permettre de créer de la valeur par rapport aux concurrents. Il y a peu de types de processus métier et ils sont assez semblables d'une entreprise à l'autre. À l'examen, le candidat doit montrer une bonne compréhension des processus métier et du contexte de l'organisation. *Exemple du cours : un détaillant en ligne peut avoir trois processus métier : exécuter la commande client, approvisionner les produits en magasin, livrer la commande.*\n2. **Processus support (supporting processes)** : fournissent des ressources aux autres processus, en particulier aux processus métier. Activité interne, généralement transversale, qui assure le bon fonctionnement de l'entreprise. Ils **ne créent pas de valeur directement perçue par le client** mais contribuent au succès des processus métier et sont vitaux. Ils concernent les ressources humaines, l'infrastructure, l'environnement de travail et la fourniture d'information. Exemples : fourniture de ressources (notamment financières) ; gestion des ressources humaines (formation, recrutement) ; gestion et maintenance des infrastructures ; gestion de l'environnement de travail.\n3. **Processus de pilotage (control processes, aussi appelés management processes)** : concernent les managers et le système par lequel ils conduisent l'organisation vers ses objectifs stratégiques. Ils permettent de vérifier la cohérence des décisions avec les objectifs poursuivis. **Résultat = une décision ; ressource principale = l'information.**\n\n```mermaid\nflowchart TD\n    A[\"Processus de l'entreprise\"] --> B[\"Processus métier\"]\n    A --> C[\"Processus support\"]\n    A --> D[\"Processus de pilotage\"]\n    B --> B1[\"Compétence clé et satisfaction des clients\"]\n    C --> C1[\"Fournit des ressources, sans valeur directement perçue par le client\"]\n    D --> D1[\"Résultat : une décision, ressource principale : l'information\"]\n```\n\n*Schéma : les trois catégories de processus — d'après FHH.pdf, p. 50-51*\n\n**C. Lien entre processus et système d'information**\n\n- Un processus est une séquence d'activités réalisées par différentes personnes : il exige de la **coordination** pour éviter retards et erreurs, ce qui n'est possible que grâce au **flux d'information** (*information flow*). Le SI aide les gens à se coordonner avant tout processus.\n- Le SI sert aussi de moyen de **traçabilité et de preuve** pour suivre l'avancement d'un processus physique.\n- Rôle de l'information : elle **déclenche** le processus ou ses composantes ; elle permet de **contrôler** le processus ; elle est souvent le **résultat** fourni par le processus.\n- Étudier les processus de traitement de l'information ressemble à l'étude des processus physiques ; les méthodologies SI aident à concevoir ou cartographier les cycles et processus de production.\n- Relation fondamentale entre données et traitements : les traitements, qui constituent les processus, reposent sur la manipulation de bases de données.\n- Il faut définir les **droits** accordés aux individus sur le traitement des données. **Quatre droits fondamentaux** : droit d'interroger (*question*), de créer des enregistrements (*create*), de mettre à jour (*update*) et de supprimer (*delete*).\n\n```mermaid\nflowchart TD\n    A[\"Flux d'information du SI\"] --> B[\"Coordination des activités\"]\n    A --> C[\"Traçabilité et preuve\"]\n    A --> D[\"Déclenche le processus\"]\n    A --> E[\"Permet de contrôler le processus\"]\n    A --> F[\"Résultat fourni par le processus\"]\n```\n\n*Schéma : rôle de l'information et du SI dans un processus — d'après FHH.pdf, p. 51-52*"
+    },
+    {
+      "titre": "II. Rappels sur la modélisation des processus (Reminders on process modelling)",
+      "contenu": "La modélisation est une étape vitale de la définition d'un processus : lors des phases d'amélioration, elle aide à comprendre le monde réel et les activités de l'organisation.\n\n### Définitions\n\n- **Merise (approche résultat-événement)** : méthode rappelée du cours UE 118 ; modèle **conceptuel** qui montre **QUOI** (*WHAT*) est le processus à travers ses activités. Fondée sur trois notions : l'**événement**, la **synchronisation** et l'**opération**.\n- **Événement (event)** : agent de changement ou stimulus ayant des conséquences liées aux systèmes d'information. L'ensemble des propriétés qui le caractérisent est un **message**.\n- **Synchronisation (synchronisation)** : mise en cohérence continue d'un type d'enregistrement entre deux systèmes ou plus ; elle assure la congruence entre chaque source de données et ses points d'arrivée. Les événements doivent vérifier des **règles d'activation** (*activation rules*) pour déclencher une opération ; ce sont des énoncés logiques composés de **ET (AND)** et **OU (OR)**.\n- **Opération (operation)** : ensemble d'actions réalisées par le SI en réponse à un événement déclencheur. Elle est continue (n'attend pas de nouveaux événements, n'affiche pas de résultats intermédiaires) et constitue un ensemble de tâches autonomes.\n- **Règles d'émission (emission rules)** : conditions dans lesquelles une opération produit ses événements ou résultats en sortie (un ou plusieurs événements internes ou résultats). Ces résultats peuvent devenir des événements pour de nouvelles opérations. Une opération est identifiée par un nom.\n- **UML** : propose 13 diagrammes standardisés, dont certains sont plus spécifiques à la modélisation des processus.\n\n```mermaid\nflowchart LR\n    A[\"Événement : externe, interne ou temporel\"] --> B[\"Synchronisation : règles d'activation AND et OR\"]\n    B --> C[\"Opération\"]\n    C --> D[\"Règles d'émission\"]\n    D --> E[\"Événements résultats\"]\n```\n\n*Schéma : enchaînement événement, synchronisation, opération dans Merise — d'après FHH.pdf, p. 52-54*\n\n### Points clés\n\n**A. Merise : types d'événements**\n\n- **Externe** : vient du monde extérieur ; c'est un événement parce que l'entreprise a établi des règles pour le traiter (ex. une réclamation est un événement externe s'il existe une procédure organisée pour la traiter ; sinon les acteurs improvisent).\n- **Interne** : stimulus généré dans le processus lui-même ou dans le domaine fonctionnel.\n- **Temporel (temporal)** : échéance précise (fin d'année) ou récurrente (fin de mois) associée à une réaction de l'organisation. Il résulte soit du **choix de l'entreprise** (ex. rappel après 30 jours : « 30 jours » est une valeur contingente ; l'événement conceptuel est la fin du délai), soit de la **loi** (ex. date de clôture du bilan, le 31 décembre).\n- L'événement crée un schéma d'étapes à suivre ; il porte de l'information pouvant être gérée par le système de base de données ou entraîner une divulgation de données en interne ou en externe.\n- Exemples du cours : externes = le service commercial reçoit une nouvelle commande, réservation d'une chambre d'hôtel ; internes = création d'un bon de livraison, avis de règlement du solde ; temporels = fin de journée, fin de mois, échéance.\n\n**B. Notation UML**\n\n```mermaid\nflowchart TD\n    A[\"UML : 13 diagrammes standardisés\"] --> B[\"Diagrammes de cas d'utilisation\"]\n    A --> C[\"Diagrammes d'interaction\"]\n    A --> D[\"Diagrammes d'activité\"]\n    C --> C1[\"Diagramme de séquence\"]\n    C --> C2[\"Diagramme de communication\"]\n    C --> C3[\"Diagramme de temps\"]\n```\n\n*Schéma : les diagrammes UML présentés pour la modélisation des processus — d'après FHH.pdf, p. 56-61*\n\n1. **Diagrammes de cas d'utilisation (use case diagrams)** : montrent une façon spécifique d'utiliser un système, avec une vue fonctionnelle et externe. Le titre apparaît en haut ; le système est isolé du monde extérieur par un cadre ; les acteurs (*actors*) sont représentés **hors du cadre** (bonhomme avec le nom dessous, ou rectangle avec stéréotype « actor »). Un cas d'utilisation se représente par une **ellipse** ou un **rectangle** à deux parties (nom + attributs optionnels). Aucun ordre particulier n'est imposé. Deux types de relations : dépendance stéréotypée et généralisation/spécialisation. Stéréotypes principaux : **inclusion** (*include* : le cas X est inclus dans Y si son comportement fait partie de celui de Y, flèche pointillée ; permet de décomposer un cas complexe) et **extension** (*extend* : le comportement de X peut être étendu par celui de Y, souvent conditionnel, représenté par une note).\n2. **Diagrammes d'interaction (interaction diagrams)** : font le lien entre diagrammes d'activité et de classes ; montrent comment des instances interagissent pour réaliser une fonctionnalité. Les participants sont représentés par une **ligne de vie (lifeline)**. Deux diagrammes principaux : **séquence** (*sequence diagram*, vue temporelle, temps de haut en bas, préfixe « sd ») et **communication** (*communication diagram*, vue spatiale des relations entre lignes de vie, préfixe « com »). Le **diagramme de temps (timing diagram)** sert aux systèmes contraints par le temps (temps réel), par exemple un lecteur de badge d'entrée. Messages **synchrones** (l'émetteur est bloqué jusqu'à la réponse ; flèche fermée) et **asynchrones** (flèche ouverte). Une interruption anormale se symbolise par une croix.\n3. **Diagrammes d'activité (activity diagrams)** : modélisent des processus séquentiels ; liés à l'**MDA (Model Driven Architecture)** de l'OMG. Éléments des flux de contrôle : **activités** (rectangle arrondi ; imbriquables = activité composite) et **transitions** (flèches pleines, franchies de façon atomique, sans durée discernable). Les **gardes (guards)** notées entre crochets conditionnent une transition ; si plusieurs transitions sont franchissables, le choix est indéterminé (mieux vaut n'en avoir qu'une) ; la clause **[else]** est validée uniquement si toutes les autres gardes sont fausses. Un **point de jonction** (losange) exprime un aiguillage du flux de contrôle.\n\n![Extrait d'un diagramme d'activité centré sur les flux de contrôle (couloirs Client, Accounting, Store)](/figures/fhh-p062-1.png)\n*Figure : extrait d'un diagramme d'activité centré sur les flux de contrôle — source : FHH.pdf, p. 62*\n\n![Extrait d'un diagramme d'activité avec gardes et point de jonction (saisie du code PIN)](/figures/fhh-p062-2.png)\n*Figure : structure de contrôle conditionnelle avec gardes — source : FHH.pdf, p. 62*\n\n**C. Amélioration des processus (process reconfiguration)**\n\nLa modélisation permet de comprendre chaque processus puis d'envisager des améliorations. Objectifs de la reconfiguration : économiser des moyens, réduire le temps, améliorer la qualité, améliorer la valeur client. Outils SI utiles : bases de données partagées, numérisation, outils de reconnaissance de caractères, systèmes experts, etc.\n\n```mermaid\nflowchart LR\n    A[\"Modélisation du processus\"] --> B[\"Compréhension du contenu de chaque processus\"]\n    B --> C[\"Reconfiguration du processus\"]\n    C --> D[\"Économiser des moyens\"]\n    C --> E[\"Réduire le temps\"]\n    C --> F[\"Améliorer la qualité\"]\n    C --> G[\"Améliorer la valeur client\"]\n```\n\n*Schéma : de la modélisation à la reconfiguration d'un processus — d'après FHH.pdf, p. 63*\n\n### Exemples / formules\n\n- **Application n°1 (équivalences à l'université)** : règle 1 : tout candidat est contrôlé pour son éligibilité ; règle 2 : le jury n'a lieu qu'après évaluation par un professeur rapporteur ; règle 3 : à la fin du jury, l'équivalence est acceptée ou rejetée ; règle 4 : le jury se réunit le 1er lundi du mois.\n\n![Modèle conceptuel de traitement (CTM) de la demande d'équivalence](/figures/fhh-p055-1.png)\n*Figure : modèle conceptuel de traitement (CTM) de l'application n°1 — source : FHH.pdf, p. 55*\n\n- **Exemple de diagramme de séquence** : retrait d'espèces à un distributeur (ATM) entre client, ATM et banque.\n\n![Diagramme de séquence d'un retrait d'espèces à un distributeur](/figures/fhh-p060-1.png)\n*Figure : diagramme de séquence d'un retrait d'espèces à un distributeur — source : FHH.pdf, p. 60*\n\n- **Reconfiguration** : avant, documents traités séquentiellement par trois fonctions, **500 personnes** pour toutes les tâches intermédiaires ; après, base de données distribuée supprimant les étapes intermédiaires et le flux papier séquentiel, **125 personnes**.\n\n![Reconfiguration d'un processus d'achat, avant (500 personnes) et après (125 personnes)](/figures/fhh-p063-1.png)\n*Figure : reconfiguration d'un processus d'achat, avant et après — source : FHH.pdf, p. 63*"
+    }
+  ],
+  "flashcards": [
+    {
+      "question": "Qu'est-ce qu'un processus (process) ?",
+      "reponse": "Un ensemble d'actions ou d'étapes accomplies pour atteindre une fin particulière. Il utilise des ressources matérielles, humaines et informationnelles, et se termine par un produit ou service destiné à un client ou utilisateur ; il est reproductible."
+    },
+    {
+      "question": "Quelles sont les trois catégories de base de processus ?",
+      "reponse": "Les processus métier (business processes), les processus support (supporting processes) et les processus de pilotage (control/management processes)."
+    },
+    {
+      "question": "Quelle est la caractéristique des processus support ?",
+      "reponse": "Ils fournissent des ressources aux autres processus, notamment métier. Ils ne créent pas de valeur directement perçue par le client mais sont vitaux (RH, infrastructure, environnement de travail, information)."
+    },
+    {
+      "question": "Quel est le résultat et la ressource principale d'un processus de pilotage (control process) ?",
+      "reponse": "Son résultat est une décision et sa ressource principale est l'information."
+    },
+    {
+      "question": "Quel rôle joue l'information dans un processus ?",
+      "reponse": "Elle déclenche le processus ou ses composantes, elle permet de le contrôler, et elle en est souvent le résultat."
+    },
+    {
+      "question": "Quels sont les quatre droits fondamentaux sur le traitement des données ?",
+      "reponse": "Le droit d'interroger (question), de créer des enregistrements (create), de mettre à jour (update) et de supprimer (delete)."
+    },
+    {
+      "question": "Sur quelles trois notions repose la modélisation Merise des processus ?",
+      "reponse": "L'événement (event), la synchronisation (synchronisation) et l'opération (operation). Ce modèle conceptuel montre QUOI est le processus."
+    },
+    {
+      "question": "Quels sont les trois types d'événements en Merise ?",
+      "reponse": "Les événements externes (venant du monde extérieur), internes (générés dans le processus ou le domaine fonctionnel) et temporels (échéance précise ou récurrente, par choix de l'entreprise ou par la loi)."
+    },
+    {
+      "question": "Qu'exprime la synchronisation et de quoi sont faites les règles d'activation ?",
+      "reponse": "Elle permet de combiner plusieurs événements nécessaires pour déclencher une opération. Les règles d'activation sont des énoncés logiques composés de AND et OR."
+    },
+    {
+      "question": "Quelle est la différence entre un message synchrone et asynchrone en UML ?",
+      "reponse": "Dans un message synchrone l'émetteur est bloqué jusqu'à la réponse (flèche fermée) ; dans un message asynchrone il ne l'est pas (flèche ouverte)."
+    }
+  ],
+  "questions": [
+    {
+      "enonce": "Laquelle de ces ressources n'est PAS citée comme entrée d'un processus ?",
+      "reponses": [
+        "Ressources matérielles",
+        "Ressources humaines",
+        "Ressources informationnelles",
+        "Ressources juridiques"
+      ],
+      "indexBonneReponse": 3,
+      "explication": "Le cours cite trois types de ressources : matérielles, humaines et informationnelles."
+    },
+    {
+      "enonce": "Quelle catégorie de processus correspond à la compétence clé de l'entreprise et à la création de valeur par rapport aux concurrents ?",
+      "reponses": [
+        "Les processus de pilotage",
+        "Les processus métier (business processes)",
+        "Les processus support",
+        "Les processus de maintenance"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "Les processus métier sont liés aux besoins et à la satisfaction des clients et peuvent permettre à l'entreprise de créer de la valeur face à ses concurrents."
+    },
+    {
+      "enonce": "Pourquoi le flux d'information est-il indispensable à un processus ?",
+      "reponses": [
+        "Parce qu'il remplace les personnes",
+        "Parce qu'il coordonne les activités réalisées par différentes personnes pour éviter retards et erreurs",
+        "Parce qu'il supprime la nécessité de bases de données",
+        "Parce qu'il réduit toujours le nombre d'activités"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "Un processus est une séquence d'activités effectuées par différentes personnes ; sa coordination n'est possible que grâce au flux d'information."
+    },
+    {
+      "enonce": "Un rappel de notification émis à la fin d'une période de 30 jours dans l'entreprise est un événement :",
+      "reponses": [
+        "Externe",
+        "Temporel, résultant du choix de l'entreprise",
+        "Temporel, résultant de la loi",
+        "Interne, sans échéance"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "Le cours donne cet exemple comme événement temporel dû au choix de l'entreprise ; la clôture du bilan au 31 décembre relève, elle, de la loi."
+    },
+    {
+      "enonce": "Les règles d'activation de la synchronisation sont des énoncés logiques composés de :",
+      "reponses": [
+        "AND et OR",
+        "IF et THEN uniquement",
+        "XOR et NOT uniquement",
+        "SELECT et UPDATE"
+      ],
+      "indexBonneReponse": 0,
+      "explication": "Le cours précise que les événements doivent vérifier des règles d'activation, énoncés logiques faits de AND et OR, pour déclencher une opération."
+    },
+    {
+      "enonce": "Qu'est-ce qu'une opération en Merise ?",
+      "reponses": [
+        "Un événement temporel récurrent",
+        "Un ensemble d'actions continu réalisé par le SI en réponse à un événement, produisant des résultats selon des règles d'émission",
+        "Un diagramme UML de cas d'utilisation",
+        "Une règle d'activation"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "Une opération est un ensemble continu de tâches autonomes ; elle produit des événements ou résultats sous conditions appelées règles d'émission."
+    },
+    {
+      "enonce": "Dans un diagramme de cas d'utilisation UML, où sont représentés les acteurs ?",
+      "reponses": [
+        "À l'intérieur du cadre du système",
+        "Sur les transitions",
+        "À l'extérieur du cadre du système",
+        "Uniquement dans une note"
+      ],
+      "indexBonneReponse": 2,
+      "explication": "Le cadre isole le système du monde extérieur ; les utilisateurs ou acteurs sont représentés en dehors du cadre."
+    },
+    {
+      "enonce": "Quelle est la différence entre un diagramme de séquence et un diagramme de communication ?",
+      "reponses": [
+        "Le premier montre la vue temporelle, le second la vue spatiale des lignes de vie",
+        "Le premier montre la vue spatiale, le second la vue temporelle",
+        "Le premier concerne les classes, le second les activités",
+        "Ils ne peuvent pas modéliser la même interaction"
+      ],
+      "indexBonneReponse": 0,
+      "explication": "Le diagramme de séquence offre une vue plus temporelle (temps de haut en bas) ; le diagramme de communication représente les interactions d'un point de vue spatial. La même interaction peut être modélisée par l'un ou l'autre."
+    },
+    {
+      "enonce": "Dans un diagramme d'activité, à quoi sert la clause [else] d'une garde ?",
+      "reponses": [
+        "Elle est validée dès qu'une autre garde est vraie",
+        "Elle est toujours franchie en premier",
+        "Elle est validée seulement si toutes les autres gardes de transitions de même source sont fausses",
+        "Elle représente une activité composite"
+      ],
+      "indexBonneReponse": 2,
+      "explication": "Le cours indique que [else] n'est validée que si et seulement si toutes les autres gardes des transitions ayant la même source sont fausses."
+    },
+    {
+      "enonce": "Dans l'exemple de reconfiguration d'un processus d'achat, que permet la base de données distribuée ?",
+      "reponses": [
+        "Elle augmente le nombre d'étapes intermédiaires pour plus de contrôle",
+        "Elle conserve le flux papier séquentiel mais le numérise",
+        "Elle supprime les étapes intermédiaires et le flux papier séquentiel, faisant passer de 500 à 125 personnes",
+        "Elle remplace les fournisseurs par des clients"
+      ],
+      "indexBonneReponse": 2,
+      "explication": "Dans l'exemple du cours, la base de données distribuée supprime les étapes intermédiaires et le flux papier séquentiel : 500 personnes avant, 125 après."
+    }
+  ]
+}

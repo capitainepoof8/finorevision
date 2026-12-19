@@ -1,0 +1,642 @@
+=== PAGE 19 ===
+19
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+ chapter
+ 1.  Introduction to the management 
+of information systems
+Expected competencies
+Understand the place of MSI.
+Management of information systems (MIS) is an academic field that emerged in the 1960s. 
+It became increasingly important over time as it reflected the role of technology in organisa-
+tions. In this chapter, we first look at the development of the field with major fundamental 
+concepts. Second, we explore current topics in MIS to get a general view of the field today.
+ I. The introduction of the field
+MIS evolution changed gradually along with technological innovations but also changed 
+with thought, research ontologies, and methodical approaches. Such transformation 
+explains the current position of the research field in academia.
+ A.  THE FIRST MENTION
+The information system is quite an old concept. It can be associated with writing, accounting, 
+and all human practices that collect, process, store, or disseminate information. However, if we 
+consider its current association with technology, information systems appeared more recently.
+∙
+1. 1954: the first computer in business
+The first computers were invented in 1944-1945 during World War II. At that time, the first 
+technologies were just being introduced. They required huge investments and were avai-
+lable to states in a military context. For the first time in 1954, a computer was used at a 
+firm by General Electric. It was called Electronic Data Processing (EDP). It involved automa-
+ting accounting calculations that were previously manual. This accounting context was well-
+suited as it involved a large number of repetitive tasks performed by a large number of people.
+In the following years, many companies acquired such equipment to automate data pro -
+cessing in various professions: accounting, payroll, production, purchasing, etc.
+Slowly, the need to connect devices to allow them to interact emerged. Each output data of 
+one application could constitute the input data of another.
+
+=== PAGE 20 ===
+20 21
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+∙
+2. MIS as an established expression
+In 1960, the term "information system" was not widely used. The idea gradually developed. 
+MIS (Management Information Systems) then appeared in the United States and was ini -
+tially defined as the following:
+Definition
+MIS refers to an integrated human-machine system that provides informa -
+tion to support operational, management and decision-making functions 
+within an organisation.
+A system is a set of components with different degrees of autonomy in relation to each other.
+It is composed of sub-systems, which can further split into smaller sub-systems. It results in 
+both a global approach and a fragmented/modular approach.
+These different subsystems are linked by software interfaces.
+Each system is separated by a boundary.
+The whole system is based on the rules that allow it to return to its previous versions. 
+Moreover, in a system, there are possibilities of retroaction, where one change affect the 
+others. The systemic approach to business allows us to understand the complexity of actors 
+much better.
+The emergence of MIS corresponds to a revolution in perceiving the role of information sys-
+tems and their usefulness for an organisation. Whilst EDP only allows treating data automati-
+cally, with MIS, the aim is to provide managers with the information they need to perform 
+operations and decision-making within the organisation. There has been a clear shift to a pur-
+pose-driven approach: providing the correct information to the right person at the right time.
+This approach emerged around the continuous improvement of available technologies and 
+the progress noted in the 1970s. Hence, two opposing approaches appeared.
+∙
+3. The two complementary approaches
+As technology progresses, the goal of providing good information to the right person gene-
+rates two distinct approaches.
+a. The information-driven approach
+This approach focuses on the type of information to be processed by the system.
+Indeed, if the goal is to provide good information, first, it is necessary to define the informa-
+tion the managers require. Without this, there are no other efficient information systems 
+possible. The system must, therefore, be capable of providing information that is:
+ ∙ accurate;
+ ∙ relevant;
+ ∙ timely;
+ ∙ complete;
+ ∙ concise;
+ ∙ appropriate cost-wise.
+=== PAGE 21 ===
+21
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+With this view, information is the initial resource for the decision-making process. This 
+process will transform information into action, just as an industrial process transforms raw 
+materials into finished products.
+ 
+Raw materials Processing Product Consumption
+Raw data Data processing Information Action
+With the informational approach, the decision-making process is strictly linked to informa-
+tion reluctance.
+b. The data-driven approach
+The previous approach is attractive and seems unobjectionable: it starts with a need for 
+information in order to set up a system to meet that need. However, it is almost unrea-
+listic! In fact, when it comes to information, it is often very challenging to define a need 
+in advance. Frequently, it is only when a problem had arises that we realise information is 
+needed to deal with the issue. Recognising the need beforehand would mean that the type 
+of decision to be considered is already in mind. For example, an aircraft crash may demon -
+strate the inadequacy of some information, but only that crash has highlighted this need. If 
+an engineer could have known that a technical component would fail, rather than finding a 
+way to be informed about the condition of this component, he or she would have fixed the 
+issue from its origin. The need was, in fact, recognised ex-post.
+This data-driven approach, therefore, suggests that the notion of need cannot be defined 
+in advance. It is, therefore, necessary to focus on the key phases of the information system:
+ ∙ data collection;
+ ∙ treatment;
+ ∙ storage;
+ ∙ dissemination according to the managers’ requests about the problems to be solved.
+The objective of this approach is to make all the information accessible to the manager. 
+Nonetheless, a significant limitation has emerged. The organisation structure is not flat. It is 
+composed of many functional and hierarchical sub-systems.
+At the functional level, each business function may have its own tools and needs.
+At the hierarchical level, a pyramid approach will emerge.
+The MIS must therefore meet the needs of the different strategic, tactical, and operational 
+levels and for each of the appropriate functions.
+There are several possible recipients depending on the position in the organisation:
+ ∙ leaders;
+ ∙ purchasing function;
+ ∙ production function;
+ ∙ sales function;
+ ∙ administrative function, etc.
+=== PAGE 22 ===
+22 23
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+ 
+/gid00005/gid00036/gid00045/gid00032/gid00030/gid00047/gid00042/gid00045/gid00046
+/gid00014/gid00036/gid00031/gid00031/gid00039/gid00032/gid00001/gid00040/gid00028/gid00041/gid00028/gid00034/gid00032/gid00045/gid00046
+/gid00020/gid00047/gid00028/gid00033/gid00033/gid00001/gid00040/gid00028/gid00041/gid00028/gid00034/gid00032/gid00045
+/gid00009/gid00048/gid00040/gid00028/gid00041/gid00001
+/gid00019/gid00032/gid00046/gid00042/gid00048/gid00045/gid00030/gid00032/gid00046
+/gid00007/gid00036/gid00041/gid00028/gid00041/gid00030/gid00032/gid00001
+/gid00028/gid00041/gid00031/gid00001/gid00028/gid00030/gid00030/gid00042/gid00048/gid00041/gid00047/gid00036/gid00041/gid00034
+/gid00017/gid00045/gid00042/gid00031/gid00048/gid00030/gid00047/gid00036/gid00042/gid00041/gid00001
+/gid00028/gid00041/gid00031/gid00001/gid00046/gid00048/gid00043/gid00043/gid00039/gid00052
+/gid00014/gid00028/gid00045/gid00038/gid00032/gid00047/gid00036/gid00041/gid00034/gid00001
+/gid00028/gid00041/gid00031/gid00001/gid00020/gid00028/gid00039/gid00032/gid00046
+/gid00007/gid00048/gid00041/gid00030/gid00047/gid00036/gid00042/gid00041/gid00046/gid00001/gid00047/gid00035/gid00028/gid00047
+/gid00041/gid00032/gid00032/gid00031/gid00001/gid00028/gid00041/gid00001/gid00010/gid00020
+/gid00020/gid00047/gid00028/gid00033/gid00033/gid00001/gid00039/gid00032/gid00049/gid00032/gid00039
+/gid00014/gid00028/gid00041/gid00028/gid00034/gid00032/gid00040/gid00032/gid00041/gid00047/gid00001/gid00039/gid00032/gid00049/gid00032/gid00039
+/gid00021/gid00042/gid00043/gid00001/gid00040/gid00028/gid00041/gid00028/gid00034/gid00032/gid00040/gid00032/gid00041/gid00047
+/gid00021/gid00052/gid00043/gid00032/gid00001/gid00042/gid00033/gid00001/gid00010/gid00020
+/gid00002/gid00045/gid00032/gid00028/gid00001/gid00042/gid00033/gid00001/gid00033/gid00048/gid00041/gid00030/gid00047/gid00036/gid00042/gid00041/gid00046
+The information system, therefore, encompasses every level of hierarchies and functional 
+areas. It leads to a form of heterogeneity that will gradually become problematic, leading to 
+new fields of research and progress.
+ B.  THE DEVELOPMENT OF THE FIELD
+The role of IS in companies is becoming increasingly important. In the early 1980s, many 
+companies referred to "Information systems departments" to designate the former depart -
+ment of computing. It reflected a step back from technological issues and an emphasis on 
+informational aspects. MIS is evolving along the topics described below.
+∙
+1. The development of the information resource
+This development remains a primary issue since it is right at the origin of decision-ma king. 
+In addition, the decision support systems are highlighted, and the notion of IT services 
+appears.
+∙
+2. The organisation itself
+The link between the information system and the organisational structure is considered a 
+vital issue, and they are indeed inseparable. The notion of IT organisations is put forward 
+in comparison with the management information system. IT organisations are intended to 
+frame the organisation and to enable understanding and change. The organisation and the 
+information system modelling appear to be necessary before any change to the process.
+∙
+3. The design of the information system
+The consideration for IS moves towards the design approach and the methods of implemen-
+tation. Global methods like the French Merise method, which refers to database model -
+ling and processes, appear in this course material. The evaluation of the information system 
+also becomes a topic of interest. In particular, to evaluate the return on investment of the 
+information system, a question arises: what is the real impact of information systems? It 
+
+=== PAGE 23 ===
+23
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+was, at this point, Robert Solow1 referred to productivity in the field of IT. He explained the 
+slowdown in productivity as the “discrepancy between measures of investment in informa-
+tion technology and measures of output at the national level” . In other words, he found that 
+investment in IT does not necessarily increase productivity at the macro or micro level. The 
+productivity paradox leads managers to take a critical view of IT investment and look care -
+fully at its potential return on investments.
+∙
+4. The emergence of strategic information systems
+The link between corporate strategy and the information system is emerging. Increasingly, 
+the information system contributes to strategic competitive advantage. Jean-Louis Le 
+Moigne2 argue that the strategic information system, which provides the information 
+needed to make strategic decisions, is actually different from the strategic information 
+system that performs an advantage over competitors. These concepts will be discussed in 
+Chapters 4 and 5.
+ C. THE CHALLENGES
+Over the past 50 years, information systems, driven by technical progress and increasing 
+demand from managers, have profoundly changed the way in which companies operate. 
+Computer scientists have assisted in providing access to a large volume of information 
+by relying on technologies. The role of information systems is now global and is likely to 
+increase further. There are various reasons for this.
+∙
+1. The importance of connected people
+By the end of 2019, there were almost nine billion mobile subscriptions worldwide, which 
+is the entire world population, according to the International Telecommunication Union. 
+Mobile phones, smartphones, email, video conf erencing, and tablets are all essential tools 
+for business. Phone sales are around 1,400 million per year, and despite a slight slowdown, 
+remain very high.
+ 
+Sales 
+in million
+400
+800
+1 200
+1 600
+0
+Smartphone sales Worldwide between 2010 and 2018
+(in million)
+2010 2011 2012 2013 2014 2015 2016 2017 2018
+1. American economist (Nobel Prize in 1987) known for his theory on economic growth.
+2. Specialist in systems science, engineering and artificial intelligence.
+
+=== PAGE 24 ===
+24 25
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+The volume of data exchanged by mobile devices, driven by the growth of video on the 
+Internet, has increased 20-fold over the last five years worldwide. By 2020, 10 Exabyte of 
+data will exchange each month. Cisco, a major network equipment manufacturer, predicts 
+high growth over the next few years due to the widespread use and development of mobile 
+phones and the use of video. In the future, this use of augmented and virtual reality should 
+maintain these growth rates. The hyperconnection of individuals has significant conse -
+quences regarding the information systems of companies.
+∙
+2. E-commerce
+The total turnover of e- commerce is estimated at 2,000 billion in 2019. Forecasts put it at 
+3.5 trillion in four years' time. The Coronavirus crisis is likely to increase this growth even 
+further. Currently, almost half of purchases are made from mobile phones.
+∙
+3. Support function of the activity
+Many companies developed and emerged today because of the adoption and diffusion of IS. 
+All e-commerce would be impossible without significant investment in IS. Companies like 
+Amazon or Google would clearly not exist. Today, the service sectors (finance, insurance, real 
+estate, travel agencies, medicine, and education) cannot work without IS. Similarly, retail 
+companies such as Carrefour, Mark & Spencer, and Walmart would not have been able to 
+introduce Click and Collect without IS. Manufacturing companies such as PSA, Air Liquide, 
+Renault, Airbus, and Valeo also need IS to survive and grow. There is a growing connection 
+between the ability of a company to mobilise and use IS and its ability to implement rele-
+vant strategies. It is what we will see in chapters 4, 5, and 6.
+∙
+4. The virtual company
+More and more companies are seeing their physical boundaries shrink. They are acquiring 
+a completely different shape because of the information system, such as integrated supply 
+chain, distance selling, teleworking, and subcontracting. The physical structure disappears, 
+leaving only coordination tools with IS.
+It is, therefore, clear that information systems as a whole, and the technological infrastruc-
+ture in particular, are paramount in today's world. We need to go into more detail on some 
+of the concepts mentioned in this first part.
+ II. Key concepts
+ A.  INFORMATION AND DECISION
+The principle of management is decision-making at any time. At any level of the company, 
+numerous decisions are being made. Information is the principle of any decision: deciding is 
+to convert information into action! For example, how do marketing managers decide to sell 
+a product based on the analysis of market and consumer needs? If good information does 
+not guarantee good decisions, we can legitimately fear that decision-making will be flawed 
+with wrong information.
+
+=== PAGE 25 ===
+25
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+Igor Ansoff distinguishes three main types of decisions:
+ ∙ strategic decisions that are made by top management often have a long-term impact and are somewhat irreversible. They are concerned about the company and its environment;
+ ∙ tactical decisions concern resource acquisition and management, i.e. fundraising and recruitment;
+ ∙ operational decisions concern the daily routines of the company, such as resupplying and resolving customer issues.
+Herbert Simon modelled the way in which individuals process information and eventually 
+make decisions: it is known as the decision-making theory.
+This model distinguishes three stages:
+ ∙ 1. Intelligence: collect information about the company and its environment;
+ ∙ 2. Design: decide on the criteria by which the decision are made;
+ ∙ 3. Choice of the best solution: the alternative solutions and constraints.
+Information is part of a cumulative process leading to the distinction between data, infor -
+mation, knowledge, and wisdom. It is also known as the DIKM hierarchy, sometimes repre-
+sented by a pyramid.
+ /gid00022/gid00041/gid00031/gid00032/gid00045/gid00046/gid00047/gid00028/gid00041/gid00031/gid00036/gid00041/gid00034
+/gid00004/gid00042/gid00041/gid00047/gid00032/gid00051/gid00047
+/gid00005/gid00028/gid00047/gid00028
+/gid00010/gid00041/gid00033/gid00042/gid00045/gid00040/gid00028/gid00047/gid00036/gid00042/gid00041
+/gid00012/gid00041/gid00042/gid00050/gid00039/gid00032/gid00031/gid00034/gid00032
+/gid00024/gid00036/gid00046/gid00031/gid00042/gid00040
+It is the direct result of a measurement. There are pure and simple facts, which can be collec-
+ted by a monitoring system or a person, within a database.
+Data alone does not allow decision-making on what action to take.
+Information is structured data, which adds meaning to the data and gives it context and 
+significance attributed to the meaning and interpretation of the data.
+Information helps the staff manager to make a decision on an action that needs to be taken.
+=== PAGE 26 ===
+26 27
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+Knowledge is the ability to use information strategically to achieve objectives. Knowledge 
+is a process of thinking based on the analysed information, ideas, values, and judgements 
+made by the consultant’s and peer’s experiences.
+Knowledge helps managers to compare the information with the organisational processes 
+and external environments. It allows a better understanding and a broader interpretation of 
+the phenomena, highlighted by the information.
+Wisdom is the final stage of the process. It is the capacity to choose objectives with values 
+within a larger social context. Wisdom involves being able to make judgements and deci -
+sions without thought. It is an integrated knowledge.
+Senior managers are able to use wisdom. It requires years of experience.
+Below is the case of an information systems director discovering the failure for the past 
+month:
+Data Information Knowledge
+• 56 interventions
+• 197 inopportune stops
+• 10 temporary workers
+Very high increase of problems linked 
+with the arrival of temporary workers.
+The lack of training of temporary workers 
+has led to repeated errors resulting from 
+non-compliance with procedures.
+cautioncaution
+Make sure to not mix data with information and information with knowledge.
+More than in other fields, Information Quality (IQ) is crucial in IT. During automated process-
+ing, it is difficult to find and correct inaccurate or false information. Retrieving information 
+that has been deviated is a costly task for human agents, unreliable and time-consuming.
+The acronym GIGO, Garbage In Garbage Out, summarises this need for quality. It means 
+that if the data is inferior at the input of the processing, the result will also be lesser. The 
+particularity of computer science is that it can process false or worthless information with a 
+deceptive precision of 10 or 20 decimal places. Reliability and accuracy of processing should 
+not be confused with validity of results.
+The IQ depends on its usefulness to the user; if it is useful or valuable, and its price. The 
+information must be:
+ ∙ relevant, i.e. it meets the needs of the recipient;
+ ∙ exact, i.e. it reflects reality;
+ ∙ precise, in the sense that it leaves no room for interpretation;
+ ∙ intelligible, i.e. understandable by its user;
+ ∙ timeliness, i.e. updated ;
+ ∙ available, i.e. accessible at the right time and usable.
+It can also be exhaustive or partial, i.e. complete or not, protected or public.
+=== PAGE 27 ===
+27
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+Seven criteria can be employed to judge the information quality.
+ ∙ 1. The cost of information
+All information has a cost, and it should not exceed the benefit derived from knowing the 
+information. Thus, if a piece of information costs 100 and only gains or saves 10, knowing 
+it is inconsequential and its value is negative.
+ ∙ 2. The value of information
+The value of company information must be assessed for two reasons:
+ ‒ knowing the value of information allows better prioritisation and visibility. Providing 
+too much information is as inefficient as providing too little. All IT applications are 
+either run by humans or result in humans with limited processing capabilities. It is not 
+necessary to provide them with all the information but only those which justify it by 
+their importance or their value;
+ ‒ IAS/IFRS require the recognition of intangible capital as a fixed asset. Information is 
+part of this intangible capital.3
+ ∙ 3. Capitalisation of information
+Information should be stored permanently. Not having kept information that could still 
+be useful is a waste. At best, there is an extra cost to acquire it again. At worst, information 
+is lost, and the company has to do without it.
+ ∙ 4. Validation of information
+False information can cause much more damage to the company than the absence of 
+relevant information. Checking the process before entering the IS or prior to its use 
+improves data accuracy.
+ ∙ 5. Accessibility of information
+Information that is not accessible is useless. Again, this is worse than no information 
+at all. The IS knows that the information is stored. It no longer seeks to acquire it and 
+assumes it is integrated into the management processes. The business unit which should 
+use it ignores its existence or cannot access it and, therefore, does not integrate it.
+ ∙ 6. Protection of information
+If the information has value for the company, it often has more for external parties. 
+Competitors must have limited access to the information. It is also not desirable that 
+the company's employees access information that is not useful to them in order to avoid 
+tensions or misconduct.
+3. The theory of the "network company" mainly values the links that connects the company to its individual 
+third parties. This value explicitly includes all the information in the information system that enables these 
+links, such as customer history and profiling.
+=== PAGE 28 ===
+28 29
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+ ∙ 7. The archiving and contextualisation of information
+The date and circumstances of the acquisition or production of information should be 
+recorded with the information itself. Information that is outdated and out of context cannot 
+be employed in historical or prospective analyses.
+Information is the basis of all management processes, whether they involve forecasting, 
+organising, coordinating, planning, or controlling. An organisation manages information of 
+all kinds: commercial, economic, technical, financial, social, cultural, etc. This information 
+relates to its activity, environment, and relations with the various actors.
+The coherence and effectiveness of the organisation, whether it is a company, an administra-
+tion, an association, or a community, depend on the way in which information is conveyed 
+and linked to the various activities. This information will then influence the way decisions 
+are made.
+There is an interaction between the decision structure and the information structure. 
+Indeed, the information available to the decision-maker conditions his or her decision. 
+Moreover, the information structure resembles what the decision-maker(s) expect. The 
+structure of the IS is the result of how managers want the collection, processing, conserva-
+tion, and dissemination of information. It depends on how they perceive the organisation’s 
+flow of information across functional areas and levels of hierarchies.
+The challenge is to ensure all users have meaningful, useful information at an acceptable 
+cost.
+ B.  THE NOTION OF A SYSTEM
+The IS is an organised set of methods, human resources and equipment designed to :
+ ∙ collect: enter manually or automatically;
+ ∙ process: transforming information to meet expectations;
+ ∙ memorise: recording and storing information;
+ ∙ transmit or disseminate the various types of data needed for an organisation to work.
+The IS is made up of all the elements allowing the management, storage, processing, trans-
+port and distribution of information within an organisation; in the context of this teaching 
+unit it is a firm.
+The architecture of an IS includes:
+ ∙ a set of IT "components": hardware, software, networks, databases, technical procedures (articulation between manual and automated processing);
+ ∙ a set of human "components": the users (who use the system to perform their tasks) or the information systems specialists who design, implement or administer applications 
+and users’ roles;
+ ∙ data: signs and symbols derived directly from the observation of facts.
+
+=== PAGE 29 ===
+29
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+ 
+/gid00010/gid00015/gid00007/gid00016/gid00019/gid00014/gid00002/gid00021/gid00010/gid00016/gid00015
+/gid00020/gid00026/gid00020/gid00021/gid00006/gid00014
+/gid00033/gid00042/gid00045/gid01145
+/gid00020/gid00047/gid00028/gid00514
+/gid01175/gid00006/gid00051/gid00043/gid00032/gid00045/gid00047/gid00046/gid00001/gid00042/gid00045/gid00001/gid00048/gid00046/gid00032/gid00045/gid00046/gid01176
+/gid00014/gid00028/gid00047/gid00032/gid00045/gid00036/gid00028/gid00039
+/gid01175/gid00040/gid00028/gid00030/gid00035/gid00036/gid00041/gid00032/gid00046/gid01142/gid00001/gid00046/gid00048/gid00043/gid00043/gid00042/gid00045/gid00047/gid00046/gid01142/gid00001/gid00032/gid00047/gid00030/gid01141/gid01176
+/gid00020/gid00042/gid00517/gid00050/gid00028/gid00045/gid00032/gid00001/gid00028/gid00041/gid00031/gid00001/gid00043/gid00045/gid00042/gid00030/gid00032/gid00031/gid00048/gid00045/gid00032/gid00046
+/gid01175/gid00043/gid00045/gid00042/gid00034/gid00045/gid00028/gid00040/gid00046/gid01142/gid00001/gid00040/gid00032/gid00047/gid00035/gid00042/gid00031/gid00046/gid01176
+/gid00005/gid00028/gid00047/gid00028
+/gid01175/gid00038/gid00041/gid00042/gid00050/gid00039/gid00032/gid00031/gid00034/gid00032/gid01142/gid00001/gid00033/gid00045/gid00028/gid00040/gid00032/gid00050/gid00042/gid00045/gid00038/gid00046/gid01142/gid00001/gid00032/gid00047/gid00030/gid01141/gid01176
+/gid00002/gid00030/gid00044/gid00048/gid00036/gid00045/gid00032/gid00001/gid00036/gid00041/gid00033/gid00042/gid00045/gid00040/gid00028/gid00047/gid00036/gid00042/gid00041/gid00001
+/gid01175/gid00030/gid00042/gid00039/gid00039/gid00032/gid00030/gid00047/gid01176
+/gid00043/gid00045/gid00042/gid00030/gid00032/gid00046/gid00046/gid00001/gid00036/gid00041/gid00033/gid00042/gid00045/gid00040/gid00028/gid00047/gid00036/gid00042/gid00041
+/gid01175/gid00047/gid00045/gid00028/gid00041/gid00046/gid00033/gid00042/gid00045/gid00040/gid01176
+/gid00020/gid00047/gid00042/gid00045/gid00032/gid00001/gid00036/gid00041/gid00033/gid00042/gid00045/gid00040/gid00028/gid00047/gid00036/gid00042/gid00041
+/gid01175/gid00030/gid00042/gid00041/gid00046/gid00032/gid00041/gid00047/gid01176
+/gid00020/gid00035/gid00028/gid00045/gid00032/gid00001/gid00036/gid00041/gid00033/gid00042/gid00045/gid00040/gid00028/gid00047/gid00036/gid00042/gid00041
+/gid01175/gid00029/gid00045/gid00042/gid00028/gid00031/gid00030/gid00028/gid00046/gid00047/gid01176
+source : Robert Reix, Système d'information et management des organisations, Éditions Vuibert.
+To be more specific, we have provided below more detailed technical explanations.
+The IS is built with the data used by the company and a coherent and structured set of 
+resources (procedures, hardware, software, IT personnel, occupations, or user) which enable 
+operations to be carried out on data acquisition or collection, processing, storage and dis -
+semination, and supporting the formats that the information may take, i.e. text, image, or 
+any multimedia support (sound, video, etc.).
+An IS is, therefore, very different from a computer system (on its own) since it also includes 
+human resources and data.
+The IS exists aside from the organisational context: whether it concerns an individual user, a 
+group of people, an organisation or several distinct organisations, or whether the framework 
+is individual, collective, organisational, or inter-organisational.
+Its cost often varies between 1% to 5% of turnover. The IS must be efficient and improve the 
+quality of information. It must be fast and effective: that is to say, used and must fulfil users’ 
+needs. The IS must have an actual impact on the decision. It must increase the performance 
+of the decision and, thus, bring better overall profitability to the system.
+ C. COMPUTER SCIENCE
+Computer science is a primary component of Information Systems, but the two concepts 
+should not be confused. Computer science refers to the science of rational information pro-
+cessing, specifically by electronic machines. Information systems are broader than computer 
+science. This term points out the material dimension of the information system, i.e. the 
+infrastructure dimension.
+
+=== PAGE 30 ===
+30 31
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+∙
+1. Data processing
+From the telephone to the typewriter or calculator, since the 1960s, we have witnessed the 
+rise of electronic information processing, which is shaking up not only individual working 
+practices but also the structure of organisations.
+Information technology is the set of techniques for managing information. Managing infor-
+mation means collecting, capturing, storing, processing, and transmitting information in 
+the form of data.
+These technologies are based on the principle of binary coding, which tends to unify the 
+means of processing and storage of information.
+Information technology consists of:
+ ∙ hardware (computers, peripherals, workstations, servers);
+ ∙ intangible elements (software, databases);
+ ∙ communication networks (telephone lines, cables, optical fibres).
+The properties of information technology are characterised by four axes:
+ ∙ time compression: the speed of processing is much faster than human capacity;
+ ∙ compression of space: in addition to speed, huge amounts of information can be transmitted anywhere in the world;
+ ∙ multiple storage capacities on magnetic (DD) and optical (DVD) media. One DVD can contain 24 encyclopaedias!
+ ∙ flexibility of use through digitisation;
+ ∙ from a computer point of view, it is possible to represent any data in any form. There are specific units for storing data. Secondly, any data can be represented in a computerised 
+form, which is necessary for every automated processing.
+In theory, the unit of measurement for information is Shannon (symbol: Sh), named after 
+the famous mathematician who theorised the value of information. And in practice, this 
+information is based on the most infinitesimal division possible, namely the binary digit or 
+bit. This data can only take two values: 0 or 1.
+The combination of several bits increases the number of possibilities, which potentially 
+enriches the informational dimension. Thus, with 2 bits, it will be possible to represent four 
+distinct situations: 00, 01, 10, 11, or 2^2. And with 3 bits, eight distinct possibilities can be 
+distinguished: 000, 001, 010, 011, 100, 110, 111, i.e. 2^3.
+The actual unit of work in the computer world is to combine 8 bits to create a Byte (B). A 
+byte can represent 256 different values, i.e. 2^8. As in many measurement systems, prefixes 
+are used to identify different levels:
+ ∙ the kilobyte or KB will be 1,000 bytes;
+ ∙ the megabyte or MB will be 1,000 KB;
+ ∙ per gigabyte or 1000 MB;
+ ∙ the terabyte or 1,000 GB;
+ ∙ the petabyte or 1,000 TB ;
+ ∙ l'exabyte or 1,000 PB;
+=== PAGE 31 ===
+31
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+ ∙ the zeta-byte or 1 000 ZB ;
+ ∙ the yottabyte or 1,000 YB.
+The last mentioned units are far beyond human capacity.
+Example
+Google offers a free mailbox. Each user can store 15,000 MB or 15 GB per user. 
+There are currently 200 million users. The potential capacity that Google needs 
+if each user utilised the full capacity available to them is, therefore, 15 GB × 
+200 million or 3 billion GB or 3 exabytes.
+The only issue is to know how to handle prefixes properly so it does not look awkward. For 
+example, you would not say that a disk capacity is 2,000 MB, but rather just 2 GB; just as 
+you would not say that you have walked "2 million millimetres", but rather just 2 kilometres.
+∙
+2. Key elements of a technology infrastructure
+The term IT refers to the technological aspects and, therefore, to the computing dimension 
+of the information system. This dimension is undoubtedly essential but is not very much 
+valued in your final exam. Other aspects are much more crucial, such as the strategic dimen-
+sion of IT. The study of the technical aspects, which are also associated with the expres -
+sion of technological infrastructure or architecture, will be covered in course 4 in a specific 
+chapter. We present some basic knowledge below, which will help us better understand the 
+contexts of the management of information systems.
+A technology infrastructure can be characterised by four basic components:
+ ∙ materiality;
+ ∙ the data;
+ ∙ software;
+ ∙ network.
+A company rely on the combination of those four components to drive its strategy.
+ 
+Strategic goals
+of the company
+Functional
+processes
+So/f_tware
+Organizations 
+from market-sectors
+(except public sector)
+Information
+Systems
+Equipment
+Data management
+Telecommunications
+Firms tend to imitate each other. Theorists call the phenomenon “isomorphism” . It explains 
+why significant improvements quickly spread to every stakeholder. Therefore, in regard to the 
+final exam, it is particularly crucial to know the contemporary mainstream IT solutions. It will 
+help you to analyse whether a topic is more or less aligned with what most companies do.
+=== PAGE 32 ===
+32 33
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+We can understand technology in two ways: as a technology and as a service.
+The technological approach will not be covered in the final exam. However, it is helpful to 
+have a solid database. As a candidate, you should focus on the second approach: the services 
+provided. These services include the following elements:
+ ∙ technology platforms, which include mainframe, local, laptop and desktop computers, smartphones and applications that are internal and/or accessible locally or remotely via 
+an intranet, extranet, or the Internet;
+ ∙ telecommunications services, which enable the transmission of data, voice, and images over short and very long intercontinental distances;
+ ∙ data management services, which store, manage, and analyse company data;
+ ∙ application software, which offers the possibility to process in synchronous and/or asynchronous operations and processes and the structuring of various business and 
+operational activities.
+From a technological point of view, the following main phases will be identified:
+Mainframe systems
+ 
+Mainframe systems
+(from 1959 to present)
+From the 1960s onwards, mainframe computers gradually became powerful enough to be 
+connected to thousands of terminals remotely using communication protocols and data 
+transmission. In most cases, hardware and software manufacturers developed these proto -
+cols, which are then called "proprietary". The user company is thus technologically bound to 
+its supplier, and any change is very complex and costly.
+Personal computers
+ 
+Personal Computers 
+(from 1981 to present)
+The appearance of the IBM Personal Computer (PC) in 1981 is usually considered the begin-
+ning of the PC era: it was the first machine widely adopted by businesses. At first, using the 
+DOS operating system, a text-based command language. Later, with the Windows oper -
+ating system, the Wintel PC – the computer with an Intel microprocessor and Windows 
+operating system software – became the standard desktop personal computer. In 2020, 
+there were an estimated two billion PCs across the globe (according to ZDNet). Each year, 
+=== PAGE 33 ===
+33
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+250 million new PCs are sold, of which 90% run a version of Windows and 10% run other 
+operating systems. This level of sales has been steadily declining for the past five years. 
+The proliferation of Wintel platforms is declining because of the growth of mobile devices. 
+Nearly four billion people own a smartphone and/or tablet and most access the Internet 
+through these mobile devices.
+The client-server
+ 
+Client’s server 
+(from 1983 to present)
+In client-server computing, several desktops or laptops, also called "clients", are networked 
+to powerful servers that provide clients with a range of services and capabilities. Computer 
+processing divides between these two types of machines. The client is the user’s point of 
+entry, while the server typically process and store shared data and serves up web pages and 
+manages network activities.
+Most large companies use multi-tiered client-server architectures (often called N-tier), 
+in which the work of the entire network balances over several different levels of servers, 
+depending on the kind of service requested.
+The Internet age
+ 
+Mainframe
+Internet
+=== PAGE 34 ===
+34 35
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+With the proliferation of local area networks, the integration of disparate elements, specifi-
+cally for large organisations became problematic. As the Internet developed, the Transmission 
+Control Protocol/Internet Protocol (TCP/IP) networking standard was applied to tie dispa -
+rate networks together. The resulting IT infrastructure links different parts of computer 
+hardware and smaller networks into an enterprise-wide network so that the information can 
+flow freely across the organisation and between the firm and other organisations.
+The cloud
+ 
+Infrastructure de type cloud
+(de 2000 à nos jours)
+Internet
+Hardware
+Logiciels
+Services
+Since the early 2000s, the growing bandwidth power of the Internet appears with its capa-
+city to carry a large number of signals of all types (voice, data, and images). This power of 
+diffusion has pushed the client/server model one step further towards Cloud Computing 
+Model. Cloud computing refers to a model that provides fast and easy access to a shared 
+pull of computing resources (computers, storage, applications, and services) over a network 
+(often the Internet). These"clouds" of computing resources can be accessed on an as-needed 
+basis from any device, anywhere, on demand, as long as there is an Internet connection. 
+Cloud computing is currently the fastest-growing form of computing, with companies 
+spending about $200 billion in corporate spending on cloud services by 2020. Thousands or 
+even hundreds of thousands of computers are stored in cloud data centres. And they can be 
+accessed by desktops, laptops, tablets, smartphones, and other internet-connected devices. 
+Companies and individuals are increasingly getting used to working in these infrastructures.
+In its purest form, the heart of the information system concerns data processing. In order to 
+understand all its aspects, it is necessary to look more closely at the two technical concepts 
+behind these expressions: databases and processes, which will be the subject of Chapters 2 
+and 3, respectively.

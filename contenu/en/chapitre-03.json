@@ -1,0 +1,169 @@
+{
+  "numero": 3,
+  "titre": "Processes",
+  "description": "This chapter defines the concept of process, its categories (business, supporting, control) and its link with the information system. It then reminds the reader of process modelling with the Merise method (event, synchronisation, operation) and the UML notation (use case, interaction and activity diagrams).",
+  "fiches": [
+    {
+      "titre": "I. The concept of process",
+      "contenu": "**Expected competency:** participate in the creation of an organisation's application mapping. In the Management of Information Systems class, the process appears to be an essential notion.\n\n### Definitions\n\n- **Process**: a set of actions or steps taken in order to achieve a particular end.\n  - It uses different inputs or resources: **material**, **human** and **informational** resources.\n  - It ends with a **product or service** intended for a customer or a user.\n  - It is **replicable**: it constitutes the basis on which an organisation, company, administration, or any other actor can exist and create value.\n- **Process-based approach**: carrying out complementary activities in order to satisfy users.\n- **Hierarchical-functional organisational structure**: how most companies are organised, around functions dedicated to specific tasks (e.g. Procurement, Production, Sales, Accounting, under a CEO).\n\n### Key points\n\n**A. Definition**\n\n- In practice, many processes can be linked to each other in organisations: the inputs may come from an internal or the upstream process, while the outputs may be external or a downstream process.\n- A process-based approach seems obvious, but it does not reflect how most companies work: they are usually organised around functions.\n- Functions: *Procurement* (purchasing materials and other consumables), *Production* (manufacturing goods or creating services for sales), *Sales* (customer relations and marketing), *Administration* (overall management).\n- For a single sale to a customer, different functions could be involved in a functional order, **transversal**, or even more complicated way. The current trend is towards **just-in-time** production, which means after a specific order is made and not in advance: the company must be fast, keep the quality high and execute its processes correctly to ensure client satisfaction.\n- **Illustration of a transversal process** (personalised customer order): taking the order (Customer Service) → submit a quote (Sales Department) → solvency check (Finance Department) → purchase of the required materials (Procurement Department) → making the offer (Production Department) → deliver to the customer (Delivery Service).\n\n![Illustration of a transversal process: functions of the company and steps of a personalised customer order](/figures/fhh-p050-1.png)\n*Figure: illustration of a transversal process — source: FHH.pdf, p. 50*\n\n```mermaid\nflowchart LR\n    A[\"Taking the order: Customer Service\"] --> B[\"Submit a quote: Sales Department\"]\n    B --> C[\"Solvency check: Finance Department\"]\n    C --> D[\"Purchase of the required materials: Procurement Department\"]\n    D --> E[\"Making the offer: Production Department\"]\n    E --> F[\"Deliver to the customer: Delivery Service\"]\n```\n\n*Schema: steps of a personalised customer order and the functions involved — based on FHH.pdf, p. 50*\n\n**B. Classification of processes** (three basic categories)\n\n1. **Business processes**: correspond to the company's core competency and how these processes contribute to achieving it; they are linked to customer needs and satisfaction. This dimension is a priority since it is the one that is likely to enable the company to create value in relation to its competitors. There are not many business process types, and they are quite similar from one company to another. During the final test, the candidate must demonstrate a good understanding of business processes and of the context in which the organisation is. *Course example: an online retailer could shape three business processes: carry out the customer order, stocking products in shops, and deliver the order.*\n2. **Supporting processes**: the set of processes that provide resources to other processes, and in particular to business processes. They transcribe an internal activity, generally transversal, which ensures the smooth running of the company. They **do not create value that can be directly perceived by the customer**, but they contribute to the success of business processes and are vital. They relate to human resources, infrastructure, the working environment, and the provision of information. Examples: provision of resources (especially financial); human resources management (training, recruitment, etc.); management and maintenance of infrastructure; management of the working environment.\n3. **Control processes (also called management processes)**: concern the company's managers and the system in which they lead the organisation towards its strategic goals. Managers can check the consistency of the decisions made compared to the pursued objectives. **The result is a decision; the primary resource is information.**\n\n```mermaid\nflowchart TD\n    A[\"Processes of the company\"] --> B[\"Business processes\"]\n    A --> C[\"Supporting processes\"]\n    A --> D[\"Control processes\"]\n    B --> B1[\"Core competency and customer satisfaction\"]\n    C --> C1[\"Provide resources, no value directly perceived by the customer\"]\n    D --> D1[\"Result: a decision, primary resource: information\"]\n```\n\n*Schema: the three categories of processes — based on FHH.pdf, p. 50-51*\n\n**C. The link between process and information system**\n\n- A process is a sequence of activities carried out by different people: it requires **coordination** to avoid delays and errors, which is only possible with **information flow**. The information system helps people coordinate prior to any process.\n- The information system also serves as a means of **traceability and proof** to follow the progress of a physical process.\n- Role of information: it **triggers** the process or its components; it allows for **control** of the process; it is often the **result** provided by the process.\n- Studying information processing processes is similar to the study of physical processes; information system methodologies also help to design or map the production cycles and processes.\n- Fundamental relationship between data and processing: the treatments, which constitute the processes themselves, are based on database manipulation.\n- It is crucial to define which **rights** to provide to individuals on the data processing. **Four fundamental rights**: the right to question, the right to create records, the right to update and the right to delete.\n\n```mermaid\nflowchart TD\n    A[\"Information flow of the IS\"] --> B[\"Coordination of activities\"]\n    A --> C[\"Traceability and proof\"]\n    A --> D[\"Triggers the process\"]\n    A --> E[\"Allows for control of the process\"]\n    A --> F[\"Result provided by the process\"]\n```\n\n*Schema: role of information and of the IS in a process — based on FHH.pdf, p. 51-52*"
+    },
+    {
+      "titre": "II. Reminders on process modelling",
+      "contenu": "Modelling is a vital stage in the process definition: during improvement phases, it helps to figure out the actual world and activities in an organisation.\n\n### Definitions\n\n- **Merise (the result event approach)**: method reminded from the course UE 118; a **conceptual** model that aims to show **WHAT** the process is through its different activities. Based on three fundamental notions: the **event**, the **synchronisation** and the **operation**.\n- **Event**: a change agent or stimulus that has consequences linked to the information systems. The set of properties that characterise the event is named a **message**.\n- **Synchronisation**: the continual process of keeping a record type identical between two or more systems; it assures congruence between each source of data and its different endpoints. The events must check **activation rules** to trigger an operation; these are logical statements made of **AND** and **OR**.\n- **Operation**: a set of actions performed by the information system in response to an event or a triggered event. It is continuous (it should not expect new events or show in-between results) and is a set of autonomous tasks.\n- **Emission rules**: the conditions under which an operation produces one or more internal events or results as output. These results can become events for new operations. An operation is identified by a name.\n- **UML**: offers 13 different standardised diagrams, some of them more specific to process modelling.\n\n```mermaid\nflowchart LR\n    A[\"Event: external, internal or temporal\"] --> B[\"Synchronisation: activation rules AND and OR\"]\n    B --> C[\"Operation\"]\n    C --> D[\"Emission rules\"]\n    D --> E[\"Resulting events\"]\n```\n\n*Schema: sequence event, synchronisation, operation in Merise — based on FHH.pdf, p. 52-54*\n\n### Key points\n\n**A. Merise: types of events**\n\n- **External**: comes from the outside world; it is an event because the company set up some rules to treat it (e.g. a complaint is an external event if there is an organised procedure for dealing with customer complaints; if not, actors improvise).\n- **Internal**: the stimulus is generated either within the process itself or the functional area.\n- **Temporal**: a specific deadline (the end of the year) or recurrent ones (the end of each month) to which a reaction from the organisation is associated. It results from the **company's choice** (e.g. a reminder notification at the end of a 30-day period: the \"30 days\" is a contingent value; the conceptual event is the end of the deadline) or from **the law** (e.g. the year-end date of a balance sheet, 31st of December).\n- The event creates a pattern of steps to follow; it carries information that may be managed by the database system or may result in data disclosure internally or externally.\n- Course examples: externals = the sales department receives a new order, booking a room in a hotel; internals = create a delivery note, balance settlement notice; temporals = at the end of the day, at the end of the month, deadline.\n\n**B. UML notation**\n\n```mermaid\nflowchart TD\n    A[\"UML: 13 standardised diagrams\"] --> B[\"Use case diagrams\"]\n    A --> C[\"Interaction diagrams\"]\n    A --> D[\"Activity diagrams\"]\n    C --> C1[\"Sequence diagram\"]\n    C --> C2[\"Communication diagram\"]\n    C --> C3[\"Timing diagram\"]\n```\n\n*Schema: the UML diagrams presented for process modelling — based on FHH.pdf, p. 56-61*\n\n1. **Use case diagrams**: a specific way of using a system, giving a functional and external view. The title appears on the top; the system is isolated from the external world by a frame; users or **actors** are represented **outside the frame** (little man symbols with names underneath, or rectangles with the actor stereotype). Use cases can be represented by an **ellipse** or by a **square** with two parts (the name, and optional attributes). There is no specific order to follow. Two types of relationships: stereotypical dependency and generalisation/specialisation. The two primary stereotypes are **inclusion** (case X is included in case Y if the behaviour described by X is included in the behaviour of Y; dotted arrow; it offers the possibility of breaking down a complex case into simpler sub-cases) and **extension** (if the behaviour of X can be extended by the behaviour of Y; often conditional and represented by a note).\n2. **Interaction diagrams**: they bridge the gap between the activity and class diagram approaches; they map how instances within a system interact to achieve specific functionality. Participants are represented by a **lifeline**. Two primary diagrams: the **sequence diagram** (a more temporal view, time flowing from top to bottom, prefix \"sd\") and the **communication diagram** (a spatial perspective of the relationships between lifelines, prefix \"com\"). A **timing diagram** is for systems that are constrained by time (real-time system), for example an entrance badge reader. **Synchronous** messages (the sender is blocked until it has the response; closed arrow) and **asynchronous** messages (open arrow). An unexpected or abnormal interruption is symbolised by a cross.\n3. **Activity diagrams**: they allow the modelling of sequential processes; linked to the **Model Driven Architecture (MDA)** developed by the Object Management Group (OMG). Elements of control flows: **activities** (rounded rectangle; they can be nested hierarchically, which is referred to as a composite activity) and **transitions** (solid arrows, crossed atomically with no discernible duration). **Guards**, noted in square brackets, condition a transition; if several transitions are simultaneously passable, the choice is indeterminate (it is preferable to ensure that only one at a time is traversable); the **[else]** clause is validated if and only if all the other guards of the transitions having the same source are false. A **junction point** symbolised by a diamond expresses a control flow switch.\n\n![Extract from an activity diagram centred on control flows (swimlanes Client, Accounting, Store)](/figures/fhh-p062-1.png)\n*Figure: extract from an activity diagram centred on control flows — source: FHH.pdf, p. 62*\n\n![Extract from an activity diagram with guards and a junction point (PIN entry)](/figures/fhh-p062-2.png)\n*Figure: conditional control structure with guards — source: FHH.pdf, p. 62*\n\n**C. Process improvement**\n\nProcess modelling allows us to understand the content of each process and then consider improvements. This improvement approach refers to process reconfiguration. Objectives: save on the means used, reduce the time needed, improve quality, improve customer value. Information system tools are invaluable in enabling this reconfiguration: shared databases, digitisation, character recognition tools, expert systems, etc.\n\n```mermaid\nflowchart LR\n    A[\"Process modelling\"] --> B[\"Understanding the content of each process\"]\n    B --> C[\"Process reconfiguration\"]\n    C --> D[\"Save on the means used\"]\n    C --> E[\"Reduce the time needed\"]\n    C --> F[\"Improve quality\"]\n    C --> G[\"Improve customer value\"]\n```\n\n*Schema: from modelling to process reconfiguration — based on FHH.pdf, p. 63*\n\n### Examples / formulas\n\n- **Application No. 1 (student equivalences at a university)**: management rule 1: all student applicants must be screened for eligibility; management rule 2: the jury can only take place after an assessment by a professor acting as a reviewer; management rule 3: at the end of the jury, equivalence is accepted or rejected; business rule 4: the equivalence jury meets the 1st Monday of the month.\n\n![Conceptual treatment model (CTM) of the equivalence request](/figures/fhh-p055-1.png)\n*Figure: conceptual treatment model (CTM) of Application No. 1 — source: FHH.pdf, p. 55*\n\n- **Example of a sequence diagram**: cash withdrawal from an ATM between customer, ATM and bank.\n\n![Sequence diagram of a cash withdrawal from an ATM](/figures/fhh-p060-1.png)\n*Figure: sequence diagram of a cash withdrawal from an ATM — source: FHH.pdf, p. 60*\n\n- **Reconfiguration**: before, documents processed sequentially by three functions, **500 people** to carry out all intermediate tasks; after, a distributed database allowing to remove intermediate steps and a sequential paper flow, **125 people**.\n\n![Reconfiguration of a purchasing process, before (500 people) and after (125 people)](/figures/fhh-p063-1.png)\n*Figure: reconfiguration of a purchasing process, before and after — source: FHH.pdf, p. 63*"
+    }
+  ],
+  "flashcards": [
+    {
+      "question": "What is a process?",
+      "reponse": "A set of actions or steps taken in order to achieve a particular end. It uses material, human and informational resources, and ends with a product or service intended for a customer or a user; it is replicable."
+    },
+    {
+      "question": "What are the three basic categories of processes?",
+      "reponse": "Business processes, supporting processes and control (or management) processes."
+    },
+    {
+      "question": "What is the characteristic of supporting processes?",
+      "reponse": "They provide resources to other processes, in particular business processes. They do not create value that can be directly perceived by the customer, but they are vital (human resources, infrastructure, working environment, provision of information)."
+    },
+    {
+      "question": "What are the result and the primary resource of a control process?",
+      "reponse": "Its result is a decision and its primary resource is information."
+    },
+    {
+      "question": "What role does information play in a process?",
+      "reponse": "It triggers the process or its components, it allows for control of the process, and it is often the result provided by the process."
+    },
+    {
+      "question": "What are the four fundamental rights over data processing?",
+      "reponse": "The right to question, the right to create records, the right to update and the right to delete."
+    },
+    {
+      "question": "On which three notions is the Merise modelling of processes based?",
+      "reponse": "The event, the synchronisation and the operation. This conceptual model shows WHAT the process is."
+    },
+    {
+      "question": "What are the three types of events in Merise?",
+      "reponse": "External events (coming from the outside world), internal events (generated within the process or the functional area) and temporal events (specific or recurrent deadline, resulting from the company's choice or from the law)."
+    },
+    {
+      "question": "What does synchronisation express and what are activation rules made of?",
+      "reponse": "It allows several events that are necessary to trigger an operation to be combined. Activation rules are logical statements made of AND and OR."
+    },
+    {
+      "question": "What is the difference between a synchronous and an asynchronous message in UML?",
+      "reponse": "With a synchronous message the sender is blocked until it has the response (closed arrow); with an asynchronous message it is not (open arrow)."
+    }
+  ],
+  "questions": [
+    {
+      "enonce": "Which of these resources is NOT mentioned as an input of a process?",
+      "reponses": [
+        "Material resources",
+        "Human resources",
+        "Informational resources",
+        "Legal resources"
+      ],
+      "indexBonneReponse": 3,
+      "explication": "The course mentions three types of resources: material, human and informational."
+    },
+    {
+      "enonce": "Which category of processes corresponds to the company's core competency and to the creation of value in relation to competitors?",
+      "reponses": [
+        "Control processes",
+        "Business processes",
+        "Supporting processes",
+        "Maintenance processes"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "Business processes are linked to customer needs and satisfaction and are likely to enable the company to create value in relation to its competitors."
+    },
+    {
+      "enonce": "Why is information flow indispensable to a process?",
+      "reponses": [
+        "Because it replaces people",
+        "Because it coordinates the activities carried out by different people to avoid delays and errors",
+        "Because it removes the need for databases",
+        "Because it always reduces the number of activities"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "A process is a sequence of activities carried out by different people; its coordination is only possible with information flow."
+    },
+    {
+      "enonce": "A reminder notification issued at the end of a 30-day period in the company is an event that is:",
+      "reponses": [
+        "External",
+        "Temporal, resulting from the company's choice",
+        "Temporal, resulting from the law",
+        "Internal, with no deadline"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "The course gives this example as a temporal event due to the company's choice; the year-end of a balance sheet on 31st December, on the other hand, results from the law."
+    },
+    {
+      "enonce": "The activation rules of synchronisation are logical statements made of:",
+      "reponses": [
+        "AND and OR",
+        "IF and THEN only",
+        "XOR and NOT only",
+        "SELECT and UPDATE"
+      ],
+      "indexBonneReponse": 0,
+      "explication": "The course specifies that events must check activation rules, logical statements made of AND and OR, to trigger an operation."
+    },
+    {
+      "enonce": "What is an operation in Merise?",
+      "reponses": [
+        "A recurrent temporal event",
+        "A continuous set of actions performed by the IS in response to an event, producing results according to emission rules",
+        "A UML use case diagram",
+        "An activation rule"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "An operation is a continuous set of autonomous tasks; it produces events or results under conditions called emission rules."
+    },
+    {
+      "enonce": "In a UML use case diagram, where are the actors represented?",
+      "reponses": [
+        "Inside the frame of the system",
+        "On the transitions",
+        "Outside the frame of the system",
+        "Only in a note"
+      ],
+      "indexBonneReponse": 2,
+      "explication": "The frame isolates the system from the external world; users or actors are represented outside the frame."
+    },
+    {
+      "enonce": "What is the difference between a sequence diagram and a communication diagram?",
+      "reponses": [
+        "The first shows the temporal view, the second the spatial view of the lifelines",
+        "The first shows the spatial view, the second the temporal view",
+        "The first concerns classes, the second activities",
+        "They cannot model the same interaction"
+      ],
+      "indexBonneReponse": 0,
+      "explication": "A sequence diagram offers a more temporal view (time flowing from top to bottom); a communication diagram represents interactions from a spatial perspective. The same interaction can be modelled by either one or the other."
+    },
+    {
+      "enonce": "In an activity diagram, what is the [else] clause of a guard used for?",
+      "reponses": [
+        "It is validated as soon as another guard is true",
+        "It is always crossed first",
+        "It is validated only if all the other guards of transitions with the same source are false",
+        "It represents a composite activity"
+      ],
+      "indexBonneReponse": 2,
+      "explication": "The course states that [else] is validated if and only if all the other guards of the transitions having the same source are false."
+    },
+    {
+      "enonce": "In the purchasing process reconfiguration example, what does the distributed database allow?",
+      "reponses": [
+        "It increases the number of intermediate steps for more control",
+        "It keeps the sequential paper flow but digitises it",
+        "It removes the intermediate steps and the sequential paper flow, going from 500 to 125 people",
+        "It replaces suppliers with customers"
+      ],
+      "indexBonneReponse": 2,
+      "explication": "In the course example, the distributed database allows removing intermediate steps and a sequential paper flow: 500 people before, 125 after."
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+
+=== PAGE 1 ===
+125
+To file for correction : 
+deli.cnam.fr
+UE 535  Management of 
+information systems
+2026/2027
+Assignment 1
+Author: Jean-Ludovic Dietz
+ 
+EXERCISE HELLO BANK! CASE (20 POINTS)
+Hello Bank!’s story is one of a major strategic shift for the BNP Paribas group. Initially 
+launched as the ‘first 100% mobile European bank’ , Hello Bank! has evolved from a digital 
+experiment into a key driver of the group’s growth by 2026.
+Here are the key stages in its development:
+ ∙ May–June 2013: BNP Paribas launched Hello Bank! in four key countries: Germany and Belgium (16 May), followed by France (17 June) and Italy (October). Unlike the online 
+banks of the time, which targeted computers, Hello Bank! was designed from the outset 
+for smartphones. The initial investment was €80 million.
+ ∙ By the end of 2014, the bank had already amassed over 800,000 customers across Europe, proving the relevance of the mobile model.
+ ∙ 2017: expansion into Austria (2015) and the Czech Republic (2017) by replacing the Cetelem brand.
+ ∙ Launch of Hello Bank! Pro, which targets self-employed individuals and freelancers — a segment that was then neglected by traditional online banks.
+ ∙ In 2023, the bank celebrated its tenth anniversary with a record Net Promoter Score (NPS) of +57, demonstrating excellent customer satisfaction.
+ ∙ February 2024: signing of the referencing agreement with Orange. Hello Bank! became the preferred destination for Orange Bank customers.
+ ∙ September 2024: a historic milestone is reached with one million customers in France. The integration of over 100,000 former Orange Bank customers has dramatically 
+accelerated the bank’s growth.
+ ∙ 2025: Hello Bank! becomes the generative AI lab of the BNP Paribas group, integrating advanced conversational assistants to automate day-to-day management.
+=== PAGE 2 ===
+127
+UE
+535
+126
+ManageMent of inforM ation systeM s assignMent 1
+Following the merger with Orange Bank, Hello Bank! executives sought new growth oppor-
+tunities, setting their sights on BforBank, a remote banking network and subsidiary of 
+Crédit Agricole.
+BforBank is the online banking arm of the Crédit Agricole group. Having long been positio -
+ned in the high-end and wealth management segment, in 2023-2024 it underwent a radical 
+strategic pivot to become a ‘relationship-based’ bank accessible to all. In doing so, it adopted 
+the codes of neo-banks while retaining the seriousness of a large group.
+Presentation of BforBank
+By 2026, BforBank has established itself as a bank with a human touch, making this the key 
+selling point of its offering. The human element of their services is emphasised as a core 
+feature of their products. In 2022, a rebranding exercise was implemented to modernise the 
+brand image while maintaining a human touch. During this rebranding, BforBank swapped 
+its austere image for a colourful visual identity dominated by blue and featuring a frog.
+The new slogan conveys this promise of combining digital autonomy with human connection. 
+The target audience has evolved too; it no longer solely targets senior executives, but now 
+addresses all generations (young professionals, families and seniors), regardless of income.
+Hello Bank! intends to acquire BforBank in order to merge the two entities. Addressing 
+the issues related to the integration of information systems effectively is a priority in the 
+analyses and technical choices to be made.
+Descriptions of each of the two information systems can be found in appendices 1 and 2.
+Furthermore, Appendix 3 provides additional information on merging information systems.
+As part of the merger project between BforBank and Hello Bank!, an audit of BforBank’s 
+information system was undertaken. A description can be found in Appendix 2.
+OVER TO YOU
+1. Map this information system. (2 points)
+2. Compare the digital maturity of BforBank and Hello Bank! (2 points)
+3. In what ways can we speak of misalignment of BforBank’s IT system? Propose a realign-
+ment approach specifically tailored to BforBank’s situation (independent of the merger 
+project). (3 points)
+4. Do you consider it relevant to correct any malfunctions in BforBank’s IT system before 
+the merger with Hello Bank!? How can the merger of the two IT systems be successful? 
+(2 points)
+5.  Which IT governance solution would you recommend following the merger of the 
+two entities? (2 points)
+6. Propose the key elements of the master plan for the entity resulting from the merger 
+and explain your approach. (2 points)
+7. How could the presence of an urbanized IT system have facilitated the merging of the 
+two entities? (2 points)
+=== PAGE 3 ===
+UE
+535
+127
+assignMent 1 ManageMent of inforM ation systeM s
+8. Why is the IT issue such a high priority when different entities are merging? What are 
+the priorities? (2 points)
+Opening a business account with BforBank is described in Appendix 4.
+9. Model the process and assess the improvements that can be made. (3 points)
+ APPENDIX 1
+Hello Bank!’s Information Systems
+By 2026, Hello bank! ‘s information system should not be viewed as an isolated entity, 
+but rather as an agile, digital extension of the extensive BNP Paribas group infra-
+structure. Unlike a neo-bank that would develop everything from scratch, Hello bank! 
+uses a ‘hybrid’ architecture comprising an extremely robust banking core and highly 
+modern upper layers.
+The core system that manages accounts, transfers and data security belongs to the parent 
+company. This shared infrastructure enables customers to benefit from the strength of 
+Europe’s leading banking group. This includes access to a network of 7,000 ATMs. Strong 
+authentication protocols and fraud protection are aligned with BNP Paribas standards. 
+Complex transactions such as mortgages and regulated savings accounts are managed 
+using the group’s industrial systems, ensuring full regulatory compliance.
+Hello Bank! has encapsulated its legacy system within a modern interface using APIs 
+(application programming interfaces) to offer a seamless experience. The IT system 
+communicates with the mobile application via these secure APIs. This enables users to 
+view their balance in real time and modify spending limits instantly. The infrastructure 
+also relies on a hybrid cloud: sensitive data remains in the group’s secure data centres 
+(including the new, state-of-the-art centre in Essonne, scheduled to open in 2025), 
+while digital services use the cloud to ensure uninterrupted 24/7 availability.
+Hello Bank! has integrated AI into the core of its IT system, which is what sets this 
+infrastructure apart technically. Since January 2026, the virtual assistant has used 
+advanced language models (LLMs) developed through a partnership with the French 
+start-up Mistral AI. Unlike previous chatbots, the IT system now enables the AI to per-
+form actions. Users can ask the virtual assistant to ‘transfer money to Paul’ or ‘block my 
+card’ , for example, and the AI will communicate directly with the transaction system to 
+execute the order.
+Hello Bank! ‘s IT system is designed to be ‘open’ . It features native integration of the 
+European instant payment solution and an API connection to vehicle selection and 
+financing service platforms, allowing customers to access these directly from the appli-
+cation. It also features an automated bank switching system that allowed for the absorp-
+tion of Orange Bank customers with minimal technical friction. Hello Bank!’s superior 
+technical infrastructure meant that customers were offered the option of simply using 
+an account that had been opened for them on the new platform. However, a merger of 
+the two systems (Hello Bank! and Orange Bank) was deemed unnecessary.
+=== PAGE 4 ===
+129
+UE
+535
+128
+ManageMent of inforM ation systeM s assignMent 1
+APPENDIX 2
+BforBank IS
+Like any bank, the IT system relies on software that manages accounts. Instead of a 
+real-time system, the bank uses a central server based on the COBOL language, which 
+processes transactions only once a day, at night (the Batch).
+The IT system, based on this mainframe, is not divided into independent services but 
+built as a single, giant block of code. The goal is to prioritize security and prevent any 
+unintended modifications. Everything is interconnected. To simply change the color of a 
+button on the mobile application, the entire system, including the credit module, must 
+be recompiled and tested. The implementation of APIs is rejected by the IT department, 
+which sees it as a risk to compliance and security.
+The information system was built by the bank’s internal department, who left no 
+documenta tion. The source code is full of patches whose logic no one understands any-
+more. The bank is waiting for the last developers to retire before considering a complete 
+overhaul.
+In the chosen system, customer data is not centralized. Checking account data is stored 
+on Server A, savings account data on Server B, and customer service uses a tool (Customer 
+Relationship Management, CRM) that does not communicate with either server. This 
+issue is considered minor because, when a customer calls, they simply need to ask for 
+the account number, which allows the telephone operator to centralize the data and 
+display the customer information.
+The priority of the Information Systems Department (ISD) is to hire a competent deve-
+loper to permanently interface with APIs the asset analysis module and the loan module 
+that advisors use but which cannot allow automatic data extractions, because the 
+modules are not interfaced directly with the mainframe.
+APPENDIX 3
+One of the main challenges of mergers and acquisitions is integrating the various enti-
+ties systems and data. Overcoming a company’s IT architecture involves assimilating a 
+complex set of platforms and processes. According to initial studies, AI has the potential 
+to overcome some of the obstacles associated with mergers and acquisitions.
+A McKinsey study found that 42% of business leaders believe generative AI has the 
+potential to transform the deal-closing process. Those who responded to the study 
+and use GenAI in their mergers and acquisitions reported average cost reductions of 
+around 20%, with 40% stating that this technology accelerates deal cycles by up to 
+50%. McKinsey also suggests that the next era of mergers and acquisitions will be cha-
+racterised by teams leveraging AI to its full potential.
+According to Brett Wilson, a partner at the firm, two trends are emerging. Firstly, some 
+companies are using AI as an alternative to traditional systems integration. ‘They’re fil-
+ling in the gaps so they can answer key business questions without centralising eve-
+rything on a single platform’ , he explains. This approach replaces costly, multi-year 
+=== PAGE 5 ===
+UE
+535
+129
+assignMent 1 ManageMent of inforM ation systeM s
+systems consolidation programmes and enables companies to obtain key insights much 
+earlier and at a lower cost. The second approach, which is aimed at full integration, 
+involves using AI to speed up the process by mapping data from different systems, crea-
+ting interfaces, generating test cases and reducing the need for manual intervention. AI 
+also enables an initial integration plan or consolidation project roadmap to be developed 
+much faster than before. 
+“These incremental improvements are starting to translate into very real time savings 
+when combined” , emphasises Brett Wilson. “In concrete terms, these two approaches not 
+only define the landscape of integrated systems but also enable faster value creation. ”
+Mark Davis, vice president of the business transformation consulting firm Egremont 
+Group, is well aware of the scale of IT operations involved in mergers and acquisitions. 
+Following an acquisition, CIOs must swiftly integrate systems and data while the orga-
+nisation is still defining its strategy, governance and operations. AI can add value by 
+facilitating decision-making during this phase.
+“Rather than simply mapping systems, companies can use AI to synthesise large volumes 
+of fragmented information from operational models and process documentation to 
+extract essential performance data,” he explains. “This approach helps leadership teams, 
+particularly CIOs, to better understand how work is done across both organisations and 
+to identify the real points of friction and dependency. ”
+Although he hasn’t used the technology for this purpose yet, Richard Corbridge, the CIO 
+of the real estate company Segro, recognises the potential of AI to facilitate mergers and 
+acquisitions. “AI is a great tool for bringing organisations together, and we’re exploring 
+how to use it to unify our disparate geographic datasets. So, it seems logical to say the 
+same about mergers and acquisitions” , he says.
+Nick Pearson, CIO of Ricoh Europe, has gained extensive experience in mergers and 
+acquisitions through his current role and previous positions at large companies such 
+as PepsiCo and Vodafone. According to Pearson, the traditional model for integrating 
+systems immediately after a merger is the ‘lift-and-shift’ approach, meaning without 
+transformation. However, companies now have an alternative to standardising ERP data 
+over a six-month period. “AI is just the finishing touch” , he explains. “We’re starting to 
+see a shift in mindset, not in IT. Rather than waiting six or twelve months, there is now 
+recognition that it is possible to use AI to access data more quickly. So, it’s as much an 
+evolution in the logic of integration teams as it is an AI-driven transformation. ”
+Barry Panayi, chief data officer at the insurance company Howden Group, also empha-
+sises the importance of AI in mergers and acquisitions. The company now employs 
+around 23,000 people, compared to approximately 10,000 five years ago, and data and 
+technology are central to its growth strategy. “Acquiring companies and expansion 
+should be a competitive advantage, not a liability. However, we now have to ingest a 
+massive amount of data, and that’s extremely complex” , he explains. “AI should be seen 
+as a tremendous opportunity because every new piece of data we collect can be trian-
+gulated. This involves using knowledge graphs to generate relevant insights rather than 
+simply aggregating data in a data warehouse. ”
+=== PAGE 6 ===
+131
+UE
+535
+130
+ManageMent of inforM ation systeM s assignMent 1
+Simplify the data mapping phase
+Ankur Anand, the CIO of Nash Squared — a technology and skills management solutions 
+provider — guided his company through the integration of data and systems following 
+its acquisition of the skills management and recruitment specialist Het Flexhuis in 
+2022. A year later, Nash Squared acquired Knoldus, a cloud and data solutions provider. 
+One of the main challenges was unifying the disparate financial and CRM systems of 
+the two companies. Each company had its own operating model, complete with asso-
+ciated platforms, taxonomies and security policies. These models fostered an internal 
+culture that was not necessarily aligned with that of the host company. The CIO was 
+therefore tasked with integrating the systems and processes to align them with Nash 
+Squared’s model.
+Thanks to BlueGecko — an AI-powered data management platform developed by 
+Nextgenlytics — the IT team was able to automate the tedious process of data map-
+ping. The system reduced effort and yielded more accurate results. "The technology 
+understands the systems through a few AI-based processes," he explains. “In this way, 
+BlueGecko performs about 80% of the data mapping. My team then reviews and vali-
+dates the results, reducing the effort required for this aspect by about 30%. ”
+Joel Hron, Chief Technology Officer at enterprise information services specialist Thomson 
+Reuters, emphasises the importance of proactively addressing security and compliance 
+gaps. He adds that dealing with these issues in the early stages of acquisition is crucial, 
+as it becomes more difficult to close these gaps later on, particularly when integrated 
+companies begin to roll out new features or products.
+source : Source: Le Monde Informatique, article, March 2026.
+APPENDIX 4
+Process for opening a professional account
+The client must visit the branch in person to collect a paper application form. They will 
+need certified copies and original utility bills dated within the last three months, as well as 
+sometimes passport photos. The completed application form must then be sent by post.
+Once the bank receives the letter, they can process the file. An operator must then re-
+enter the information from the paper application into the information system. An agent 
+will then visually compare the documents. If they have any doubts, the file is placed on 
+hold in a ‘to be processed’ pile. The Risk department waits for the Compliance depart-
+ment to finish before beginning its analysis. The file is passed back and forth between each 
+department. If a document is illegible, the bank sends a rejection letter five days later.
+The bank sends the final contract by mail. The customer must sign and return it. For 
+security reasons, the bank card is sent in one letter and the PIN in a separate letter three 
+days later. The account can only be activated after an initial transfer from another French 
+bank, adding a further bank clearing delay.
+=== PAGE 7 ===
+UE
+535
+131
+assignMent 1 ManageMent of inforM ation systeM s
+Stage Time
+Submission of the file 3 to 5 days (La Poste)
+ID Verification 48 hours to 1 week
+Contract signing 4 to 6 days (mail)
+Account and fund availability 10 to 15 days
+ 
+=== PAGE 8 ===
+ 

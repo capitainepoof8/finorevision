@@ -1,0 +1,139 @@
+{
+  "numero": 7,
+  "titre": "Urbanisation of the IS",
+  "description": "Why information systems become unmanageable (spaghetti computing), and how urbanisation, a technical approach based on decomposition, decoupling and intermediation, makes them modular and able to evolve.",
+  "fiches": [
+    {
+      "titre": "I. Why urbanise?",
+      "contenu": "**Expected competencies:** take part in drawing up an organisation's application mapping; support a process aimed at making inter-organisational information systems consistent.\n\nAll companies have a technological infrastructure. To succeed with their strategic projects, they must innovate regularly. The challenge is to preserve the existing infrastructure while introducing new applications with high added value. This is where **urbanisation** comes in.\n\n### Definitions\n- **Spaghetti computing (spaghetti IT)**: a situation in which the links between applications are so numerous and run in so many directions that it becomes impossible to identify precisely the links between two applications.\n- **Macro-map**: a map of systems and flows, requested by some CIOs to represent the IS.\n- **Ad hoc links**: unplanned links, corresponding to a heterogeneous set of technologies, from batch file transfers to synchronous request/response connections.\n- **IS urbanisation**: a re-engineering approach to IS architecture, based on three principles: decomposition, decoupling and intermediation.\n- **Enterprise Application Integration (EAI)**: the problem that arose when the same customer information had to be shared between several applications (logistics, invoicing, etc.).\n\n### Key points\n\n**A. Spaghetti computing**\n- In most large organisations, macro-maps share the same features: a large number of applications, shown as rectangles, and an even larger number of links between them.\n- The problem is not the number of boxes but the number of links and the fact that they run in all directions. Instead of forming islands of strongly connected subsystems, the links form chains corresponding to a business logic, without any central control.\n\n**Consequences of spaghetti computing:**\n- **disaster recovery**: the complexity of data flows makes recovery difficult, all the more so when the logic of link sequences is not represented outside the operating schedule;\n- **cost of evolution**: a change to an application spreads its impact across the links; the more connected a system is, the more its interfaces with the outside world must change;\n- **complexity management**: the complexity of the links quickly becomes a blocking factor for evolution, and the usual answer is the creation of new systems or new links;\n- **risks of slowdowns or even blockages**: synchronous links create strong couplings, which make performance management tricky.\n\n```mermaid\nflowchart TD\n    A[\"Ad hoc links between applications\"] --> B[\"Strong (synchronous) couplings\"]\n    A --> C[\"High cost of evolution\"]\n    A --> D[\"Difficult disaster recovery\"]\n    B --> E[\"Slowdowns or blockages\"]\n```\n*Diagram: consequences of spaghetti computing — based on FHH.pdf, p. 95*\n\n**B. Causes**\n- Organisations are going through major changes (mergers and acquisitions, internal changes, collaborative processes), and their IS heritage is not prepared for them.\n- IS date back from the large legacy applications of the mainframe era, or the first-generation client/server model, to the vast domains entrusted to ERP systems. It is very common to find many small applications, more or less connected to each other, linked by cobbled-together interfaces.\n- Redundant reference data and the multiplicity of IT objects are commonplace. They generate additional costs for IT products and increase the costs of upgrades and maintenance.\n- IS were set up progressively, without solid structuring or documentation, mixing different technologies, programming languages and architectures, not to mention the departure of the IT specialists of the time.\n- The heritage is often poorly known, which makes it difficult to insert a new project or to predict the consequences of an unavoidable change.\n- IS are becoming more complex and require more integration, while budgets are drastically cut and returns on investment must be justified. The need for a cross-functional view is growing.\n- The life cycles of technologies, organisations and strategies are accelerating, creating an urgent need for the permanent evolution of the IS. Systems are ageing prematurely.\n- Stopping everything, scrapping everything and starting from scratch is unthinkable: old IS must be replaced gradually.\n\n**C. Why urbanise?**\n- Urbanisation is often seen as a strategic approach, but it is first and foremost a **technical approach** based on three simple principles: **decomposition**, **decoupling** and **intermediation**.\n- It meets classic objectives: flexibility, mutualisation, maintainability, scalability (ability to adapt), resilience.\n- It is an **IS architecture** approach, not a software architecture approach, although it has consequences for software components. It is pragmatic and easy to understand.\n- It suits the integration of software packages, legacy software and heterogeneous components.\n\n**D. History**\n- Urbanisation emerged from the need to integrate applications in a heterogeneous environment: from independent applications, to applications integrated in a common environment (the mainframe), then to distributed computing on dedicated servers.\n- As the number of applications grows, the challenge shifts from technical feasibility to coherence, control and the ability to evolve.\n- The technical phase of application integration began at the end of the 1980s with the appearance of component buses. The notion of urbanisation, which corresponds to a systemic vision, appeared in the late 1990s.\n- Urbanisation is the natural evolution of application construction methodologies. It draws on ideas developed for over 30 years in the IT world: functional analysis, processes, formalisation of interfaces, definition of roles, analysis of data flows. It is not a conceptual revolution but a gradual maturation of concepts.\n- This maturation was accompanied by technological progress, including the introduction of CORBA (Common Object Request Broker Architecture). From 1998 onwards, urbanisation approaches flourished in most large French companies.\n\n```mermaid\ntimeline\n    title Origins of urbanisation\n    Late 1980s : Component buses appear\n    Late 1990s : Urbanisation becomes a systemic vision\n    From 1998 : Urbanisation approaches flourish in large French companies\n```\n*Diagram: chronology of urbanisation — based on FHH.pdf, p. 96-97*"
+    },
+    {
+      "titre": "II. The urbanisation process",
+      "contenu": "**Expected competency:** support a process aimed at making inter-organisational information systems consistent.\n\n### Definitions\n- **Hierarchical decomposition**: breaking the IS down into subsystems and components, so that interactions between components are limited in favour of those within each component.\n- **Modularity**: the property that allows each component to evolve in the most independent and autonomous way possible.\n- **Process**: a model of a sequence of activities, usually represented by a graph whose nodes are the activities and whose links are the transitions.\n- **Business model**: the common language of the IS, which structures all exchanges.\n- **Intermediation**: the introduction of a technical intermediary between a client/server pair, for example a proxy or a communication bus.\n- **Empty socket**: a point to which a component can be connected later, with predefined interaction semantics.\n\n### Key points\n\n**A. The goal to be achieved: an urbanised IS has four characteristics**\n- it is organised around the company's **business processes**;\n- it is based on a **hierarchical decomposition** into subsystems and components;\n- its **exchanges** between subsystems and components are **standardised** around a business model;\n- it is built on an **open architecture** to facilitate its evolution.\n\n**1. Component-based architecture.** Decomposition can be done top-down, starting from the business analysis, to derive the functional components through a recursive approach: from the macro-functions down to the detailed functions. It can also be done bottom-up: once the list of elementary activities or functions has been established, one starts from the interaction graph and identifies islands of high connectivity.\n\n```mermaid\nmindmap\n  root((Urbanised IS))\n    Organised around business processes\n    Hierarchical decomposition\n    Exchanges standardised around a business model\n    Open architecture\n```\n*Diagram: the four characteristics of an urbanised IS — based on FHH.pdf, p. 97*\n\n**2. Urbanisation around business processes.** The process serves as a modelling tool to describe the logic of a sequence of activities between several actors.\n\n**3. Standardisation of exchanges.** As with transport networks or water and electricity supply, exchanges and interfaces must be standardised: the exchange technology and the formats that can be exchanged must be standardised.\n\n```mermaid\nflowchart LR\n    A[\"Transport, water and electricity networks\"] --> B[\"Standardised exchanges\"]\n    B --> C[\"IS urbanisation\"]\n```\n*Diagram: the city analogy and the standardisation of exchanges — based on FHH.pdf, p. 98*\n\n**4. Open architecture.** It provides simple mechanisms for making modifications or extensions. The first paradigm is the standardised and normalised interface. To go further in extensibility, **intermediation** is used: a technical intermediary between client and server allows connections to be created and removed dynamically, without changing the client and server components. A communication bus is a form of intermediation: it decouples components through adapters and allows connections to be changed by simple parametrisation.\n\n**B. Vocabulary and process**\n\nThe process is difficult and requires a modest approach. Defining business objects and processes is iterative and needs several iterations, and deployment raises many technical difficulties of performance and validation of exchanges.\n\n**First step: the business model.** It must:\n- lend itself naturally to the description of the company's activities and processes;\n- cover complex or difficult cases; it must describe 100% of the business;\n- evolve with the business, for example through a class hierarchy.\n\nDefining this model also makes it possible to agree on the meaning of words, a benefit that is independent of computerisation.\n\n**Second step: mapping.** Mapping plays the role of target definition, instructions for use and communication tool. Since urbanisation is a gradual process, mapping describes the existing situation, the final objective and the stages of transition. Four levels are distinguished:\n- **business mapping**: strategic level, structuring the IS by business activities and processes. Activities form a hierarchy, from a broad domain (for example customer management) down to the most atomic activity (for example \"create a customer\");\n- **functional mapping**: hierarchical definition of the functions, major functions being blocks and detailed functions sub-blocks. It can be enriched with exchange flows, whose complexity is a measure of the quality of the mapping. It measures the impact of functional changes and identifies reusable parts of applications;\n- **application mapping**: the software elements that perform the functions, and the infrastructure elements that support the data exchange and control flows. It describes the applications (data and processing) and the messages they exchange;\n- **physical mapping**: the machines that host the applications, the storage and communication tools (servers, client workstations, operating systems, DBMS, networks).\n\n```mermaid\nflowchart TD\n    A[\"Business model: common language of the IS\"] --> B[\"Mapping: target, instructions, communication\"]\n    B --> C[\"Business mapping\"]\n    B --> D[\"Functional mapping\"]\n    B --> E[\"Application mapping\"]\n    B --> F[\"Physical mapping\"]\n```\n*Diagram: the first two steps and the four levels of mapping — based on FHH.pdf, p. 99-100*\n\n### Examples / formulas\n- The four layers of an IS presented in the chapter: the **frame of reference** (urbanisation rules, standards and norms, management rules), **information systems and organisations**, **computing systems and application portfolio**, and **technical infrastructure**. They are linked to business strategy, technological evolution, clients, suppliers and partners.\n![The four layers of an information system](/figures/fhh-p100-1.png)\n*Figure: the four layers of an information system — source: FHH.pdf, p. 100*\n\n**C. What urbanisation allows**\n- federating the existing IS building blocks around an overall architecture and principles, to gain the flexibility and reactivity needed to adapt to market or environmental constraints;\n- handling critical development requests quickly and efficiently, using a streamlined approach;\n- focusing development effort on new, high-value features, and reusing most of the existing system.\n\nOnce this is done, the IS can accommodate any new structure that meets the established planning rules, and changes to parts of the IS have a predictable and controlled impact.\n\nThe process moves from an existing IS to a target IS in successive stages corresponding to stable states, and aims to control risk by introducing controllable levels in very complex contexts. The operation consists of reorganising a system whose boundaries between blocks are not effective, so as to make it modular and capable of evolving.\n\n**D. Success and failure factors**\n\nFactors of **success**: stakeholder buy-in; a methodology understood and shared by all; communication methods and media adapted to the different types of actors; the most sustainable project structure possible, involving all the necessary skills (representatives of all professions); a QAP (quality assurance plan) defining the management of the project (who does what and when?) and its production (how and what to do?).\n\nFactors of **failure**: misunderstanding of the scope of the study; conflicting or unrealistic business objectives; undersized project team; lack of availability of business staff and decision-makers; absence of a sponsor; unusable information collected; poor documentation of the existing situation; resistance to change; no IS steering structure, and a target that is unrealistic compared with the existing situation.\n\nFinally, urbanisation structures the evolution of the IS. The next course will show that the most suitable mode of development is the implementation of projects, which require a **master plan**: a multi-year plan that divides the major projects around previously chosen axes."
+    }
+  ],
+  "flashcards": [
+    {
+      "question": "What is spaghetti computing (spaghetti IT)?",
+      "reponse": "A situation in which the links between applications are very numerous and run in all directions, without central control, so that it is impossible to identify precisely the links between two applications. The problem comes from the number and direction of the links, not from the number of boxes."
+    },
+    {
+      "question": "What are the three principles on which urbanisation rests?",
+      "reponse": "Decomposition, decoupling and intermediation. Urbanisation is first and foremost a technical approach, which meets objectives of flexibility, mutualisation, maintainability, scalability and resilience."
+    },
+    {
+      "question": "What are the four characteristics of an urbanised IS?",
+      "reponse": "It is organised around business processes, it is based on a hierarchical decomposition into subsystems and components, its exchanges are standardised around a business model, and it is built on an open architecture to facilitate its evolution."
+    },
+    {
+      "question": "What is intermediation?",
+      "reponse": "The introduction of a technical intermediary between a client/server pair, for example a proxy or a communication bus. It allows connections to be created or removed dynamically without modifying the client and server components."
+    },
+    {
+      "question": "What is the role of the business model in urbanisation?",
+      "reponse": "It is the common language of the IS: it structures all exchanges, lends itself to the description of activities and processes, must cover 100% of the business, and evolves with the company. Defining it also makes it possible to agree on the meaning of words."
+    },
+    {
+      "question": "What are the four levels of IS mapping?",
+      "reponse": "Business mapping, functional mapping, application mapping and physical mapping, which describe respectively the business activities, the functions, the applications and their messages, and the machines and communication means."
+    },
+    {
+      "question": "What is the difference between the top-down and bottom-up approaches to decomposition?",
+      "reponse": "Top-down starts from the business analysis and derives the functional components from the macro-functions down to the detailed functions. Bottom-up starts from the list of elementary activities, then from the interaction graph, to identify islands of high connectivity."
+    },
+    {
+      "question": "What are the main success factors of an urbanisation project?",
+      "reponse": "Stakeholder buy-in, a methodology understood and shared by all, communication adapted to the different actors, a sustainable project structure involving all the necessary skills, and a QAP (quality assurance plan) defining the management and production of the project."
+    }
+  ],
+  "questions": [
+    {
+      "enonce": "In an IS macro-map, what characterises spaghetti computing?",
+      "reponses": [
+        "Too few applications, represented by rectangles",
+        "A very large number of links running in all directions",
+        "An organisation into islands of strongly connected subsystems",
+        "A total absence of flows between applications"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "The text specifies that the problem is not the number of boxes but the number of links and their direction, which form a tangle without central control."
+    },
+    {
+      "enonce": "Which of these is not one of the three principles of urbanisation?",
+      "reponses": [
+        "Decomposition",
+        "Decoupling",
+        "Intermediation",
+        "Data duplication"
+      ],
+      "indexBonneReponse": 3,
+      "explication": "The chapter states that urbanisation rests on three principles: decomposition, decoupling and intermediation."
+    },
+    {
+      "enonce": "Why do synchronous links cause problems, according to the chapter?",
+      "reponses": [
+        "They only work with batch files",
+        "They create strong couplings that make performance management difficult",
+        "They remove the need to document interfaces",
+        "They prevent any disaster recovery"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "The text explains that synchronous links create strong couplings, which make performance management tricky because a large number of systems must be taken into account."
+    },
+    {
+      "enonce": "What is the role of intermediation in an open architecture?",
+      "reponses": [
+        "To replace the business model with a software architecture",
+        "To introduce a technical intermediary that allows connections to be created or removed without changing the client and server",
+        "To merge all components into a single application",
+        "To remove standardised interfaces"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "Intermediation places a technical intermediary between a client and a server, which makes it possible to plug and unplug components dynamically."
+    },
+    {
+      "enonce": "According to the chapter, what is the first step towards the goal of an urbanised IS?",
+      "reponses": [
+        "Buying new physical servers",
+        "Defining a business target in terms of business objects and processes",
+        "Deleting all the old applications",
+        "Entrusting the whole IS to an external provider"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "The text states that the first step is to define a business target in terms of business objects and processes, since the business model will structure all exchanges."
+    },
+    {
+      "enonce": "Which mapping level describes the machines that host the applications, as well as the communication means?",
+      "reponses": [
+        "Business mapping",
+        "Functional mapping",
+        "Application mapping",
+        "Physical mapping"
+      ],
+      "indexBonneReponse": 3,
+      "explication": "Physical mapping covers the machines, storage and communication tools, as well as basic software such as operating systems and DBMS."
+    },
+    {
+      "enonce": "Why does the chapter say that urbanisation is not a conceptual revolution?",
+      "reponses": [
+        "Because it reuses ideas developed for over 30 years and represents a gradual maturation",
+        "Because it was invented at the end of the 20th century with no precedent",
+        "Because it only concerns large French companies",
+        "Because it abandons all existing methodologies"
+      ],
+      "indexBonneReponse": 0,
+      "explication": "The text explains that urbanisation is the natural evolution of application construction methodologies, which build on ideas developed for over 30 years."
+    },
+    {
+      "enonce": "Which of these is among the failure factors of an urbanisation project?",
+      "reponses": [
+        "Stakeholder buy-in",
+        "A properly sized project team",
+        "The absence of a sponsor",
+        "A methodology shared by all"
+      ],
+      "indexBonneReponse": 2,
+      "explication": "The chapter cites the absence of a sponsor among the failure factors, whereas stakeholder buy-in and a shared methodology are success factors."
+    }
+  ]
+}

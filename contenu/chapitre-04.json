@@ -1,0 +1,139 @@
+{
+  "numero": 4,
+  "titre": "La fonction SI (The IS function)",
+  "description": "Ce chapitre retrace l'évolution de la fonction informatique vers la direction des systèmes d'information (ISD), sa place dans l'organisation et ses missions (RUN, BUILD, VISION). Il présente aussi les facteurs de contingence qui déterminent la manière dont la fonction est organisée.",
+  "fiches": [
+    {
+      "titre": "I. La place de la fonction SI (The place of the function)",
+      "contenu": "### Objectifs\n- Identifier les types d'organisation d'une ISD.\n- Caractériser l'organisation d'une ISD.\n\n### Définitions\n- **IT department** : nom initial de la fonction, correspondant à ses débuts dans les organisations ; il est lié à la dimension technique, les équipements y jouant un rôle essentiel.\n- **IT management** : nom reflétant le pouvoir croissant du SI dans l'entreprise, matérialisé par une place dans les comités de direction.\n- **Management of Information Systems (ISM)** : l'ajout du terme « management » traduit le lien vital entre le système d'information et les structures de l'entreprise.\n- **ISD (information systems department)** : nom aujourd'hui le plus répandu. Il reflète les aspects transversaux de la fonction.\n- **CIO (Chief Information Officer)** : terme à la mode, qui traduit les nouvelles responsabilités et priorités du SI, la dématérialisation prenant un rôle prédominant.\n- **Gouvernance SI (IS governance)** : notion associée aux choix d'organisation de la fonction informatique.\n\n### Points clés\n- **Historique** : en 1954, le premier ordinateur est utilisé dans les entreprises pour la comptabilité. Les grandes entreprises l'emploient pour automatiser la paie et la comptabilité. Le terme « IT » apparaît en 1962, et toute la fonction est alors rattachée à la comptabilité.\n\n```mermaid\ntimeline\n    title Historique de la fonction informatique\n    1954 : Premier ordinateur utilisé en entreprise pour la comptabilité\n    1960 : Mainframes, disque dur et transistor\n    1962 : Apparition du terme IT\n    1970 : Modélisation des bases de données\n```\n*Schéma : chronologie de la fonction informatique — d'après FHH.pdf, p. 65-66*\n- **Années 1960-1970** : les révolutions du disque dur et du transistor font croître la puissance, la portabilité et l'usage des ordinateurs. L'ère des **mainframes** (réseau à serveur central et terminaux passifs) fait entrer l'informatique dans l'entreprise. Les méthodes de **modélisation des bases de données** se diffusent dans les années 1970.\n- **Autonomie** : la distinction entre support technique et données permet à la fonction de gagner son autonomie et sa place dans la structure de l'entreprise. Le volet technique perd de son importance au profit des données.\n- **Fonction à part entière** : avant la programmation, les informaticiens analysent les fonctions attendues par les responsables métier. La fonction a donc le même niveau hiérarchique que les autres fonctions métier.\n- **Transversalité** : la fonction concerne toute l'entreprise et doit décloisonner les services. L'ISD doit donc avoir une position propre dans l'organigramme, qui lui donne autorité et vision pour influencer tout responsable métier. Elle devient une **fonction de conseil de la direction générale**, comme une fonction juridique.\n- **Place actuelle** (enquête *Le Monde Informatique*, 2017) :\n  - 41 % des CIO sont rattachés à la direction générale ;\n  - 35 % sont rattachés aux directions administrative et financière ;\n  - 24 % sont rattachés à une autre direction (technique, organisation, etc.) ;\n  - moins d'une entreprise sur deux a mis en place un **comité de pilotage SI**, qui se réunit en moyenne quatre fois par an.\n\n```mermaid\nflowchart TD\n    A[\"CIO (2017)\"] --> B[\"Direction générale : 41 %\"]\n    A --> C[\"Directions administrative et financière : 35 %\"]\n    A --> D[\"Autre direction : 24 %\"]\n```\n*Schéma : rattachement hiérarchique des CIO selon l'enquête de 2017 — d'après FHH.pdf, p. 68*\n\n### Exemples / formules\n- **Application n°2 : Foncia.** Le nouveau site web est lancé en septembre 2015 avec des retours positifs, puis l'extranet MyFoncia.com en juillet 2016. Le projet passe d'un projet marketing à un projet stratégique transversal. Il conduit à la création du département Relation client et digital.\n- **Application n°3 : l'État français.** Le nom de la fonction évolue ainsi : 2011, Direction interministérielle des systèmes d'information et de communication de l'État ; 2015, Direction interministérielle du numérique et des systèmes d'information et de communication de l'État ; 2019, **Direction interministérielle du numérique (DINUM)**. Ses missions traditionnelles sont de développer des cadres communs pour les SI des administrations, de piloter la qualité, l'efficacité, l'efficience et la fiabilité des services, de définir les règles d'externalisation, de sous-traitance et d'achats, et de piloter certaines mutualisations. Elle porte aussi la stratégie numérique de l'État, promeut des méthodes « ouvertes, agiles et itératives », attribue des labels et s'intéresse aux codes sources dans le cadre de l'open data."
+    },
+    {
+      "titre": "II. Les missions de la fonction SI (The missions of the IS function)",
+      "contenu": "### Définitions\n- **RUN** : exploiter le système d'information.\n- **BUILD** : créer de nouvelles applications.\n- **VISION** : réfléchir à la stratégie.\n- **Cigref** : réseau de grandes entreprises françaises qui cherche à résoudre les questions de transformation digitale et à les diffuser. Il publie des études et référentiels sur le SI.\n- **Transformation digitale (digital transformation)** : création, utilisation et partage de données numériques pour créer de nouveaux services à usage externe ou interne.\n- **Facteur de contingence (contingency factor)** : lien entre un contexte spécifique de l'organisation et un choix de management. Identifier ce contexte permet de fournir des réponses contextualisées.\n- **Project owner** : le donneur d'ordre (contractor), qui exprime les besoins et suit rigoureusement l'avancement du projet.\n\n### Points clés\n- **Trois rôles selon le Cigref** :\n  - **RUN** : l'excellence opérationnelle de tous les services en place ;\n  - **BUILD** : l'exécution des projets dans le cadre du budget et des délais ;\n  - **VISION** : le développement de la stratégie d'évolution du SI, la DSI jouant un rôle de stratège.\n\n```mermaid\nmindmap\n  root((Fonction SI))\n    RUN\n      Exploiter le SI\n    BUILD\n      Créer de nouvelles applications\n    VISION\n      Réfléchir à la stratégie\n```\n*Schéma : les trois rôles de la fonction SI selon le Cigref — d'après FHH.pdf, p. 69*\n- **Cinq composantes** (David Autissier) :\n  - **pilotage** : prise en compte des aspects stratégiques ;\n  - **gestion de l'infrastructure** : postes de travail, serveurs, bases de données, réseaux télécoms ;\n  - **relations utilisateurs** : assistance, formation, support ;\n  - **maintenance applicative** : voir le chapitre 6 ;\n  - **développement applicatif** : conception et mise en œuvre de nouvelles solutions.\n\n```mermaid\nflowchart LR\n    A[\"Fonction SI\"] --> B[\"Pilotage\"]\n    A --> C[\"Gestion de l'infrastructure\"]\n    A --> D[\"Relations utilisateurs\"]\n    A --> E[\"Maintenance applicative\"]\n    A --> F[\"Développement applicatif\"]\n```\n*Schéma : les cinq composantes de la fonction SI — d'après FHH.pdf, p. 69*\n- **Activités détaillées** :\n  - *Pilotage* : stratégie et schéma directeur, gestion de la sous-traitance, pilotage de la performance du SI, suivi, prévision, qualité et audit ;\n  - *Maintenance* : suivi d'exploitation, gestion des anomalies, gestion de la documentation, qualité et éthique ;\n  - *Développement* : gestion de projet, conception, déploiement et mise en service, urbanisation, gestion du project owner ;\n  - *Relations utilisateurs* : conduite du changement, support, formation, analyse des besoins ;\n  - *Infrastructure* : postes et serveurs, technologies de stockage, réseaux et télécoms, sécurité.\n- **Organisation en sous-départements** : selon la taille de l'entreprise, la DSI se divise en sous-départements correspondant aux principales missions.\n  - *Exemple 1* : la DSI repose sur deux missions fondamentales, la **conception des applications** et leur **exploitation**. Une équipe chargée de l'exploitation des équipements est distincte de l'équipe chargée de leur développement par projets.\n  - *Exemple 2* : cette organisation crée un organe supplémentaire, le **project owner**. Il peut correspondre à un service métier, par exemple le service commercial pour un projet de carte de fidélité. Cette fonction facilite la gestion de projet en capitalisant sur les bonnes pratiques.\n\n    ![Organigramme de la DSI, exemple 2](/figures/fhh-p071-1.png)\n    *Figure : organigramme de la DSI, exemple 2 — source : FHH.pdf, p. 71*\n  - *Exemple 3* : certaines directions transverses (sécurité, veille technologique, qualité) soutiennent directement le directeur SI.\n\n    ![Organigramme de la DSI, exemple 3](/figures/fhh-p071-2.png)\n    *Figure : organigramme de la DSI, exemple 3 — source : FHH.pdf, p. 71*\n- **Gestion de projet** : la distinction entre la maîtrise d'ouvrage (ou l'assistance à la maîtrise d'ouvrage, pour définir les besoins) et la gestion de projet (pour le développement concret) est essentielle. Le mode de gestion par projets est privilégié.\n\n### Exemples / formules\n- **Facteurs de contingence** :\n  - **Taille de l'entreprise** : plus elle est petite, plus les dimensions techniques et opérationnelles de la DSI ressortent. Plus elle est grande, plus le rôle du CIO est fonctionnel, stratégique et tourné vers la gestion des ressources humaines.\n  - **Niveau informationnel de l'activité** : il se détermine en croisant le poids de l'information dans le processus de production (faible pour la fabrication de ciment, très élevé pour la consultation médicale) et la possibilité de dématérialisation (très limitée pour un service de nettoyage, très forte pour la formation à distance).\n  - **Maturité numérique** : la transformation digitale est devenue un indicateur de performance économique. La maturité se mesure par questionnaires et touche les offres et modèles économiques, les styles de management, les ressources humaines, les relations avec clients et fournisseurs, et les technologies. Dans un audit légal de continuité d'exploitation, l'auditeur doit mesurer la maturité numérique de l'organisation.\n  - **Degré d'externalisation** : les solutions sur mesure cèdent la place aux progiciels. Les formes d'externalisation sont l'externalisation, le cloud, l'offshore et la maintenance par des tiers. Le SI est à la fois vital et presque entièrement externalisable.\n  - **Changements technologiques et managériaux** : la mobilité, le cloud, la sécurité de l'information et du web, les normes juridiques et écologiques, ainsi que l'arrivée des « genY », transforment le métier. Les demandes se multiplient, avec davantage de projets courts et un retour sur investissement plus rapide. Le CIO est dans une position critique, et il arrive qu'il change au cours de grands projets.\n\n```mermaid\nflowchart TD\n    A[\"Organisation de la DSI\"] --> B[\"Taille de l'entreprise\"]\n    A --> C[\"Niveau informationnel de l'activité\"]\n    A --> D[\"Maturité numérique\"]\n    A --> E[\"Degré d'externalisation\"]\n    A --> F[\"Changements technologiques et managériaux\"]\n```\n*Schéma : facteurs de contingence de l'organisation de la DSI — d'après FHH.pdf, p. 72-73*\n- **Profil typique du CIO** (Cigref) : il aligne le SI sur la stratégie de l'entreprise et assure sa conception, sa mise en œuvre, sa maintenance opérationnelle, sa sécurité et sa qualité. Il commercialise la DSI en interne comme en externe, approuve les changements majeurs et maîtrise les coûts. Il arbitre les investissements et gère les risques.\n- **Trois compétences clés** : les connaissances techniques (ce n'est pas le facteur le plus important, mais elles relient les aspects techniques à l'impact sur le métier), la capacité à manager les équipes, et la capacité à acheter (négocier les tarifs et influencer les contrats dans les projets d'externalisation)."
+    }
+  ],
+  "flashcards": [
+    {
+      "question": "Quels sont les trois rôles de la fonction SI selon le Cigref ?",
+      "reponse": "RUN (exploiter le système d'information), BUILD (créer de nouvelles applications) et VISION (réfléchir à la stratégie)."
+    },
+    {
+      "question": "Qu'est-ce qui a permis à la fonction informatique de gagner son autonomie ?",
+      "reponse": "La distinction entre support technique et données. Elle a permis à la fonction d'acquérir sa propre place dans la structure de l'entreprise."
+    },
+    {
+      "question": "Pourquoi le nom ISD a-t-il remplacé IT department ?",
+      "reponse": "Le nom ISD (information systems department) reflète les aspects transversaux de la fonction, qui concerne toute l'entreprise et doit décloisonner les services."
+    },
+    {
+      "question": "Quelles sont les cinq composantes de la fonction SI selon David Autissier ?",
+      "reponse": "Le pilotage, la gestion de l'infrastructure, les relations utilisateurs, la maintenance applicative et le développement applicatif."
+    },
+    {
+      "question": "Qu'est-ce qu'un facteur de contingence ?",
+      "reponse": "Un lien entre un contexte spécifique de l'organisation et un choix de management concernant l'organisation de la fonction SI. Identifier ce contexte permet de fournir des réponses contextualisées."
+    },
+    {
+      "question": "Que désigne la transformation digitale ?",
+      "reponse": "La création, l'utilisation et le partage de données numériques pour créer de nouveaux services à usage externe ou interne."
+    },
+    {
+      "question": "Quel est le rôle du project owner ?",
+      "reponse": "Le donneur d'ordre (contractor) exprime les besoins et suit rigoureusement l'avancement du projet. Il peut correspondre à un service métier."
+    },
+    {
+      "question": "Quelles sont les trois compétences clés d'un CIO ?",
+      "reponse": "Les connaissances techniques (non le facteur le plus important, mais utiles pour relier technique et impact métier), la capacité à manager les équipes et la capacité à acheter (négocier les tarifs et les contrats)."
+    }
+  ],
+  "questions": [
+    {
+      "enonce": "Qu'est-ce qui a permis à la fonction informatique de gagner son autonomie ?",
+      "reponses": [
+        "La baisse du coût des logiciels de comptabilité",
+        "La distinction entre support technique et données",
+        "La suppression des serveurs centraux",
+        "La fusion avec le service comptable"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "Le cours indique que la distinction entre support technique et données a permis à la fonction de gagner son autonomie et sa place dans la structure de l'entreprise."
+    },
+    {
+      "enonce": "En quelle année le terme « IT » est-il apparu ?",
+      "reponses": [
+        "1954",
+        "1960",
+        "1970",
+        "1962"
+      ],
+      "indexBonneReponse": 3,
+      "explication": "Le cours indique que le terme « IT » apparaît en 1962, alors que le premier ordinateur est utilisé dans les entreprises en 1954."
+    },
+    {
+      "enonce": "Le passage de « IT » à « IS » reflète surtout :",
+      "reponses": [
+        "Le caractère transversal de la fonction",
+        "Une baisse de l'importance des données",
+        "Un retour à un rôle purement technique",
+        "La disparition de la fonction dans les petites entreprises"
+      ],
+      "indexBonneReponse": 0,
+      "explication": "Le cours explique que l'évolution vers la notion d'IS traduit les aspects transversaux de la fonction, qui concerne toute l'entreprise."
+    },
+    {
+      "enonce": "Dans le modèle du Cigref, le rôle RUN correspond à :",
+      "reponses": [
+        "La création de nouvelles applications",
+        "La définition de la stratégie du SI",
+        "L'excellence opérationnelle des services en place",
+        "La négociation des contrats de sous-traitance"
+      ],
+      "indexBonneReponse": 2,
+      "explication": "Selon le cours, le rôle RUN consiste à exploiter le SI, avec l'excellence opérationnelle de tous les services en place. Le BUILD concerne la création d'applications et le VISION la stratégie."
+    },
+    {
+      "enonce": "Selon l'enquête du Monde Informatique de 2017, quel pourcentage de CIO est rattaché à la direction générale ?",
+      "reponses": [
+        "24 %",
+        "35 %",
+        "50 %",
+        "41 %"
+      ],
+      "indexBonneReponse": 3,
+      "explication": "Le cours indique que 41 % des CIO sont rattachés à la direction générale, 35 % aux directions administrative et financière et 24 % à une autre direction."
+    },
+    {
+      "enonce": "Qu'est-ce qu'un facteur de contingence ?",
+      "reponses": [
+        "Une règle juridique imposée aux directions informatiques",
+        "Un lien entre un contexte spécifique de l'organisation et un choix de management",
+        "Une sanction appliquée en cas d'échec d'un projet",
+        "Un indicateur de performance financière"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "Le cours définit le facteur de contingence comme le lien entre un contexte spécifique et un choix de management. Identifier ce contexte aide à répondre de façon contextualisée."
+    },
+    {
+      "enonce": "Quel est le rôle du project owner ?",
+      "reponses": [
+        "Exprimer les besoins et suivre rigoureusement l'avancement du projet",
+        "Réaliser les développements techniques",
+        "Gérer l'infrastructure réseau",
+        "Former les utilisateurs"
+      ],
+      "indexBonneReponse": 0,
+      "explication": "Le cours indique que le project owner, ou donneur d'ordre, doit exprimer les besoins et suivre rigoureusement l'avancement du projet."
+    },
+    {
+      "enonce": "Lorsque la taille de l'entreprise augmente, le rôle du CIO devient :",
+      "reponses": [
+        "Plus technique et plus opérationnel",
+        "Plus fonctionnel, avec une participation à la stratégie",
+        "Inexistant, car remplacé par des prestataires",
+        "Limité à la gestion des contrats de sous-traitance"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "Le cours indique que, dans les grandes organisations, le rôle du CIO est plus fonctionnel que technique : il contribue à la stratégie de l'entreprise et à ses processus, et le volet ressources humaines prend de l'importance."
+    }
+  ]
+}

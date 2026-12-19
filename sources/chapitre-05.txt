@@ -1,0 +1,529 @@
+=== PAGE 76 ===
+76 77
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+ chapter
+  5. The information system 
+and strategy
+Expected competencies
+ ∙ Characterise the IS strategy of an organisation.
+ ∙ Implement the main stages of a planning process.
+ ∙ Participate in the coherence of the IS and the global strategy of the organisation.
+The link between the information system and strategy is important. In the final exam, topics 
+always involve strategic thinking that combines business strategy and interactions with the 
+information system (IS).
+This link is threefold:
+ ∙ firstly, all strategic decision-making requires strategic information. The role of the IS is to provide this information;
+ ∙ secondly, the IS can adjust strategic choices. All the models and knowledge learned by the candidate in other courses, in particular the UE Management and Control must be used;
+ ∙ finally, the IS may be the subject of the strategic orientation of a company. It contribute to its competitive advantage. Examples include Amazon's supply chain management, which 
+provide a competitive advantage, or a remote bank that relies almost exclusively on IS.
+These three points will be discussed in this chapter.
+ I. The strategic information system
+ A.  UNSTRUCTURED DECISIONS
+In the Intelligence Modelisation Choice model (IMC) , Herbert Simon (1916-2001) identi -
+fied three types of decision discussed below.
+∙
+1. Structured decisions
+The decision is not a problem either in the intelligence phase (understanding) or in the 
+modelling phase (designing the solution). Different alternatives are available and choosing 
+one is simple (e.g. finding a room for a meeting).
+∙
+2. Semi-structured decisions
+The decision does not pose an issue in terms of problem intelligence, but the modelling 
+phase is more problematic as alternative solutions must be constructed before one is chosen 
+(e.g. designing a school timetable).
+
+=== PAGE 77 ===
+77
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+∙
+3. Unstructured decisions
+Unstructured decisions are problematic in all three phases. It is difficult to define the pro-
+blem to be solved, to construct alternative solutions and to choose. They concern choices 
+that are dealt with in great depth by management:
+ ∙ enter a market using a generic strategy of cost domination, differentiation or focus:
+ ∙ diversify or remain specialised;
+ ∙ grow internally, externally or with partnerships;
+ ∙ stay local or go global;
+ ∙ integrate activities or outsource.
+The role of IS and technological infrastructure in unstructured decisions is manifold:
+ ∙ the IS can promote the intelligence phase by helping the decision-maker to construct a representation of the problem, using mental maps and modelling tools;
+ ∙ the IS can also facilitate the construction of alternative solutions by offering simulation tools, for example the scenario manager on Excel;
+ ∙ on the other hand, it will rarely intervene in the choice, which is the prerogative of the manager and which also reflects risk-taking.
+In addition to this assistance in the preliminary phases of the choice, the role of the IS is to 
+provide the managers with relevant information, which is essential for an informed decision. 
+This point will correspond to the internal and external dimensions of the system.
+ B.  THE INTERNAL DIMENSION
+The strategic IS must be able to collect the internal operational information corresponding 
+to the company, enabling it to construct the most accurate representation possible of its 
+own functioning. Indeed, in the context of any strategic decision, it is necessary to consider 
+the existence of strengths and weaknesses (in this respect, reference should be made to the  
+SWOT – Strengths, Weaknesses, Opportunities, Threats).
+The strategic information system must therefore be capable of aggregating information ver-
+tically so that managers have synthetic elements that reflect the proper functioning of the 
+entire organisation.
+Such structuring of information, is in theory, what is available to a stock market investor 
+when reading financial reports drawn up under IFRS.
+This type of synthetic information makes it possible to break down turnover, costs and 
+results according to different criteria:
+ ∙ the geographical area;
+ ∙ the type of product;
+ ∙ the type of client;
+ ∙ the type of distribution channel;
+ ∙ or any criteria that is directly used by managers to make decisions.
+
+=== PAGE 78 ===
+78 79
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+For example, here is an extract from L'Oréal's financial report:
+In M€ Quarterly turnover Evolution to be given1er quarter 2019 1er quarter 2020 Comparable Published
+By division
+Professional products 835,30 751,10 − 10,5% − 10,1%
+Consumer products 3 284,50 3 168,80 − 3,6% − 3,5%
+L'Oréal Luxe 2 679,60 2 464,40 − 9,3% − 8,0%
+Active Cosmetics 751,00 839,90 + 13,2% + 11,8%
+Total Group 7 550,50 7 225,20 − 4,8% −  4,3%
+By geographical are
+Western Europe 2 169,00 1 997,70 − 7, % − 7,9%
+North America 1 895,50 1 847,20 − 4,8% − 2,5%
+New markets, including: 3 486,00 3 380,30 − 2,9% − 3,0%
+• Asia Pacific 2 398,00 2 337,20 − 3, % − 2,5%
+• Latin America 422,30 394,80 + 0,8% − 6,5%
+• Eastern Europe 483,50 479,60 − 1,4% − 0,8%
+• Africa, Middle East 182,10 170,7 − 5,6% − 6,3%
+Total Group 7 550,50 7 225,20 − 4,8% − 4,3%
+In addition to the vertical aggregation of operational data to management information, the 
+strategic information system must facilitate horizontal aggregation.
+This horizontal approach, i.e. transversally, allow – to overcome the silo mentality that leads 
+to strict partitioning between the functions of purchasing, production, sales, etc. As we 
+have seen in the context of processes, each function will keep its information in silos, even 
+though it is necessary to disintegrated. It is this ability to exclude information that consti-
+tutes a major quality of the strategic information system. 
+This double aggregation must also be done under conditions that can create value for the 
+decision-maker by itself:
+ ∙ sufficiently fast: accounting systems allows to obtain such information within the framework of consolidated accounts, but far too late. Strategic decisions require real-
+time information, not delayed information;
+ ∙ without Inconsistencies: assumptions and simplification choices must be made at the aggregation level , which can then lead to inconsistencies at the next level. Instead of 
+being a true representation of the organisation, they are sometimes just compilations of 
+assumptions with little credibility.
+The system must also have an external dimension.
+ C. THE EXTERNAL DIMENSION
+∙
+1. The issues
+In order to make strategic decisions, managers need to have both internal and external 
+information about the environment in which the company operates. In this distinction, you 
+will need the SWOT model, which is an essential pillar in the study of strategic choices.
+
+=== PAGE 79 ===
+79
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+Knowing the environment is challenging. Indeed, it is constantly changing. Signals could be 
+weak, and there are multiple and heterogeneous sources of information.
+Technological advances have provided many tools that make this task easier:
+ ∙ almost unlimited storage capacity to hold large amounts of data;
+ ∙ the use of robots that compile and aggregate information from Internet elements (such as sites that aggregate data on travel costs);
+ ∙ automated processing tools, based on artificial intelligence.
+The web is the most important source of information, but other sources should be followed 
+(trade fairs, press, patents, etc.).
+The difficulty of monitoring information stems from various causes:
+ ∙ a large number of sources, both official and unofficial (an institutional site, simple blog, YouTube or TV channel etc.);
+ ∙ an important role of individual data: opinions, comments, social networks;
+ ∙ the various forms that information can take: photos, text, sound, video;
+ ∙ the substantial volume of data to be processed;
+ ∙ and the need to cross-reference information from different sources.
+The ability to process this data will be covered in Course 3 in a chapter focusing on Big Data. 
+We identify three specific dimensions of difficulty, called the three Vs:
+ ∙ Volume of data;
+ ∙ Variety of data;
+ ∙ Velocity of data.
+The external dimension of the IS takes shape through two key information practices: strate-
+gic watch and economic intelligence.
+∙
+2. Monitoring and economic intelligence
+Strategic intelligence is defined as the research, processing, and dissemination of informa -
+tion which is likely to guide the company's strategic decisions. Monitoring is anticipatory in 
+the sense that it aims to monitor the company's environment to predict short – and long –
+term threats and opportunities, so that the best possible decisions can be made. Strategic 
+intelligence is composed of different types of intelligence:
+ ∙ competitive intelligence;
+ ∙ technology monitoring;
+ ∙ business and marketing intelligence;
+ ∙ legal monitoring;
+ ∙ e-reputation.
+The interest of monitoring is that it goes much further than a one-off search for informa -
+tion that would respond to a momentary problem. It consists of collecting and analysing the 
+most up-to-date information from its environment.
+=== PAGE 80 ===
+80 81
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+Monitoring is organised around the following procedure, which corresponds to a permanent 
+learning process requiring adjustments:
+ 
+Master monitoring approaches, 
+concepts and analysis tools
+Understanding the request
+and the context 
+Knowing the source and access tools
+Master of tools and processing.
+Being able of selection and synthesis 
+Master communication and
+dissemination tools
+Definition/redefinition of the purposes
+and areas of supervision
+Definition of useful information
+typologies
+Identification and selection sources
+of information
+Monitoring
+Data treatment and analysis
+Review and perspective
+Validation
+and readjustment
+Sharing the monitoring
+findings
+Strategic intelligence and economic intelligence are linked but are quite distinct. In fact, 
+strategic intelligence is a component of business intelligence.
+Economic intelligence concerns the use of information. It is a more global notion, which is 
+defined as the collective actions of research, processing and propagation of information use-
+ful to economic actions.
+Economic intelligence target the company as a whole or at a state within the context 
+of a national economic strategy. It also aims to monitor the company's internal data. 
+Furthermore, the purpose is to use the information efficiently in order to make recommen-
+dations for decision-makers.
+The table below shows the differences in meaning between the terms:
+Level Graduation Actions
+Tactics Specialised or sectoral monitoring Monitoring the environment (legal, competitive, commercial, technological, etc.).
+Strategic
+Strategic or global monitoring
+• Global approach: federating the different monitoring activities 
+of the company and integrating the strategic dimension.
+• More decision and action-oriented approach.
+Business intelligence
+• Incorporates influencing and lobbying actions.
+• Involves a wide range of people in the company.
+• Develops a collective information culture.
+• A real management style.
+Strategic monitoring and economic intelligence have a high expectation from decision-makers 
+with regard to their strategic information system.
+=== PAGE 81 ===
+81
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+ II. The impact on strategy
+It is useful to understand what is the business strategy, as it may affect the choice of stra -
+tegic decisions made for the IS strategy. Chapter 5 will covered into more depth the link 
+between the two.
+To understand business strategy, it is important to keep in mind the main models consistent 
+of this class. In each of the models applied, one can see the extent to which the informa -
+tion system can play a crucial role. Moreover, changes resulting from technological develop-
+ments will regularly upset strategies by questioning certain balances. The candidate may 
+refer to the knowledge acquired in the management courses, and we will focus here to a few 
+essential components.
+The candidate can refer to the Porter's competitive forces model.
+Porter identifies factors that explain the intensity of intra-sectoral rivalry:
+ ∙ threat of new entrants;
+ ∙ substitutes;
+ ∙ power of suppliers;
+ ∙ power of the customers;
+ ∙ the State.
+ 
+Suppliers
+Buyers
+SubstitutesNew entrants
+Rivalry among
+existing 
+competitors
+Government
+and regulators
+Bargaining power
+Bargaining power IT
+?
+?
+?
+?
+?
+Threat Threat
+Information technology (IT) can change the whole industry balance and, depending on the 
+case, favour one or other factors.
+Example
+ ∙ Video conferencing is a substitute for transport.
+ ∙ Locking customers in with proprietary solutions increasing the cost of change.
+ ∙ Marketplaces provide greater opportunities for some suppliers to sell their products.
+ ∙ Via the Internet, many players can become potential new entrant in your market.
+=== PAGE 82 ===
+82 83
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+ A.  GENERIC STRATEGIES
+IS can be used as a support to achieve the business strategy. The aim is not to review all of 
+the management and control course concepts, but the candidate can use the knowledge 
+to understand better IS implementation. For instance, the main generic strategies can be 
+based on IS and technical infrastructures.
+Examples
+1. Cost domination
+IS is used to reduce operating costs and prices. Walmart is a classic example of 
+this. By keeping prices low and shelves stocked with its famous replenishment 
+system, Walmart has become the leading retailer in the United States. Walmart's 
+continuous replenishment system can send orders for new items directly to 
+suppliers immediately after the customers have paid for their purchases. Point-
+of-sale terminals record the barcode of each item checked out and transmit the 
+purchase transaction directly to the central computer at Walmart headquarters. 
+The computer centralises the orders from the shops. And after recapitulation 
+and appropriate checks, transmits them electronically to the suppliers. Using 
+web-based technologies, suppliers can in turn access Walmart's sales and 
+inventory data. This automated replenishment system allows Walmart to avoid 
+the high cost of managing inventory in its own warehouses. It can also adjust 
+its purchases of items to match customer demand. Competitors such as Sears, 
+for example, spend 24.9% of sales on overhead. Walmart, on the other hand, 
+is able to keep its operating costs low, with overhead costs representing only 
+16.6% of sales (operating costs represent an average of 20 per cent of sales in 
+the retail sector).
+2. Differentiation
+IS also allows for the launch of new products and services or for significant 
+changes in the comf ort of customers already using existing products and 
+services. For example, Google has never stopped introducing new and unique 
+(because it is difficult to imitate) search services on its website, such as Google 
+Maps. In more traditional sectors such as banking, the case of online banks is a 
+strong illustration of this with the possibility of concluding a contract online, 
+including the signature.
+3. Focusing
+IS can be used to reach a specific market and offer better services to that target 
+market than those of its competitors. In some cases, technology and IS can 
+support this strategy by generating and analysing data to fine-tune sales and 
+marketing approaches. With IS, companies can accurately analyse customers' 
+buying habits, tastes and preferences in order to target advertising and 
+marketing campaigns to a market structured in even finer subsets.
+This data comes from a variety of sources: credit card transactions, demographic 
+data, and information recorded at checkout counters during a purchase or 
+retrieved when logging on and using websites. Since the widespread use of 
+smartphones, information from geolocation interactions has contributed to the 
+growth in the volume of this data. More generally, this phenomenon is called 
+Big Data. Sophisticated software (algorithms) can identify and select specific 
+
+=== PAGE 83 ===
+83
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+structures and occurrences in this ocean of data and deduce helpful rules 
+for decision making. The analysis of this type of data promotes personalised 
+marketing where customised messages are generated based on the preferences 
+of each customer.
+4. Making it difficult to change (lock-in)
+IS also aims to strengthen links with suppliers and establish a personal 
+relationship with customers. Renault, Volkswagen Audi Group, and Toyota use 
+their IS to give suppliers direct access to the production schedule; suppliers 
+can even decide when and how to ship parts to their assembly plants. Not only 
+does this improve the suppliers' lead time for producing the spare parts, but 
+it also puts full responsibility for the transaction on their shoulders. On the 
+customer side, Amazon.com tracks their preferences through shopping and 
+then recommends similar products purchased by other customers. Strong ties 
+to customers and suppliers increase exit costs (i.e., the cost occurred when 
+switching from one product to a competing product) and loyalty to your 
+company.
+ B.  THE VALUE CHAIN
+This Porter's analysis model allows each company to understand which factors are at the ori-
+gin of its competitiveness. For each brick in this value chain, the IS can have a major impact. 
+Therefore, information technology is likely to influence not only each activity, in its physical 
+and informational component, but also the way in which the links between activities are 
+exploited, both inside and outside the company. Technology changes the cost conditions, 
+creates new synergies and allows better coordination with customers and suppliers.
+ 
+Firm infrastructure
+1. electronic scheduling and messaging systems
+Human Resource Management
+2. workforce planning systems
+Technology development
+3. Computer-aided design systems
+Procurement
+4. Electronic Data Interchange (EDI)
+Marge
+Inbound
+logistics
+5. Automatic
+warehousing
+systems
+Outbound
+logistics
+7. Real time
+ordering
+systems
+Marketing
+& Sales
+8. Digital sales
+(mobile devices)
+Operations
+6. Computer-
+controlled
+ machining
+systems
+Services
+9. Online
+Primary activities
+Support activities
+1. An office automation system with e-mail, a planning support system using planning tem-
+plates, and a video conferencing system allowing remote meetings to improve the produc -
+tivity of the management infrastructure.
+2. The use of a staffing support system based on a database describing employee skills ena-
+bles an IT services company to better meet its customers' demands.
+
+=== PAGE 84 ===
+84 85
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+3. A small flag manufacturing company virtually eliminated its competitors by using a 
+computer-aided design system, working from a database of drawings stored on magnetic 
+media. As a result, response time to the customers was cut to less than 48 hours.
+4. Many large industrial companies use Electronic Data Interchange (EDI) with their suppli-
+ers; this results in considerable savings in terms of time and administrative costs (elimina -
+tion of "paper").
+5. Industrial companies have automated warehouses, where products are stored, retrieved, 
+and delivered under the control of automats; stocks are constantly monitored, and suppliers 
+are automatically alerted. Thanks to stock management software and an EDI or Internet link.
+6. In many industries, flexible, computer-aided workshops enable faster response to speci -
+fied customer requirements.
+7. Industrial and commercial companies are developing systems for taking orders online, via 
+the Internet, allowing the customer to place an order at any time and to have it immediately 
+registered.
+8. Some sales forces are equipped with (portable) terminals that can be connected, allowing 
+them to respond immediately to the customer on specifications, available stocks, prices, etc.
+9. Some activities (e.g. IT) use expert systems for fault diagnosis; the service to the customer 
+is better and cheaper. This system can, in some cases, operate remotely (remote diagnosis).
+These examples are by no means exhaustive. It should be noted that, in relation to the value 
+chain, the effect is twofold:
+ ∙ direct cost gain or differentiation in the activity concerned;
+ ∙ indirect gain in coordination because the use of information technology makes it easy to "retrieve" the information created and communicate it to where it is needed.
+ C. THE DEGREE OF IMPACT
+The impact information system can have on strategy is twofold: the depth of the change 
+generated and the extent of the fallout. Five situations can be identified, from the most 
+local to the most global. These various situations are found in the examination subjects and 
+should guide the candidate in finding solutions.
+ 
+High
+Weak
+Weak HighScope of potential benefits
+Evolution of the definitions levels and its impact on Information Systems
+Transformation degree
+Violent
+change
+Incremental
+evolution
+5. Redefining the scope of activity
+4. Redefining the business network
+3. New design of management processes
+2. Internal integration
+1. Local operation
+
+=== PAGE 85 ===
+85
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+ ∙ Simple local operation: this consists of automating a process to improve efficiency, speed and quality. For example, we automate the calculation of restocking based on an alert stock.
+ ∙ Internal integration: the process is integrated with other existing processes, i.e.the order is automatically transferred to the supplier.
+ ∙ New conception of management processes: the IS generate new offers, to proceed differently.
+ ∙ Business network: the company can expand its suppliers and customers through a marketplace.
+ ∙ Redefinition of the field of activity: an opportunity for diversification arises, such as a supermarket which now markets the data acquired on the purchasing behaviour of its 
+customers.
+ III. IS as a strategy
+In this context, the IS can be considered a lever for obtaining a competitive advantage. To 
+be more convincing, it is necessary to define the notion of competitive advantage more 
+precisely.
+ A.  A SUSTAINABLE COMPETITIVE ADVANTAGE?
+In some situations, the business strategy is not based on the information system, but the 
+hierarchy has actually been reversed: it is the information system and its apparent dimen -
+sion that has become the competitive advantage in itself.
+There are many definitions of competitive advantage. We will use the following:
+Definition
+The Competitive advantage is the advantage that a firm can achieve 
+through its ability to leverage the cus tomer, while having advantageous 
+comparative outputs. Thus, the firm will be able to be profitable over time. 
+(Bakos and Treacy, 1986)
+This view of comparative advantage leads to the following pattern:
+ 
+Costs linked to
+information research 
+Unique characteristics
+of the product
+Interorganizational
+output
+Comparative
+output
+Bargaining
+power of buyers
+Competitive
+Advantage
+Change costs
+Internal output
+
+=== PAGE 86 ===
+86 87
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+The competitive advantages offered by strategic systems do not always last long enough 
+to ensure long-term profitability. Competitors can counter-attack by copying strategic sys -
+tems; the competitive advantage is not sustainable. The Internet can eradicate competitive 
+advantage very quickly, because almost all companies know how to use this technology. 
+Traditional strategic systems, such as Sabre, the computer reservation system of American 
+Airlines, or the delivery tracking system of La Redoute, have benefited from being pioneers 
+in their field. Subsequently, rival systems have emerged. Taken separately, IS does not pro -
+vide a sustainable competitive advantage. They were originally intended to be strategic and 
+have often become essential tools for survival. All companies need them to maintain their 
+activity, but they do not achieve success on their own. They have become necessary but not 
+sufficient!
+Nicholas Carr5 has even shown that there is a need to change the attitude towards these 
+technologies: since access to the technology is not restricted, any competitor can access 
+it once it has sufficiently proven itself. With this in mind, Carr considered that techno-
+logical infrastructures had no impact. They were imitable, and rather than aiming for per -
+manent innovation, one should aim to minimise the risks and weaknesses of the existing 
+infrastructure.
+In this context, Carr advocates five attitudes to IT:
+ ∙ delaying investments as much as possible;
+ ∙ not innovating costs at all, but following instead;
+ ∙ developing the ability to be the second;
+ ∙ focusing priorities on risk reduction;
+ ∙ directing investments towards the core businesses (marketing, research, personnel) that are comparatively more wealth-generating.
+These recommendations tend to confuse technological infrastructures with the IS itself, but 
+they have precise accuracy. Investment in technological infrastructures must be based on a 
+rigorous approach aimed at quantifying the gains and costs without permanently overesti -
+mating the former and minimising the latter. No doubt some investments in this area would 
+be questioned if these rules are applied permanently. These will be discussed in Course 2.
+Although infrastructure cannot guarantee the sustainability of an advantage, some firms are 
+able to reinvent themselves and maintain a sustainable lead over consistency. Many authors 
+associate this with the notion of strategic agility.
+5. American writer and author of the book The Shallows: What the Internet Is Doing to Our Brains, Atlantic 
+Books, 2010.
+=== PAGE 87 ===
+87
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+ B.  STRATEGIC AGILITY
+Many firms are using their IS to sustain, adapt, change, and develop new skills. They demons-
+trate strategic agility.
+Indeed, strategy can be deliberate, planned, or anticipated. But it is also emergent, in the 
+sense that in certain unforeseen circumstances, the company will know whether or not to 
+seize the opportunity that arises or resist the threat that its competitors face. The coronavi-
+rus crisis is a perfect illustration of this. Many firms must react, and they did so with varying 
+degrees of success.
+It is one of the major contributions of information systems to develop strategic agility.
+This strategic agility will take two forms:
+ ∙ being able to anticipate changes (or proactivity). We understand the importance of the IS in supplying strategic information, monitoring, and economic intelligence;
+ ∙ being able to respond to imposed changes as best as possible (or responsiveness).
+The use of information technology resources combined with other resources enables the 
+firm to obtain actual specific skills, which it can then apply and make it more efficient. This 
+diagram summarises this phenomenon.
+ 
+Organizational capability
+(coordinated resources)
+IT Ressources Other resources
+Core competency
+(integrated in routines)
+Organizational performance
+Knowledge
+in place
+We have seen, in a simplified way, that business strategies and the information system are 
+closely linked. The challenge for managers is to organise the information system in order to 
+carry out their strategic projects. The next chapter covers strategic alignment.
+

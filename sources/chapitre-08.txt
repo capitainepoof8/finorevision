@@ -1,0 +1,391 @@
+=== PAGE 103 ===
+103
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+chapter
+ 8.  The master plan
+Expected competencies
+ ∙ Understand the links between the master plan and the IT strategy.
+The projects that an organization will be able to implement are part of a logic of controlled 
+evolution of the information system, aiming both to enhance the existing system and to 
+introduce new applications with high added value.
+IS developments are the response to business strategy choices, as analyzed in course 1. These 
+strategic choices are based on diverse and varied objectives, which can be linked to the value 
+chain, to the conditions of presence on a market, and which lead to various consequences:
+ ∙ better decision-making thanks to a strategic information system;
+ ∙ market share gain;
+ ∙ options (diversification, internationalization, outsourcing, etc.);
+ ∙ simple survival in a context of alignment with the competition;
+ ∙ adaptation to environmental requirements: teleworking in the context of a health crisis, for example;
+ ∙ excellence of processes.
+Business choices are constantly guided by the notion of best practices, dominant choices, 
+which present themselves to all players in a sector that must be addressed. These situations 
+also correspond to exam subject themes and will be summarized in Course 4. For example, 
+we will find:
+ ∙ the BYOD, Bring Your Own Device, that is, the possibility for members of the organization to use their own equipment;
+ ∙ connected objects;
+ ∙ Big Data;
+ ∙ the blockchain;
+ ∙ intelligence;
+ ∙ the SMAC technologies, based on social networks (SOCIAL), mobile (MOBILE), analysis tools (ANALYTICS) and the cloud.
+If we limit ourselves to those involved in accounting and auditing, they are faced with these 
+issues of change requiring them to upgrade their information systems. As we have seen, 
+changes to the information system may aim to modify the strategy (digitize practices to 
+reduce costs and lower prices) or they may constitute the strategic choice in themselves 
+(digitize the firm to enable full teleworking).
+=== PAGE 104 ===
+104 105
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+The challenge, when faced with what are ultimately numerous opportunities for change, is 
+losing sight of the long-term bigger picture and reacting rather than inactive. To avoid this, 
+the company must create a master plan.
+ I. Contents
+ A.  OVERVIEW
+The master plan is a multi-year document, established by the IT department and adopted by 
+general management, which defines the target to be achieved and the different phases of 
+development to achieve this target, as well as the corresponding budgetary elements.
+It is traditionally organized around objectives, which are broken down into axes, themselves 
+supported by projects.
+Here is an example of a university’s master plan which is structured around three objectives:
+ ∙ Objective 1: Place ICT at the heart of the university’s strategy;
+ ∙ Objective 2: e-learning and eCampus;
+ ∙ Objective 3: Security of infrastructure and data.
+Each of these objectives is broken down into axes that aim to clarify their content. For 
+example, objective 2 is broken down into five axes:
+ ∙ axis 1: digital pedagogy;
+ ∙ axis 2: assistance with professional integration;
+ ∙ axis 3: ICT in the service of documentary policy;
+ ∙ axis 4: computing power;
+ ∙ axis 5: user mobility.
+Each axis is itself associated with budgeted projects. For example, regarding axis 1 “digital 
+pedagogy” , the following projects are planned:
+ ∙ Project 1: develop hybrid teaching systems;
+ ∙ Project 2: expand the production of digital resources;
+ ∙ project 3: migrate to a new educational platform;
+ ∙ project 4: promote the use of podcasts;
+ ∙ project 5: develop the uses of videoconferencing and webconferencing;
+ ∙ Project 6: establish an editorial policy for educational resources.
+
+=== PAGE 105 ===
+105
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+The master plan can be based on the different concepts associated with the IS: technological 
+aspects, informational aspects and the strategic choices themselves, knowing that these 
+different concepts are of course interdependent. This distinction is seen in the diagram below:
+Master plan
+Computing Technology
+Information
+Work
+Information
+Systems
+IS strategy
+Application
+Infrastructure
+Information
+Processes
+Strategy
+Mission
+Thus, we can speak more specifically of an IT master plan or an information system master 
+plan, or even an IS strategy master plan: it is important first to understand the deep mea -
+ning and usefulness of such a tool, before focusing on the differences in definition and deli-
+mitation. The master plan allows us to plan the expected developments of the IS, through 
+projects that will constitute a project portfolio.
+ B.  THE MAIN SECTIONS
+The master plan is the key document to assist the information systems department in its 
+mission of IS governance. The master plan must adjust to the constantly evolving business 
+strategy in order to align the information system with the strategy.
+The purpose of the information system master plan is to define the areas of development 
+of the information system necessary for its alignment with the company’s strategy and to 
+manage developments. It formalizes the developments to be carried out, generally over a 
+period of 1 to 6 years. It allows priorities to be defined and the projects to be carried out 
+to achieve the objectives to be listed. It also allows for the implementation of a schedule of 
+implementations in line with the needs of the company’s strategy.
+Example
+The objectives of the information system master plan can be multiple, defined 
+in a limited number of projects such as the reduction of IT costs, a multi-site 
+deployment, the creation of management indicators, the modernization of the 
+infrastructure, the overhaul of the IS governance methods, etc.
+The master plan is primarily based on information system planning. Planning involves defi-
+ning what will be done before doing it. Like any planning process, IT planning aims to define 
+
+=== PAGE 106 ===
+106 107
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+the goals to be achieved through the development and implementation of the information 
+system, as well as the material and human resources required to achieve these goals, within 
+a given timeframe.
+The master plan asks the following questions:
+ ∙ What are the objectives? Which comes down to asking what the information system will be used for;
+ ∙ What resources are needed? Which comes down to asking how to implement the infor -mation system.
+This planning process produces a set of results which overall represent the master plan.
+The implementation of an information system master plan cannot be carried out, as with any 
+project, without an analysis of the existing situation. The project can be based on the analy-
+sis of organizational, business, functional, application and technical architectures, but also on 
+a preliminary reflection on business processes. It is indeed relevant to model the operating 
+modes of the company, in one or more of its key departments and within its interfaces with 
+the outside world. This process modeling approach makes it possible to specify the roles and 
+responsibilities of each person, to identify areas of overlap in terms of tasks, to streamline 
+information circuits. This modeling thus makes it possible to cross-reference functional needs 
+in terms of information systems and to analyze internal and external interactions.
+∙
+1. At the strategic level
+The main lines of the information system master plan and the resulting investments are 
+approved by the management committee. The information system master plan then allows 
+the management committee to monitor the progress of projects and the implementation of 
+the main lines decided within the framework of a general master plan, which brings toge -
+ther the strategic thrusts.
+The purpose of an organization’s general master plan is to provide strategic directions in a 
+prospective manner in order to generally define the articulation of the achievement of the 
+main objectives over time. It thus allows to define priorities in terms of achieving objectives 
+and to provide visibility on the organization’s ambitions. In the case of large structures, the 
+general master plan can be broken down into the form of a strategic plan bringing together 
+several separate master plans, including the information system master plan. The general 
+master plan is developed by a steering committee (or strategic committee) bringing toge -
+ther representatives of the organization’s senior management. The steering committee the-
+refore represents the company’s senior management for all projects.
+∙
+2. At the operational level
+Once the information system master plan has been created, taking into account the general 
+master plan, functional committees are set up. These committees are responsible for making 
+the concrete choices of the master plan and implementing the guidelines decided by the 
+management committee, while ensuring consistency between the strategy and the purpose 
+of the needs expressed by the business units, while respecting the budget allocated to them. 
+=== PAGE 107 ===
+107
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+Furthermore, the master plan must allow for the development of the information system to 
+be taken into account with regard to the requirements of the internal information network, 
+but also the external networks that connect the company to its stakeholders (e.g., compu-
+terized data exchanges set up with a supplier).
+The master plan most often includes:
+ ∙ a roadmap: it defines the major stages of transformation and the associated risks (busi -ness, organizational and technical);
+ ∙ a portfolio of projects to be carried out: it includes the prioritization of projects, objectives, and evaluation methods;
+ ∙ an overall project schedule;
+ ∙ a commitment of resources: a formalization of the material and human resources neces-sary for technological development and the implementation of change;
+ ∙ an action plan per project: it covers in detail what relates to each of the projects (objec -tives, constraints, scope, allocation of resources, etc.).
+ II. Implementation of the master plan
+EXERCISE CASE ELAN LAW
+STATEMENT
+The case is linked to the context of the ELAN law (evolution of housing, planning and digital 
+technology) of 2018, which gave social landlords with fewer than 12,000 housing units in 
+their portfolio the obligation to regroup until 01/01/2021. They could do so by merging or 
+by creating a coordination limited company (Société Anonyme de Coordination, or SAC in 
+french) which operates like a cooperative and in which each landlord is equally represented. 
+As a reminder, social landlords own the real estate they rent to low-income households 
+for a moderate rent. These social landlords contribute to the construction, acquisition, and 
+renovation of collective housing, as well as to the installation of occupants and rental mana-
+gement (administration, works, maintenance, collection of tenant complaints, etc.). By 
+designing their social housing programs, social landlords address several issues. First, they 
+provide a roof over the heads of the less fortunate, then they design the city of tomorrow 
+by integrating existing infrastructure and creating new infrastructure that meets the needs 
+of the population, and finally, they significantly develop public spaces and create social 
+diversity. To achieve their goal, social landlords receive subsidies and tax assistance (reduced 
+VAT in the event of work, no property tax, low-interest loans from the Caisse des dépôts et 
+consignations, etc.). It is in this context that three landlords in the Haute -Loire department 
+merged, on 01/01/2021, in accordance with the ELAN law, with the creation of a new organi-
+zation called “Haute-Loire Habitat” . The choices relating to the governance and organization 
+of the information system remain to be defined. Before the merger, each organization was 
+independent in terms of its governance, legal structure, accounting and information system 
+(IS). The three lessors were, before their merger, of the legal form ESH (Entreprise sociale 
+pour l’Habitat in frenche, which can be translated by social housing company in english) 
+=== PAGE 108 ===
+108 109
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+each owning a real estate portfolio in a geographical area of the Haute-Loire department. The 
+appendices describe the organization of each lessor at the organizational, legal, and informa-
+tion system levels and they will help you in your thinking. You are hired as an advisor to the 
+information systems department in order to best organize and plan this organizational and 
+digital transformation of the three organizations knowing that your proposals and elements 
+of answers to the questions posed below are intended for the general management and/or 
+the information systems department of the merged organization which will be confronted 
+with its various partners, service providers and suppliers.
+In order to successfully transform the information system of the new organization “Haute-
+Loire Habitat” you are required to answer two questions.
+1. Describe the two possible organizations of the information system (IS) of the future 
+information systems department, taking into account the context.
+2. Recall the definition of a master plan, then establish the master plan for this transfor -
+mation in one of the cases presented in the previous question.
+ANNEX 1
+The HPG organization is located on a single site (the headquarters) where all resources are 
+grouped. Its real estate portfolio amounts to 8,000 housing units (no new construction 
+planned). Its accounting records 6,000 annual invoices. The organizational chart includes:
+• a general manager and three directors;
+• a financial director assisted by two accountants;
+• an information systems director assisted by an IT technician;
+• a wealth management manager assisted by eight wealth management officers;
+• a rental management manager assisted by 12 rental management officers;
+• a legal officer responsible for managing litigation and claims.
+• In terms of IT, employees have access to fixed workstations and modern laptops. The 
+servers are hosted internally and consist of:
+• an end-of-life IBM iSeries AS/400 server;
+• a server containing several virtual machines running Windows 2008 (not supported 
+by Microsoft);
+• a NAS-type storage server for backups (recent and in good working order);
+• a high-speed Internet connection. The organization has a specific ERP for the real 
+estate sector, “Sivara” , installed on the AS400 and a Windows virtual machine.
+This solution is very economical in acquisition and maintenance costs. It remains limited 
+in terms of evolution but meets the needs of different departments and users. The ano-
+maly rate is low. This solution has the advantage of being able to connect with other 
+partners on the same AS400 environment such as an Electronic Document Management 
+system called “ Xpert “ , from the company Ruza.
+=== PAGE 109 ===
+109
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+ANNEX 2
+The social housing organization operates on two sites (the headquarters, which houses 
+the management, and an annex). Its real estate portfolio consists of 11,000 housing 
+units and two new construction projects in progress. Its accounting records 18,000 
+annual invoices. The organizational chart includes:
+• a general manager and five directors;
+• a finncial director assisted by four accountants;
+• an information systems director assisted by two IT technicians;
+• two asset management managers assisted by 12 management officers;
+• two rental management managers assisted by 21 management officers;
+• a construction manager assisted by four project managers;
+• a legal officer responsible for managing litigation;
+• a claims and insurance manager.
+In terms of IT, employees have access to fixed workstations and laptops in their work 
+environment. The servers are hosted internally and consist of:
+• a mid-life IBM iSeries AS/400 server that can be reorganized;
+• a mini-datacenter of servers containing several virtual machines running Windows 
+2008, 2012 and 2016 that can be reorganized;
+• space to develop infrastructure;
+• a very high-speed Internet connection.
+The organization has a specific ERP for the real estate sector, “Soki” , installed on the AS400 
+and a Windows virtual machine. This solution is very expensive to acquire and maintain, 
+as it is published by a reputable supplier, a leader in its sector. It remains slow in terms 
+of evolution but meets the needs of the different departments and users. The anomaly 
+rate is low. This solution has the advantage of being able to connect with other partners 
+on the same AS400 environment, such as an Electronic Document Management system 
+called “Xpert” from the company Ruza.
+ANNEX 3
+The BH organization has three locations (the headquarters and two branches). The 
+branches bring together those responsible for property management and rental mana-
+gement. The real estate portfolio consists of 3,000 housing units and one construction 
+project in progress. Its accounting records 3,000 annual invoices. The organizational 
+chart includes:
+• a general manager and three directors;
+• a financial director assisted by an accountant;
+• no person in the IT department (outsourced);
+• three heritage and construction management officers;
+• a rental management manager assisted by four rental management officers;
+• a legal officer in charge of managing litigation and claims.
+The information system is generally outsourced to a service provider. Users have access 
+to a thin client such as Citrix. An external service provider administers and provides infor-
+mation system services under a SaaS contract. The internal connection is high-speed 
+=== PAGE 110 ===
+110 111
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+with this service provider. The organization has a specific ERP for the real estate sector, 
+“Habitat Gestion” , in a web environment. This solution is more suited to small landlords 
+and remains economical because it integrates all the required features into a single tool. 
+It also integrates into a SaaS environment. Product upgrades are required, and customi-
+zations to business processes are not permitted.
+CORRECTION
+1. Describe the two possible organizations of the information system (IS) of the 
+future information systems department, taking into account the context.
+Several alternatives can be proposed:
+ ∙ a merged information system between the three organizations.This involves centralizing the information system’s components on a single site. 
+These components primarily include the provision of services such as infrastructure, 
+software packages, and IT department members. It will then be necessary to select 
+an organization to host this organization and interconnect the network to the IT 
+department’s “headquarters” . The merger project will then involve selecting and 
+consolidating the solutions within a single information system.
+ ∙ an information system divided between the three organizations.This involves maintaining an information systems department spread across the 
+three organizations, but with a single information system. The infrastructures remain 
+interconnected, the members of the IT department are not necessarily grouped 
+together, but the provision of services is partially merged (some business tools will 
+be grouped together, others may remain separate, such as print servers, for example).
+ ∙ an independent information system between the three organizations.This involves maintaining separate information systems between organizations. 
+Indeed, the Elan law allows for the consolidation of organizations within a SAC 
+(Commercial Joint Stock Company) and does not necessarily require a merger. Each 
+IT department then remains independent, and a complementary “ group reporting “ 
+service can be implemented within the SAC for regulatory matters.
+ ∙ an outsourced information system.It can be outsourced to an external service provider or a CSP: shared service center. 
+This organization allows for freedom from certain investment constraints, as it 
+could materialize through SaaS. However, it requires a profound reorganization 
+of the members of the IT department with new roles more focused on “service 
+consumption. ” The information system remains unique, so an IS merger project is 
+necessary. Choosing a shared service center could be a solution that brings synergies 
+with other national donors. Choosing outsourcing could be a solution to free oneself 
+from the infrastructure necessary for the information system.
+=== PAGE 111 ===
+111
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+2. Recall the definition of a master plan, then establish the master plan for this 
+transformation in one of the cases presented in the previous question.
+The information system master plan is a summary document that defines the current 
+information system, the target information system, and the transformations to be made 
+to meet the set objectives. It is established by the IT department and validated by senior 
+management. It must allow the alignment of the information system strategy with the 
+organization’s strategy. A master plan is necessary when the IT department carries out a 
+significant transformation of its organization or the internal components of its informa-
+tion system.
+Phase 1 Phase 2 Phase 3 Phase 4
+Period 3 month 3 month 4 month 2 month
+Situation Current IF independent Project of transformation Preparation has there switch to the new IS
+Goals
+Framing And project 
+start
+Choice of the service 
+providers and 
+suppliers Validation 
+of budgets
+Audit of current IS 
+Definition of needs 
+and functionalities 
+of the new IS 
+Infrastructure control 
+or services
+Modeling (design) 
+of new IS
+Setting solutions 
+Recipe technical
+Recipe functional 
+and profession
+Run has white 
+of there Go/NoGo 
+switch of the switch 
+to the new IS
+Actors The three IT Director The team project The team project The team project and key users
+Deliverables
+PAQ (Quality 
+Assurance Plan) 
+Presentation 
+of project and kick-off 
+meeting Contracting 
+with the actors 
+external
+Balance sheet and 
+synthesis audits
+Book Contracting
+For the acquisition 
+products and services
+Installation of new 
+infrastructure 
+Definition of the new 
+organization Setting 
+up the solutions 
+of new IS
+PV of recipe 
+(validation of 
+aptitude)
+Synthesis And 
+validation from 
+the Switchover 
+Storyboard 
+Switchover Report
+Some elements of this answer will take on meaning in the following chapters.
+The master plan allows for a set of projects to be obtained. It is therefore necessary to 
+explore the concept of a project portfolio and the implementation of these projects in 
+greater depth.
+=== PAGE 112 ===
+

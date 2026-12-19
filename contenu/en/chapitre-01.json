@@ -1,0 +1,169 @@
+{
+  "numero": 1,
+  "titre": "Introduction to the management of information systems",
+  "description": "This chapter traces the emergence and development of the field of management of information systems (MIS), from the business computing of the 1950s to today's challenges. It then presents the key concepts: information and decision, the notion of a system, computer science and technology infrastructure.",
+  "fiches": [
+    {
+      "titre": "I. The introduction of the field",
+      "contenu": "**Expected competency:** understand the place of MIS (*Management of Information Systems*). MIS is an academic field that emerged in the 1960s and became increasingly important over time as it reflects the role of technology in organisations.\n\n### Definitions\n\n- **Information system**: quite an old concept, associated with writing, accounting, and all human practices that collect, process, store, or disseminate information. Its association with technology is more recent.\n- **EDP (Electronic Data Processing)**: first use of a computer in a firm (1954, General Electric) to automate accounting calculations that were previously manual. It only allows treating data automatically.\n- **MIS (Management Information Systems)**: appeared in the United States; an **integrated human-machine system** that provides information to support operational, management and decision-making functions within an organisation.\n- **System**: a set of components with different degrees of autonomy in relation to each other, composed of sub-systems that can further split into smaller sub-systems; it results in both a global approach and a fragmented/modular approach. Sub-systems are linked by software interfaces, each system is separated by a **boundary**, and there are possibilities of **retroaction**: one change affects the others.\n\n### Key points\n\n**A. The first mention**\n\n- The first computers were invented in 1944-1945 during World War II: huge investments, available to states in a military context.\n- 1954: General Electric uses EDP. The accounting context was well-suited as it involved a large number of repetitive tasks performed by a large number of people. Then many companies automate accounting, payroll, production, purchasing, etc.\n- Need to connect devices: each output data of one application could constitute the input data of another.\n- In 1960, the term \"information system\" was not widely used. With MIS, there is a shift from simple processing to a **purpose-driven approach**: providing the correct information to the right person at the right time.\n\n```mermaid\ntimeline\n    title From the first computers to MIS\n    1944-1945 : First computers\n    1954 : EDP at General Electric\n    1960 : MIS appears in the United States\n    1970s : Two complementary approaches\n    Early 1980s : Information systems departments\n```\n*Schema: chronological landmarks of the field — based on FHH.pdf, p. 19-22*\n\n**The two complementary approaches** (emerging with the technological progress of the 1970s)\n\n1. **Information-driven approach**: first, it is necessary to define the information the managers require. The system must provide information that is: accurate, relevant, timely, complete, concise, and appropriate cost-wise. Information is the initial resource for the decision-making process, which transforms information into action, just as an industrial process transforms raw materials into finished products: raw data → data processing → information → action.\n2. **Data-driven approach**: the previous approach is attractive but almost unrealistic, because it is often very challenging to define a need for information in advance (it is often recognised ex-post, for example after an aircraft crash). It is therefore necessary to focus on the key phases of the information system: data collection, treatment, storage, and dissemination according to the managers' requests. Objective: make all the information accessible. **Limitation**: the organisation structure is not flat; it is composed of many functional sub-systems (purchasing, production, sales, administrative...) and hierarchical sub-systems (strategic, tactical, and operational levels, in a pyramid). The IS therefore encompasses every level of hierarchies and functional areas, which leads to a form of heterogeneity that will gradually become problematic.\n\n```mermaid\nflowchart TD\n    A[\"MIS: the correct information to the right person at the right time\"] --> B[\"Information-driven approach\"]\n    A --> C[\"Data-driven approach\"]\n    B --> B1[\"First define the information managers require\"]\n    B1 --> B2[\"Information: initial resource of the decision\"]\n    B2 --> B3[\"Action\"]\n    C --> C1[\"Collection\"]\n    C1 --> C2[\"Treatment\"]\n    C2 --> C3[\"Storage\"]\n    C3 --> C4[\"Dissemination\"]\n```\n*Schema: the two complementary approaches of MIS — based on FHH.pdf, p. 20-21*\n\n**B. The development of the field** (early 1980s: \"Information systems departments\" replace the former department of computing, reflecting a step back from technological issues and an emphasis on informational aspects)\n\n1. **The development of the information resource**: a primary issue since it is right at the origin of decision-making; decision support systems are highlighted and the notion of IT services appears.\n2. **The organisation itself**: the information system and the organisational structure are inseparable; the notion of IT organisations is put forward; organisation and information system modelling appear necessary before any change to the process.\n3. **The design of the information system**: design approach and methods of implementation (e.g. the French **Merise** method, referring to database modelling and processes). The evaluation of the information system becomes a topic, in particular the return on investment.\n4. **The emergence of strategic information systems**: link between corporate strategy and the information system, which contributes to strategic competitive advantage. According to Jean-Louis Le Moigne, the strategic information system that provides the information needed to make strategic decisions is different from the one that performs an advantage over competitors (see Chapters 4 and 5).\n\n```mermaid\nflowchart LR\n    A[\"Early 1980s: information systems departments\"] --> B[\"1. Information resource\"]\n    A --> C[\"2. The organisation itself\"]\n    A --> D[\"3. Design of the IS\"]\n    A --> E[\"4. Strategic information systems\"]\n    B --> B1[\"Decision support systems\"]\n    D --> D1[\"Methods like Merise and return on investment evaluation\"]\n```\n*Schema: the four axes of development of the field — based on FHH.pdf, p. 22-23*\n\n### Examples / formulas\n\n- **Productivity paradox**: Robert Solow (American economist, Nobel Prize in 1987) explained the slowdown in productivity as the \"discrepancy between measures of investment in information technology and measures of output at the national level\". Investment in IT does not necessarily increase productivity at the macro or micro level: managers must take a critical view of IT investment and look carefully at its potential return on investments.\n\n**C. The challenges**\n\nOver the past 50 years, information systems have profoundly changed the way in which companies operate; their role is now global and is likely to increase further. Reasons:\n\n1. **The importance of connected people**: by the end of 2019, almost nine billion mobile subscriptions worldwide (International Telecommunication Union), i.e. the entire world population; phone sales around 1,400 million per year. The volume of data exchanged by mobile devices has increased 20-fold over the last five years; 10 Exabyte of data exchanged each month by 2020 (Cisco forecast). The hyperconnection of individuals has significant consequences regarding the information systems of companies.\n2. **E-commerce**: total turnover estimated at 2,000 billion in 2019, forecast at 3.5 trillion in four years' time; almost half of purchases are made from mobile phones.\n3. **Support function of the activity**: many companies exist because of the adoption of IS (Amazon, Google); the service sectors (finance, insurance, real estate, travel agencies, medicine, and education) and manufacturing companies (PSA, Air Liquide, Renault, Airbus, Valeo) depend on it; so does Click and Collect (Carrefour, Marks & Spencer, Walmart). There is a growing connection between the ability to mobilise IS and the ability to implement relevant strategies (Chapters 4, 5, and 6).\n4. **The virtual company**: physical boundaries shrink (integrated supply chain, distance selling, teleworking, and subcontracting); the physical structure disappears, leaving only coordination tools with IS."
+    },
+    {
+      "titre": "II. Key concepts",
+      "contenu": "### Definitions\n\n- **Decision**: deciding is to convert information into action. The principle of management is decision-making at any time and at any level of the company.\n- **DIKM hierarchy (DIKW)**: data → information → knowledge → wisdom, sometimes represented by a pyramid.\n  - **Data**: the direct result of a measurement; pure and simple facts, collected by a monitoring system or a person, within a database. Data alone does not allow decision-making on what action to take.\n  - **Information**: structured data, which adds meaning, context and significance to the data. It helps the staff manager to make a decision on an action to be taken.\n  - **Knowledge**: the ability to use information strategically to achieve objectives; a process of thinking based on the analysed information, ideas, values, and judgements made by experiences. It helps managers to compare the information with the organisational processes and external environments.\n  - **Wisdom**: the final stage of the process; the capacity to choose objectives with values within a larger social context; an integrated knowledge. Senior managers are able to use wisdom; it requires years of experience.\n\n  ![Data, Information, Knowledge, Wisdom hierarchy along Context and Understanding](/figures/fhh-p025-1.png)\n  *Figure: Data – Information – Knowledge – Wisdom hierarchy, along the Context and Understanding axes — source: FHH.pdf, p. 25*\n\n- **Information Quality (IQ)**: crucial in IT. **GIGO (Garbage In, Garbage Out)**: if the data is inferior at the input of the processing, the result will also be lesser.\n- **Information system (IS)**: an organised set of methods, human resources and equipment designed to **collect** (enter manually or automatically), **process** (transforming information to meet expectations), **memorise** (recording and storing information) and **transmit or disseminate** the various types of data needed for an organisation to work.\n- **Computer science**: the science of rational information processing, specifically by electronic machines; it points out the material dimension (the infrastructure dimension) of the information system, but should not be confused with it.\n- **Information technology**: the set of techniques for managing information (collecting, capturing, storing, processing, and transmitting information in the form of data).\n\n### Key points\n\n**A. Information and decision**\n\n- **Types of decisions (Igor Ansoff)**: *strategic decisions* (made by top management, long-term impact, somewhat irreversible, concerned with the company and its environment); *tactical decisions* (resource acquisition and management, i.e. fundraising and recruitment); *operational decisions* (daily routines, such as resupplying and resolving customer issues).\n- **Decision-making theory (Herbert Simon)**, 3 stages: 1. **Intelligence**: collect information about the company and its environment; 2. **Design**: decide on the criteria by which the decisions are made; 3. **Choice** of the best solution: the alternative solutions and constraints.\n- **Caution**: make sure not to mix data with information and information with knowledge.\n- **Qualities of information**: relevant (meets the needs of the recipient), exact (reflects reality), precise (leaves no room for interpretation), intelligible, timeliness (updated), available (accessible at the right time and usable). It can also be exhaustive or partial, protected or public. Reliability and accuracy of processing should not be confused with validity of results.\n- **Seven criteria to judge the information quality**: 1. **Cost** (should not exceed the benefit; if information costs 100 and only gains or saves 10, its value is negative); 2. **Value** (allows better prioritisation; IAS/IFRS require the recognition of intangible capital as a fixed asset); 3. **Capitalisation** (store information permanently); 4. **Validation** (false information can cause much more damage than the absence of relevant information); 5. **Accessibility** (information that is not accessible is useless); 6. **Protection** (limit access by competitors and by employees who do not need it); 7. **Archiving and contextualisation** (record the date and circumstances of acquisition).\n- Information is the basis of all management processes (forecasting, organising, coordinating, planning, controlling). There is an interaction between the decision structure and the information structure. **Challenge**: ensure all users have meaningful, useful information at an acceptable cost.\n\n```mermaid\nflowchart TD\n    A[\"Information quality: 7 criteria\"] --> B[\"1. Cost\"]\n    A --> C[\"2. Value\"]\n    A --> D[\"3. Capitalisation\"]\n    A --> E[\"4. Validation\"]\n    A --> F[\"5. Accessibility\"]\n    A --> G[\"6. Protection\"]\n    A --> H[\"7. Archiving and contextualisation\"]\n```\n*Schema: the seven criteria to judge information quality — based on FHH.pdf, p. 27-28*\n\n**B. The notion of a system**\n\n- **Architecture of an IS**: IT \"components\" (hardware, software, networks, databases, technical procedures); human \"components\" (users, information systems specialists); data (signs and symbols derived directly from the observation of facts).\n- The IS also handles different formats: text, image, multimedia (sound, video).\n- An IS is very different from a computer system on its own, since it also includes human resources and data. It exists whether the framework is individual, collective, organisational, or inter-organisational.\n- Its cost often varies between **1% to 5% of turnover**. It must be efficient, improve the quality of information, be used and fulfil users' needs, and have an actual impact on the decision, thus bringing better overall profitability to the system.\n\n```mermaid\nflowchart TD\n    A[\"Architecture of an IS\"] --> B[\"IT components\"]\n    A --> C[\"Human components\"]\n    A --> D[\"Data\"]\n    B --> B1[\"Hardware\"]\n    B --> B2[\"Software\"]\n    B --> B3[\"Networks\"]\n    B --> B4[\"Databases\"]\n    B --> B5[\"Technical procedures\"]\n    C --> C1[\"Users\"]\n    C --> C2[\"Information systems specialists\"]\n```\n*Schema: architecture of an information system — based on FHH.pdf, p. 28*\n\n**C. Computer science**\n\n- **Properties of information technology** (four axes): time compression; compression of space; multiple storage capacities (magnetic and optical media); flexibility of use through digitisation.\n- **Components of IT**: hardware (computers, peripherals, workstations, servers); intangible elements (software, databases); communication networks.\n- **Technology infrastructure: 4 basic components**: materiality (equipment), data, software, network. **Isomorphism**: firms tend to imitate each other, so significant improvements quickly spread to every stakeholder; it is important to know the contemporary mainstream IT solutions.\n- The course states that the technical dimension is not very much valued in the final exam; candidates should focus on technology as a **service**: technology platforms, telecommunications services, data management services, application software.\n- **Main technological phases**:\n  - **Mainframe systems (from 1959 to present)**: connected to thousands of terminals using communication protocols often called \"proprietary\"; the user company is technologically bound to its supplier, and any change is very complex and costly.\n  - **Personal computers (from 1981 to present)**: the IBM Personal Computer (1981) was the first machine widely adopted by businesses; DOS then Windows; the **Wintel** PC (Intel microprocessor and Windows) became the standard. In 2020, an estimated two billion PCs; 250 million new PCs sold each year (90% run Windows), declining because of the growth of mobile devices (nearly four billion people own a smartphone and/or tablet).\n  - **Client-server (from 1983 to present)**: \"clients\" are networked to powerful servers; the client is the user's point of entry, the server processes and stores shared data, serves up web pages and manages network activities. Large companies use multi-tiered client-server architectures (**N-tier**).\n\n    ![Client-server architecture: clients connected to a server](/figures/fhh-p033-1.png)\n    *Figure: the client-server (from 1983 to present) — source: FHH.pdf, p. 33*\n\n  - **The Internet age**: the **TCP/IP** networking standard ties disparate networks together into an enterprise-wide network so that information can flow freely across the organisation and between the firm and other organisations.\n\n    ![The Internet age: local networks, mainframe and Internet linked together](/figures/fhh-p033-2.png)\n    *Figure: the Internet age — source: FHH.pdf, p. 33*\n\n  - **The cloud (since the early 2000s)**: a model that provides fast and easy access to a shared pool of computing resources (computers, storage, applications, and services) over a network (often the Internet), on an as-needed basis from any device. The fastest-growing form of computing (about $200 billion in corporate spending on cloud services by 2020).\n\n    ![Cloud-type infrastructure: hardware, software and services accessed through the Internet](/figures/fhh-p034-1.png)\n    *Figure: the cloud (from 2000 to present) — source: FHH.pdf, p. 34*\n\n```mermaid\ntimeline\n    title Main technological phases\n    1959 : Mainframe systems\n    1981 : Personal computers\n    1983 : Client-server\n    2000 : Cloud\n```\n*Schema: dated landmarks of the technological phases (the Internet age is not dated in the course) — based on FHH.pdf, p. 32-34*\n\n### Examples / formulas\n\n- **DIKW example** (information systems director, failures of the past month): *Data* = 56 interventions, 197 inopportune stops, 10 temporary workers; *Information* = very high increase of problems linked with the arrival of temporary workers; *Knowledge* = the lack of training of temporary workers has led to repeated errors resulting from non-compliance with procedures.\n- **Units of measurement**: the **bit** (binary digit) can only take two values: 0 or 1; in theory the unit of information is the **Shannon (Sh)**. With n bits, 2^n possibilities (2 bits = 4, 3 bits = 8). **8 bits = 1 Byte (B)** = 256 values (2^8). Prefixes: 1 KB = 1,000 bytes; 1 MB = 1,000 KB; 1 GB = 1,000 MB; 1 TB = 1,000 GB; 1 PB = 1,000 TB; 1 exabyte = 1,000 PB; then zettabyte (ZB) and yottabyte (YB).\n- **Google example**: 15 GB per user × 200 million users = 3 billion GB = 3 exabytes."
+    }
+  ],
+  "flashcards": [
+    {
+      "question": "What is EDP and when did it appear in business?",
+      "reponse": "Electronic Data Processing: in 1954, General Electric used a computer at a firm for the first time to automate accounting calculations that were previously manual. It only allows treating data automatically."
+    },
+    {
+      "question": "How was MIS (Management Information Systems) initially defined?",
+      "reponse": "As an integrated human-machine system that provides information to support operational, management and decision-making functions within an organisation."
+    },
+    {
+      "question": "What is the difference between the information-driven approach and the data-driven approach?",
+      "reponse": "The information-driven approach starts from the information the managers require to build the system; the data-driven approach holds that the need cannot be defined in advance and focuses on data collection, treatment, storage and dissemination."
+    },
+    {
+      "question": "What is the productivity paradox (Solow)?",
+      "reponse": "The discrepancy between measures of investment in information technology and measures of output at the national level: investment in IT does not necessarily increase productivity. Managers must therefore take a critical view of the return on investment."
+    },
+    {
+      "question": "What are the three types of decisions according to Igor Ansoff?",
+      "reponse": "Strategic (top management, long-term, somewhat irreversible), tactical (resource acquisition and management: fundraising, recruitment) and operational (daily routines: resupplying, resolving customer issues)."
+    },
+    {
+      "question": "What are the three stages of Herbert Simon's decision-making model?",
+      "reponse": "1. Intelligence (collect information about the company and its environment); 2. Design (decide on the criteria for the decision); 3. Choice (choice of the best solution among the alternatives and constraints)."
+    },
+    {
+      "question": "What is the data – information – knowledge – wisdom hierarchy?",
+      "reponse": "Data: the direct result of a measurement. Information: structured data with meaning and context. Knowledge: the ability to use information strategically. Wisdom: the capacity to choose objectives with values within a larger social context."
+    },
+    {
+      "question": "What does GIGO mean?",
+      "reponse": "Garbage In, Garbage Out: if the data is inferior at the input of the processing, the result will also be lesser. Reliability and accuracy of processing should not be confused with validity of results."
+    },
+    {
+      "question": "What are the four functions of an information system?",
+      "reponse": "Collect, process, memorise and transmit (or disseminate) information."
+    },
+    {
+      "question": "What are the four basic components of a technology infrastructure?",
+      "reponse": "Materiality (equipment), data, software and network."
+    }
+  ],
+  "questions": [
+    {
+      "enonce": "In what year was a computer first used at a firm (General Electric), and for what purpose?",
+      "reponses": [
+        "1944, for military calculations",
+        "1954, to automate accounting calculations",
+        "1960, to monitor production",
+        "1981, for payroll management"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "In 1954, General Electric used EDP to automate accounting calculations, a context well-suited as it involved a large number of repetitive tasks."
+    },
+    {
+      "enonce": "What distinguishes MIS from EDP?",
+      "reponses": [
+        "MIS does not process data automatically",
+        "MIS aims to provide managers with the information they need to perform operations and decision-making, whereas EDP only treats data",
+        "MIS only concerns accounting",
+        "MIS is reserved for states"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "With MIS, there is a shift to a purpose-driven approach: providing the correct information to the right person at the right time, whereas EDP only allows treating data automatically."
+    },
+    {
+      "enonce": "Why is the information-driven approach considered almost unrealistic?",
+      "reponses": [
+        "Because it ignores the quality of information",
+        "Because it ignores managers' decisions",
+        "Because it is too costly in hardware",
+        "Because it is often very challenging to define a need for information in advance; it is often recognised only ex-post"
+      ],
+      "indexBonneReponse": 3,
+      "explication": "The course explains that we often realise information is needed only when a problem arises, as in the example of the aircraft crash."
+    },
+    {
+      "enonce": "According to Robert Solow, what does the productivity paradox show?",
+      "reponses": [
+        "Investment in IT always increases productivity",
+        "Investment in IT does not necessarily increase productivity",
+        "Productivity only drops in the public sector",
+        "Information systems have no cost"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "Solow found a discrepancy between measures of investment in IT and measures of output: investment in IT does not necessarily increase productivity."
+    },
+    {
+      "enonce": "According to Herbert Simon, what are the three stages of decision-making?",
+      "reponses": [
+        "Planning, execution, control",
+        "Collection, storage, dissemination",
+        "Strategic, tactical, operational",
+        "Intelligence, design, choice"
+      ],
+      "indexBonneReponse": 3,
+      "explication": "Simon's model has intelligence (collecting information), design (criteria) and choice of the best solution. Strategic/tactical/operational are Ansoff's types of decisions."
+    },
+    {
+      "enonce": "In the example of the information systems director, \"very high increase of problems linked with the arrival of temporary workers\" corresponds to which level of the hierarchy?",
+      "reponses": [
+        "Data",
+        "Knowledge",
+        "Information",
+        "Wisdom"
+      ],
+      "indexBonneReponse": 2,
+      "explication": "The raw figures (56 interventions, 197 stops, 10 temporary workers) are the data; relating them gives the information; explaining them by the lack of training is the knowledge."
+    },
+    {
+      "enonce": "What does the acronym GIGO summarise?",
+      "reponses": [
+        "Poor quality data at the input produces a poor quality result at the output",
+        "An automated process is always valid",
+        "Information must be stored globally",
+        "Information must be kept in-house"
+      ],
+      "indexBonneReponse": 0,
+      "explication": "GIGO (Garbage In, Garbage Out) highlights that computers can process false information with a deceptive precision: reliability of processing and validity of results are different."
+    },
+    {
+      "enonce": "What is the value of a piece of information that costs 100 and only gains or saves 10?",
+      "reponses": [
+        "Positive, because it is precise",
+        "Zero, because it is stored",
+        "Negative, because its cost exceeds the benefit it brings",
+        "It cannot be assessed"
+      ],
+      "indexBonneReponse": 2,
+      "explication": "The course states that the cost of information should not exceed the benefit derived from it; otherwise its value is negative."
+    },
+    {
+      "enonce": "What differentiates an information system from a simple computer system?",
+      "reponses": [
+        "The IS also includes human resources and data",
+        "The IS excludes software",
+        "The IS only exists in large companies",
+        "The IS only concerns networks"
+      ],
+      "indexBonneReponse": 0,
+      "explication": "The course specifies that an IS is very different from a computer system on its own since it also includes human resources and data."
+    },
+    {
+      "enonce": "How many different values can a byte (8 bits) represent?",
+      "reponses": [
+        "8",
+        "64",
+        "256",
+        "1,000"
+      ],
+      "indexBonneReponse": 2,
+      "explication": "A byte combines 8 bits and can represent 2^8 = 256 different values."
+    }
+  ]
+}

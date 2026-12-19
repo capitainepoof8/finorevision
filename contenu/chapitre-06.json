@@ -1,0 +1,139 @@
+{
+  "numero": 6,
+  "titre": "Alignement stratégique (strategic alignment)",
+  "description": "Le processus dynamique d'alignement entre la stratégie d'entreprise et le système d'information, le modèle SAM de Venkatraman et Henderson, puis les indices permettant d'identifier un désalignement du SI.",
+  "fiches": [
+    {
+      "titre": "I. Le modèle SAM (Strategic Alignment Model)",
+      "contenu": "**Compétence visée :** soutenir un processus d'alignement stratégique (supporting a strategic alignment process).\n\n### Définitions\n- **Alignement stratégique (strategic alignment)** : lorsque le processus d'alignement se stabilise, on parle d'alignement stratégique. Il correspond à la cohérence entre les choix d'affaires et les autres aspects de l'entreprise, en particulier lorsqu'elle concerne le SI.\n- **Processus d'alignement** : processus dynamique et adaptatif qui permet à la technologie (IT) de faire déployer la stratégie sans perdre d'opportunités.\n- **Modèle SAM (Strategic Alignment Model)** : modèle de Venkatraman et Henderson, le plus connu des modèles d'alignement.\n- **Co-alignements (co-alignments)** : chaque étape de l'alignement concerne trois domaines de l'entreprise.\n- **Théorie de la contingence (contingency theory)** : théorie mobilisée pour expliquer le lien entre stratégie et structure.\n\n### Points clés\n\n**Le processus d'alignement** comporte quatre étapes :\n- **étape 1** : un projet stratégique exige un SI cohérent ;\n- **étape 2** : le SI est ajusté ;\n- **étape 3** : l'ajustement offre de nouvelles perspectives stratégiques, au prix d'un nouvel ajustement ;\n- **étape 4** : le SI est réajusté.\n\n```mermaid\nflowchart TD\n  A[\"Étape 1 : un projet stratégique exige un SI cohérent\"] --> B[\"Étape 2 : le SI est ajusté\"]\n  B --> C[\"Étape 3 : nouvelles perspectives stratégiques\"]\n  C --> D[\"Étape 4 : le SI est réajusté\"]\n```\n*Schéma : enchaînement des étapes du processus d'alignement — d'après FHH.pdf, p. 88*\n\n**Le modèle SAM** considère que l'entreprise doit aligner quatre grands blocs :\n- **la stratégie d'entreprise (business strategy)**, telle que décrite au chapitre précédent ;\n- **processus, compétences et structure organisationnelle** : une entreprise très innovante évoluant dans un environnement turbulent adoptera probablement une structure plus flexible qu'une bureaucratie (cf. théorie de la contingence) ;\n- **la stratégie de développement technologique (IT strategy)** : choix d'acquisition d'IT performantes. Ces choix peuvent être indépendants de la stratégie d'affaires et répondre à une logique interne ; par exemple, l'externalisation de l'IT apporte certains avantages mais génère des contraintes sur le SI, indépendamment de la stratégie d'affaires ;\n- **les infrastructures liées au SI** : les ressources IT que l'entreprise peut mobiliser pour traiter ses problèmes.\n\n![Modèle SAM complet (Strategic Alignment Model)](/figures/fhh-p089-1.png)\n*Figure : modèle SAM complet, avec les composantes de la stratégie, de l'IT et de l'IS — source : FHH.pdf, p. 89*\n\nLes quatre composantes sont **interdépendantes** : une stratégie d'affaires échoue si les ressources mobilisables ne sont pas à la hauteur ou si les composantes entrent en conflit. La cohérence entre les choix d'affaires et les autres aspects de l'entreprise est donc indispensable.\n\n**Les trois domaines de chaque co-alignement :**\n- **anchor domain** : le domaine le plus solide, celui qui conduit le changement ;\n- **pivotal domain** : domaine intermédiaire où le changement initial est mis en œuvre ;\n- **impact area** : objet principal du changement, véritable bénéficiaire.\n\n```mermaid\nflowchart LR\n  A[\"Anchor domain : domaine le plus solide, qui conduit le changement\"] --> B[\"Pivotal domain : domaine où le changement initial est mis en œuvre\"] --> C[\"Impact area : objet principal du changement\"]\n```\n*Schéma : les trois domaines d'un co-alignement — d'après FHH.pdf, p. 89*\n\n**Les quatre modes d'alignement :**\n- **Alignement 1, exécution de la stratégie (strategic execution)** : la technologie sert et soutient la stratégie d'affaires. L'alignement est facile car il découle de la stratégie initiale. Exemple : les compagnies low-cost (Easyjet, Ryanair) ont remplacé les billets papier, la réservation et les revendeurs par des achats en ligne.\n- **Modèle 2, développement du potentiel technologique** : la direction générale définit une stratégie qui déclenche la redéfinition de la stratégie du SI. Le CIO est évalué sur sa capacité à fournir une innovation technologique adaptée au besoin et au délai de mise en œuvre.\n\n![Perspectives 1 et 2 de l'alignement](/figures/fhh-p090-1.png)\n*Figure : perspectives 1 (exécution de la stratégie) et 2 (nouvelle technologie) — source : FHH.pdf, p. 90*\n\n- **Modèle 3, le SI à l'origine de la stratégie** : mode qui prévaut dans les secteurs dominés par la technologie (télécommunications, automobile). La stratégie du CIO initie la stratégie globale de l'entreprise ; les processus et la stratégie d'affaires naissent des opportunités technologiques.\n- **Modèle 4, le SI comme fournisseur de services opérationnels** : la DSI développe une stratégie d'organisation des infrastructures et des processus pour offrir un excellent niveau de service (qualité de service, satisfaction des utilisateurs). Ce mode est fréquent dans les entreprises dont l'activité évolue rapidement.\n\n![Perspectives 3 et 4 de l'alignement](/figures/fhh-p090-2.png)\n*Figure : perspectives 3 (avantage concurrentiel fondé sur la technologie) et 4 (amélioration de la qualité de service) — source : FHH.pdf, p. 90*\n\n**Limite du modèle :** le SAM est jugé trop mécaniste. Il permet de comprendre l'aspect adaptatif d'un alignement réussi, mais il ne permet pas de détecter si, à un moment donné, le SI est réellement aligné. Le désalignement doit faire l'objet d'un diagnostic spécifique (voir fiche II).\n\n### Exemples / formules\n- **Cabinet comptable** : une stratégie d'implantation de plusieurs filiales en Europe (stratégie d'affaires) s'appuie sur une structure de projet (infrastructure organisationnelle) pour mettre en place un logiciel multilingue (développement du SI).\n- **Supermarché** : un supermarché qui veut étudier le comportement d'achat de ses clients, sans objectif précis préalable, aura besoin d'outils d'analyse de données, qui conduiront au développement de son infrastructure technologique (modèle 2).\n- **Industrie automobile** : innovations telles que le pilotage automatique, l'apprentissage automatique (machine learning), les systèmes embarqués et le GPS (modèle 3)."
+    },
+    {
+      "titre": "II. L'identification du désalignement (misalignment)",
+      "contenu": "### Définitions\n- **Désalignement (misalignment)** : situation où le SI est incapable de répondre à une demande de l'une de ses parties prenantes (stakeholders).\n- **Parties prenantes (stakeholders)** : il faut une vue large de ces acteurs. Elle inclut les services métiers et la direction générale, en plus des éléments traditionnels relevant de la théorie de Freeman.\n- **Direction des systèmes d'information (DSI, ou ISD)** : elle est elle-même une partie prenante.\n\n### Points clés\n- **Critique du SAM** : le modèle ne prend pas en compte les aspects dynamiques de l'adaptation. L'alignement entre le SI et la stratégie ne s'obtient pas d'un trait de plume, mais par un processus adaptatif. Les dirigeants n'ont aucune garantie que leur SI sera aligné à un moment ou à un autre.\n- **Approche d'Éric Fimbel** (docteur en sciences de gestion) : identifier des indices précis ou des éléments suggérant que le SI est désaligné.\n- **Le SI comme passage obligé** : selon Fimbel, toutes les interactions de l'entreprise avec l'une de ses parties prenantes passent d'abord par le SI, par sa matérialisation formelle au sein de la DSI et par la fonction telle qu'elle est exercée dans l'entreprise.\n\n![La DSI comme partie prenante (ISD as stakeholder)](/figures/fhh-p092-2.png)\n*Figure : la DSI comme partie prenante, en relation avec l'entreprise et ses parties prenantes — source : FHH.pdf, p. 92*\n\n```mermaid\nflowchart LR\n  A[\"Parties prenantes\"] --> B[\"Système d'information\"]\n  B --> C[\"DSI et fonction exercée dans l'entreprise\"]\n```\n*Schéma : toutes les interactions passent par le SI — d'après FHH.pdf, p. 92*\n\n- **Rôle du CIO** : c'est par l'intervention réussie ou non du CIO que le désalignement peut être établi de façon définitive.\n- **Parties prenantes à considérer** : marchés financiers (banquiers, analystes financiers) ; marchés commerciaux (clients, concurrents) ; personnel (managers, équipes) ; lois et normes (gouvernement, autorités, organismes de normalisation) ; marché des solutions IT (prestataires de services et d'IT) ; partenaires classiques (fournisseurs, sous-traitants, prestataires de services) ; entreprise (direction générale, conseil d'administration, comité exécutif).\n\n![Parties prenantes du SI et de l'entreprise](/figures/fhh-p092-1.png)\n*Figure : parties prenantes de l'entreprise, du SI et de leur environnement — source : FHH.pdf, p. 92*\n\n- **Écart de performance** : une fois l'écart entre performance attendue et performance réelle identifié (ce qui n'est pas forcément immédiat), le processus de réalignement peut commencer.\n\n```mermaid\nflowchart TD\n  A[\"Demande d'une partie prenante\"] --> B[\"Le SI est incapable d'y répondre\"]\n  B --> C[\"Désalignement (misalignment)\"]\n  C --> D[\"Écart entre performance attendue et performance réelle\"]\n  D --> E[\"Processus de réalignement\"]\n```\n*Schéma : de la demande non satisfaite au réalignement — d'après FHH.pdf, p. 92 à 93*\n\n- **Question finale** : dans quelle mesure le SI de l'entreprise et son infrastructure technologique contribuent-ils à la performance globale ?\n- **Suite du cours** : faire évoluer l'infrastructure technologique de manière organisée et efficace. Cette démarche s'appelle l'**urbanisation**, traitée au chapitre suivant.\n\n### Exemples / formules\n- un logiciel comptable qui ne respecte pas une exigence fiscale ;\n- l'incapacité de l'entreprise à respecter le RGPD (GDPR) ;\n- l'incapacité du système à répondre à une exigence de traçabilité d'un client ;\n- l'impossibilité de participer à une place de marché faute de bases de données optimisées ;\n- l'impossibilité de faire du télétravail ;\n- l'incapacité d'une école à assurer un enseignement à distance massif et en parallèle ;\n- des coûts d'exploitation trop élevés ;\n- un SI trop lent et peu fiable."
+    }
+  ],
+  "flashcards": [
+    {
+      "question": "Qu'est-ce que l'alignement stratégique (strategic alignment) ?",
+      "reponse": "C'est l'état stabilisé d'un processus dynamique et adaptatif par lequel la technologie (IT) et le SI sont ajustés pour faire déployer la stratégie d'entreprise sans perdre d'opportunités. Il correspond à la cohérence entre les choix d'affaires et les autres aspects de l'entreprise."
+    },
+    {
+      "question": "Quelles sont les quatre étapes du processus d'alignement ?",
+      "reponse": "(1) Un projet stratégique exige un SI cohérent ; (2) le SI est ajusté ; (3) l'ajustement offre de nouvelles perspectives stratégiques, au prix d'un nouvel ajustement ; (4) le SI est réajusté."
+    },
+    {
+      "question": "Quels sont les quatre blocs du modèle SAM (Strategic Alignment Model) ?",
+      "reponse": "La stratégie d'entreprise (business strategy) ; les processus, compétences et structure organisationnelle ; la stratégie de développement technologique (IT strategy) ; les infrastructures liées au SI."
+    },
+    {
+      "question": "Pourquoi la structure d'une entreprise doit-elle être cohérente avec sa stratégie ?",
+      "reponse": "Parce que l'étude du lien entre stratégie et structure montre que les deux notions doivent être cohérentes. Par exemple, une entreprise très innovante dans un environnement turbulent adoptera probablement une structure plus flexible qu'une bureaucratie (cf. théorie de la contingence)."
+    },
+    {
+      "question": "Que signifie « Alignement 1 » (strategic execution) ?",
+      "reponse": "La technologie sert et soutient la stratégie d'affaires : l'alignement est facile car il découle de la stratégie initiale. Exemple cité : les compagnies low-cost (Easyjet, Ryanair), qui ont remplacé billets papier, réservation et revendeurs par des achats en ligne."
+    },
+    {
+      "question": "Quelle est la principale limite du modèle SAM relevée dans le chapitre ?",
+      "reponse": "Il est jugé trop mécaniste : il ne permet pas de détecter si, à un moment donné, le SI est réellement aligné. Le désalignement doit faire l'objet d'un diagnostic spécifique."
+    },
+    {
+      "question": "Qu'est-ce que le désalignement (misalignment) du SI ?",
+      "reponse": "Il survient dès que le SI est incapable de répondre à une demande de l'une des parties prenantes (stakeholders). Il est établi définitivement grâce à l'intervention, réussie ou non, du CIO."
+    },
+    {
+      "question": "Quels sont les trois domaines concernés par chaque co-alignement ?",
+      "reponse": "L'anchor domain (le domaine le plus solide, qui conduit le changement) ; le pivotal domain (domaine intermédiaire où le changement initial est mis en œuvre) ; l'impact area (objet principal du changement, véritable bénéficiaire)."
+    }
+  ],
+  "questions": [
+    {
+      "enonce": "Selon le chapitre, quand parle-t-on d'« alignement stratégique » ?",
+      "reponses": [
+        "Dès la première adaptation du SI",
+        "Lorsque le processus d'alignement se stabilise",
+        "Lorsque l'entreprise externalise son informatique",
+        "Lorsque le CIO valide le budget IT"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "Le chapitre précise que lorsque le processus d'alignement dynamique est stabilisé, on parle d'alignement stratégique."
+    },
+    {
+      "enonce": "Combien de blocs le modèle SAM de Venkatraman et Henderson demande-t-il d'aligner ?",
+      "reponses": [
+        "Deux",
+        "Trois",
+        "Quatre",
+        "Cinq"
+      ],
+      "indexBonneReponse": 2,
+      "explication": "Le modèle SAM considère que l'entreprise doit aligner quatre grands blocs : stratégie d'entreprise, processus/compétences/structure, stratégie technologique et infrastructures liées au SI."
+    },
+    {
+      "enonce": "Quelle est la principale limite du modèle SAM selon le chapitre ?",
+      "reponses": [
+        "Il ignore totalement la stratégie d'entreprise",
+        "Il est trop mécaniste et ne permet pas de détecter si le SI est réellement aligné",
+        "Il ne concerne que le secteur des télécommunications",
+        "Il exclut les infrastructures liées au SI"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "Le texte juge le SAM trop mécaniste : il ne permet pas de savoir si, à un moment donné, le SI est réellement aligné, d'où la nécessité d'un diagnostic de désalignement."
+    },
+    {
+      "enonce": "En quoi l'approche d'Éric Fimbel diffère-t-elle du SAM ?",
+      "reponses": [
+        "Elle mesure le retour sur investissement de chaque projet IT",
+        "Elle supprime le CIO de la gouvernance",
+        "Elle remplace la stratégie d'entreprise par la stratégie IT",
+        "Elle cherche des indices précis montrant que le SI est désaligné"
+      ],
+      "indexBonneReponse": 3,
+      "explication": "Fimbel propose d'identifier des éléments spécifiques suggérant que le SI est désaligné, alors que le SAM décrit l'alignement sans permettre de le diagnostiquer."
+    },
+    {
+      "enonce": "Il y a désalignement lorsque :",
+      "reponses": [
+        "le SI est incapable de répondre à une demande d'une partie prenante",
+        "le SI coûte moins cher que prévu",
+        "l'entreprise change de siège social",
+        "la stratégie IT précède la stratégie d'affaires"
+      ],
+      "indexBonneReponse": 0,
+      "explication": "Le texte définit le désalignement comme le moment où le SI ne peut pas répondre à une demande de l'une des parties prenantes."
+    },
+    {
+      "enonce": "Dans le modèle 3 (« IS at the origin of the strategy »), quels secteurs sont cités comme exemples ?",
+      "reponses": [
+        "La distribution alimentaire et la banque de détail",
+        "Les télécommunications et l'automobile",
+        "L'éducation à distance et la santé",
+        "Le tourisme et l'hôtellerie"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "Ce mode d'alignement prévaut dans les secteurs dominés par la technologie, comme les télécommunications et l'industrie automobile."
+    },
+    {
+      "enonce": "Dans un co-alignement, quel domaine est « le plus solide et celui qui conduit le changement » ?",
+      "reponses": [
+        "Le pivotal domain",
+        "L'impact area",
+        "L'anchor domain",
+        "Le domaine de la stratégie IT"
+      ],
+      "indexBonneReponse": 2,
+      "explication": "L'anchor domain est le domaine le plus solide ; c'est lui qui conduit le changement, tandis que le pivotal domain met en œuvre le changement initial et l'impact area en est le bénéficiaire."
+    },
+    {
+      "enonce": "Quel rôle le chapitre attribue-t-il au CIO dans le processus de désalignement ?",
+      "reponses": [
+        "Il établit seul la stratégie d'entreprise",
+        "Son intervention, réussie ou non, permet d'établir définitivement le désalignement",
+        "Il est exclu des processus de réalignement",
+        "Il ne joue aucun rôle dans le fonctionnement du SI"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "Le texte indique que c'est par l'intervention réussie ou non du CIO que le désalignement peut être établi définitivement."
+    }
+  ]
+}

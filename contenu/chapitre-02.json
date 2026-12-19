@@ -1,0 +1,173 @@
+{
+  "numero": 2,
+  "titre": "Les bases de données",
+  "description": "Ce chapitre présente le formalisme de conception d'une base de données (approches conceptuelle et relationnelle), des rappels de modélisation (anomalies, formes normales) et l'interrogation d'une base avec SQL (SELECT, FROM, WHERE, JOIN).",
+  "fiches": [
+    {
+      "titre": "I. Le formalisme",
+      "contenu": "### Compétence attendue\n\n- Identifier les principales étapes du traitement des données (*Identify the main stages of data processing*).\n\n### Définitions\n\n- **Base de données (database)** : ensemble structuré de données conservé dans un fichier. Aujourd'hui les fichiers sont numériques, mais une base peut aussi être un fichier papier. Sa valeur réside dans sa **structure** et son **architecture**, qui permettent de stocker des données parfois très volumineuses.\n- **Modèle (model)** : représentation de la réalité destinée à faciliter la communication entre les individus. Il nécessite l'observation de processus spécifiques.\n- **Merise** : méthodologie de conception de systèmes d'information très utilisée en France ; elle aide à améliorer la structure d'une base.\n- **Modèle entité-relation (entity-relationship, ER)** : autre nom de l'approche conceptuelle de Merise.\n- **UML (Unified Modelling Language)** : méthode de standardisation du langage de modélisation.\n- **Modèle logique de données (logical data model, LDM)** : représentation de la base compréhensible par un ordinateur ; il établit la structure des éléments de données, leurs relations, et précise où les données sont stockées.\n- **Modèle relationnel (relational data model, RDM)** : modèle de base auquel se rattachent les SGBD (DBMS) existants.\n\n### Points clés\n\n- Le système d'information utilise toujours des bases de données : elles sont le fondement de tout traitement de l'information avant la prise de décision.\n- Avant toute exploitation informatique, il faut dessiner un **diagramme de flux de données (data flow diagram, DFD)** pour produire un modèle.\n- Pour concevoir une base, il faut décrire les données, définir leurs propriétés et les liens qui peuvent exister entre elles. Une base est faite de blocs reliés entre eux.\n- Deux grandes conceptions coexistent :\n  - **conception conceptuelle (conceptual design)** : représentation du monde réel indépendante des questions d'implémentation ; compréhensible par les humains ; elle permet de construire un schéma discuté et fixé collectivement ;\n  - **conception relationnelle (relational design)** : représentation prête à être implémentée dans un logiciel ; compréhensible par une machine.\n\n```mermaid\nflowchart TD\n    A[\"Conception d'une base de données\"] --> B[\"Conception conceptuelle\"]\n    A --> C[\"Conception relationnelle\"]\n    B --> B1[\"Représentation du monde réel indépendante de l'implémentation\"]\n    B --> B2[\"Compréhensible par les humains\"]\n    C --> C1[\"Prête à être implémentée dans un logiciel\"]\n    C --> C2[\"Compréhensible par une machine\"]\n```\n\n*Schéma : les deux grandes conceptions d'une base de données — d'après FHH.pdf, p. 35*\n\n### A. L'approche conceptuelle\n\n#### 1. La méthode Merise\n\nElle repose sur trois concepts clés :\n\n- les **entités (entities)** : corps capables d'une existence indépendante ;\n- les **relations (relationships)** : elles indiquent comment les entités sont liées entre elles ;\n- les **cardinalités (cardinalities)** : elles expriment le type de relation, hiérarchique ou non hiérarchique.\n\n```mermaid\nflowchart TD\n    A[\"Méthode Merise : modèle entité-relation\"] --> B[\"Entités : existence indépendante\"]\n    A --> C[\"Relations : liens entre entités\"]\n    A --> D[\"Cardinalités : type de relation\"]\n    D --> E[\"Relation hiérarchique\"]\n    D --> F[\"Relation non hiérarchique\"]\n```\n\n*Schéma : les trois concepts clés de Merise — d'après FHH.pdf, p. 36*\n\nExemple du cours (mouvements d'avions) : un mouvement (*move*) nécessite un avion, décolle d'un aéroport et atterrit dans un autre ; il peut subir des retards (*delays*), classés dans une catégorie (type de retard).\n\n![Modèle entité-relation : aéroports, mouvements, retards, avions](/figures/fhh-p036-1.png)\n*Figure : modèle entité-relation de l'exemple des mouvements d'avions — source : FHH.pdf, p. 36*\n\n- **Relation hiérarchique (hierarchical)** : on peut exprimer un lien direct et unique entre les entités. Un mouvement ne peut partir que d'un seul aéroport (minimum un, maximum un).\n- **Relation non hiérarchique (non-hierarchical)** : elle traduit des liens multiples. Exemple : un pilote peut effectuer plusieurs mouvements, et un mouvement peut être effectué par plusieurs pilotes.\n- La réforme de 2020 a supprimé l'usage de l'approche conceptuelle à l'examen ; le cours la conserve pour mieux comprendre les diagrammes et les mécanismes.\n\n#### 2. L'approche UML : le diagramme de classes (class diagram)\n\nLe même exemple est représenté en UML. Différences notables :\n\n- absence de verbes pour traduire la relation entre entités (sauf en cas de confusion) ;\n- mention des cardinalités, parfois simples (1), parfois doubles (0..n).\n\nQuand il n'y a qu'une seule cardinalité, le minimum et le maximum n'ont pas lieu d'être distingués. La cardinalité peut aussi se lire en inversant l'ordre par rapport à Merise. Seul un avion peut effectuer un mouvement, mais le même avion peut servir pour plusieurs mouvements.\n\n### B. L'approche logico-relationnelle\n\n- Au stade logique, la base peut être hébergée (implémentée) sur l'un ou l'autre des SGBD existants.\n- Avec la récente réforme des examens de l'expertise comptable, le **point d'entrée de la conception est le modèle relationnel** : c'est celui utilisé pour la suite du cours.\n- Dans le modèle relationnel, on ajoute au modèle conceptuel des **clés étrangères (foreign keys)** et des **clés primaires (primary keys)** qui créent la relation entre les attributs et forment une table.\n- Deux représentations sont possibles : **textuelle** (listes de données organisées en tables) ou **graphique**.\n\n```mermaid\nflowchart LR\n    A[\"Modèle conceptuel\"] --> B[\"Ajout des clés primaires et étrangères\"]\n    B --> C[\"Modèle relationnel (RDM)\"]\n    C --> D[\"Version textuelle\"]\n    C --> E[\"Version Merise\"]\n    C --> F[\"Version graphique\"]\n```\n\n*Schéma : du modèle conceptuel au modèle relationnel — d'après FHH.pdf, p. 38*\n\n#### 1. Version textuelle\n\nExemple (clé primaire indiquée pour chaque table) :\n\n- DELAY TYPE (id, name) — clé primaire : id\n- AIRPORT (ICAO, IATA, name, latitude, longitude) — clé primaire : ICAO\n- AIRCRAFT (id, engine, serial number, internal ref) — clé primaire : id\n- MOVE (id, idAircraft, noFlight, idAirportDeparture, distance, nbPassengers, estIntracom, dateTimeDeparture, idAirportArrival, dateTimeArrival, duration) — clé primaire : id ; clés étrangères : idAircraft → id de AIRCRAFT, ainsi que les aéroports de départ et d'arrivée → ICAO de AIRPORT\n- DELAY (id, reason, duration, idType, idMv) — clé primaire : id ; clés étrangères : idType → id de DELAYTYPE, idMv → id de MOVE\n\nCette forme semble compliquée à lire, mais c'est ainsi qu'une base est décrite dans le langage de modélisation des données : on peut s'attendre à ce langage à l'examen final.\n\n#### 2. Version Merise\n\nExemple : MOVEMENT (idMov, noFlight, distance, nbPassengers, estIntracom, dateTimeDeparture, dateTimeArrival, duration, #idAirportArrival, #idAirportDeparture, #idAircraft).\n\n- La **clé primaire** est le premier attribut de la liste, en gras et souligné.\n- Les noms sont assez explicites pour éviter la confusion (ex. *idType* pour delaytype, et non simplement *id*).\n- Les **clés étrangères** apparaissent en fin de liste, précédées du symbole **#**.\n\n#### 3. Version graphique\n\n- Elle est discutable sur le principe, car elle emprunte déjà au modèle physique de données.\n- À l'examen, le candidat doit pouvoir analyser tous les types de documents de façon pertinente.\n- On y note la valorisation des clés primaires (PK) et étrangères (FK).\n\n![Représentation graphique d'un modèle relationnel (tables DAILY REPORT, LAMP, LAMPMODEL...)](/figures/fhh-p040-1.png)\n*Figure : représentation graphique d'un modèle relationnel — source : FHH.pdf, p. 40*"
+    },
+    {
+      "titre": "II. Quelques rappels de modélisation",
+      "contenu": "### Définitions\n\n- **Extension (extension)** : représentation d'un modèle relationnel qui mentionne à la fois la structure des données et le contenu des occurrences (ou au moins un extrait).\n- **Intention (intention)** : représentation qui montre uniquement les données et leur structure. Le cours précise qu'il est préférable de présenter les données en intention.\n- **Table (table) ou relation (relation)** : contient un ensemble de données similaires.\n- **Attributs (attributes)** : correspondent aux données des tables.\n- **Clé primaire (primary key)** : premier attribut d'une table, qui identifie de façon unique chaque occurrence de la table, sans doublon ni valeur nulle.\n- **Clé étrangère (foreign key)** : clé primaire d'une table intégrée dans une autre table pour permettre le lien entre les tables ; elle est marquée par le symbole **#**.\n\n### A. Le tableau de modélisation\n\nExemple du cours : une base de réservation et de vente de voyages touristiques, avec les tables Destination, Stay (séjour), Customer (client) et Booking (réservation). En extension, les tables contiennent les occurrences :\n\n![Table Destination](/figures/fhh-p041-1.png)\n*Figure : table Destination (extension) — source : FHH.pdf, p. 41*\n\n![Table Stay](/figures/fhh-p041-2.png)\n*Figure : table Stay (extension) — source : FHH.pdf, p. 41*\n\n![Table Customer](/figures/fhh-p041-3.png)\n*Figure : table Customer (extension) — source : FHH.pdf, p. 41*\n\n![Table Booking](/figures/fhh-p041-4.png)\n*Figure : table Booking (extension) — source : FHH.pdf, p. 41*\n\nLe même exemple en intention :\n\n- CUSTOMER(Number, Name, Surname, Street, Postcode, City, email address)\n- DESTINATION(DestinationCode, Label)\n- STAY(StayCode, NbMAxi, Price, DepartureDate, Duration, #DestinationCode)\n- BOOKING(#CustomerNum, #StayCode, DateBooking, NoPerson, DiscountRate)\n\n### B. Les anomalies dans une base de données\n\nUne **anomalie (anomaly)** est une incohérence qui apparaît dans une table relationnelle mal construite. Il y a **cinq types** courants :\n\n- **anomalie d'insertion (insertion anomaly)** : impossible d'insérer une nouvelle ligne dans une table de façon indépendante ;\n- **anomalie de mise à jour (update anomaly)** : une mise à jour doit être répétée plusieurs fois et non une seule ;\n- **anomalie de suppression (deletion anomaly)** : la suppression de certaines données entraîne la perte d'autres données non concernées ;\n- **anomalie d'espace (space anomaly)** : la taille mémoire nécessaire au stockage n'est pas minimisée ;\n- **anomalie de confusion (confusion anomaly)** : il est difficile de distinguer immédiatement des éléments de la base pourtant différents.\n\n```mermaid\nflowchart TD\n    A[\"Table relationnelle mal construite\"] --> B[\"Anomalie d'insertion\"]\n    A --> C[\"Anomalie de mise à jour\"]\n    A --> D[\"Anomalie de suppression\"]\n    A --> E[\"Anomalie d'espace\"]\n    A --> F[\"Anomalie de confusion\"]\n```\n\n*Schéma : les cinq types d'anomalies — d'après FHH.pdf, p. 42*\n\n#### Exemple : « la pire base qui puisse exister »\n\nSuivi des fournitures d'une entreprise avec leurs fournisseurs, dans une seule table (8 colonnes) : ProductCode, Label, Price, Supplier, Street, City, Postcode, Telephone. Le cours compte 200 produits suivis.\n\n![Table unique produits et fournisseurs](/figures/fhh-p042-1.png)\n*Figure : « la pire base qui puisse exister » (représentation en extension) — source : FHH.pdf, p. 42*\n\n- Insertion : impossible d'ajouter un nouveau fournisseur si le libellé du produit n'a pas été saisi.\n- Suppression : si l'on supprime le produit P002, on peut perdre l'information sur le fournisseur Darty.\n- Mise à jour : pour changer le téléphone de Fnac, il faut modifier la ligne 1 et la ligne 3, donc répéter l'opération.\n- Confusion : on ne saurait pas s'il s'agit de Darty Yellow Street à Nanterre ou de Darty Purple Street à Versailles.\n- Espace : 200 lignes × 8 colonnes = **1 600** emplacements mémoire, ce nombre pouvant être réduit.\n\n#### La solution normalisée\n\nDeux tables :\n\n- une table des produits (200 références) avec la clé étrangère **SuppCode** (code fournisseur) : 4 colonnes × 200 lignes = **800** emplacements ;\n- une table des fournisseurs : 6 colonnes × 20 lignes = **120** emplacements.\n\n![Table des produits avec clé étrangère SuppCode](/figures/fhh-p043-1.png)\n*Figure : table des produits après normalisation — source : FHH.pdf, p. 43*\n\n![Table des fournisseurs](/figures/fhh-p043-2.png)\n*Figure : table des fournisseurs après normalisation — source : FHH.pdf, p. 43*\n\n```mermaid\nflowchart LR\n    A[\"Table initiale : 200 lignes x 8 colonnes = 1600\"] --> B[\"Table des produits : 4 colonnes x 200 lignes = 800\"]\n    A --> C[\"Table des fournisseurs : 6 colonnes x 20 lignes = 120\"]\n    B --> D[\"Total : 920 emplacements\"]\n    C --> D\n```\n\n*Schéma : gain d'espace mémoire après normalisation — d'après FHH.pdf, p. 43*\n\nTotal : **920** emplacements contre 1 600 initialement. Cette solution supprime toutes les anomalies :\n\n- on peut ajouter un fournisseur indépendamment de tout produit (une occurrence dans la table des fournisseurs) ;\n- supprimer un produit n'a pas d'impact sur la table des fournisseurs ;\n- toute mise à jour est unique, car la donnée modifiable n'est présente qu'à un seul endroit (hors clé étrangère, qui ne doit pas être modifiée) ;\n- le code fournisseur est unique : plus de confusion possible entre Darty Yellow Street et Darty Purple Street ;\n- l'espace mémoire est réduit.\n\nPour éviter les anomalies lors de l'obtention d'un modèle relationnel, il faut respecter les normes.\n\n### C. La normalisation du modèle relationnel (RDM)\n\nElle repose sur **trois règles cumulatives et hiérarchiques**, obligatoires pour exploiter correctement la base.\n\n```mermaid\nflowchart TD\n    A[\"Table du modèle relationnel\"] --> B[\"1NF : attributs séparés, ni calculés ni composites\"]\n    B --> C[\"2NF : 1NF + chaque attribut dépend entièrement de la clé primaire\"]\n    C --> D[\"3NF : 2NF + chaque attribut dépend directement de la clé primaire\"]\n```\n\n*Schéma : les trois formes normales cumulatives — d'après FHH.pdf, p. 43-44*\n\n- **Règle 1 — première forme normale (1NF)** : tous les attributs sont séparés ; ne jamais présenter d'attributs calculés ou composites. Cette règle ne concerne que le traitement réalisé lors de la création du dictionnaire de données. Exemple : PRODUCT (Product code, name, price, SupplierName, street, city, postcode, telephone) — aucun attribut calculé, tous non composites, donc en première forme normale.\n- **Règle 2 — deuxième forme normale (2NF)** : en plus de la 1NF, chaque attribut dépend **entièrement de la clé primaire** (notion de dépendance fonctionnelle). Contre-exemple : CONTENT(#ProductCode;#InvoiceCode, quantity, ProductLabel) n'est pas en 2NF, car ProductLabel dépend uniquement de ProductCode et non de la clé entière. Pour être en 2NF, seuls les attributs dépendant de toute la clé doivent être conservés.\n- **Règle 3 — troisième forme normale (3NF)** : en plus de la 2NF, tous les attributs dépendent **directement** de la clé primaire. Contre-exemple : CUSTOMER (CodeCustomer, Name, First name, #ZoneCode, #RegionCode). Un client n'est présent que dans une zone, chaque zone est incluse dans une région : RegionCode ne reflète qu'un lien indirect, par **transitivité**. Il ne devrait pas apparaître, car en connaissant la zone du client on retrouve sa région."
+    },
+    {
+      "titre": "III. Les requêtes : l'utilisation des bases de données",
+      "contenu": "### Définitions\n\n- **Requête (query)** : demande d'information extraite d'une base de données. Il peut s'agir d'une recherche d'information ou d'une action menée sur cette information (ajout, suppression, modification).\n- **Alias (alias)** : nouveau nom donné à un attribut projeté (mot-clé **AS**) ; le nom initial est remplacé par l'alias. Le nom d'une table peut aussi être remplacé par un alias, sans même utiliser AS ; cela fait gagner du temps lors de l'écriture d'une jointure.\n- **Jointure (join)** : lie deux tables (ou relations) ou plus, à condition qu'il existe au moins une relation entre elles. Le champ commun est en général une clé primaire dans une table et une clé étrangère dans l'autre.\n\n### Points clés\n\nToute requête se comprend selon un raisonnement en **trois étapes** :\n\n1. exprimer un besoin d'information ;\n2. utiliser SQL pour programmer la réponse à la demande ;\n3. obtenir la réponse formelle dans un état de la base de données (*report*).\n\n```mermaid\nflowchart LR\n    A[\"1. Besoin d'information\"] --> B[\"2. Programmation de la réponse en SQL\"]\n    B --> C[\"3. Réponse formelle dans un état (report) de la base\"]\n```\n\n*Schéma : raisonnement d'une requête en trois étapes — d'après FHH.pdf, p. 44-45*\n\nExemple du cours — besoin : « Quels professeurs d'Intec habitent hors de Paris ? »\n\n```sql\nSELECT LastName, FirstName, City\nFROM PROFESSOR\nWHERE City<> \"Paris\";\n```\n\nLe résultat présente les colonnes Name, First name, City (Azer Pierre Nanterre ; Burlaud Christian Noisy-le-Sec ; Hoarau Charles Neuilly). Apprendre la programmation SQL revient à apprendre à utiliser les instructions et mots-clés principaux.\n\n```mermaid\nflowchart TD\n    A[\"SELECT : attributs à récupérer (DISTINCT, AS)\"] --> B[\"FROM : table(s) nécessaire(s), avec jointure si plusieurs tables\"]\n    B --> C[\"WHERE : conditions de sélection, introduites après FROM\"]\n```\n\n*Schéma : structure d'une requête SQL — d'après FHH.pdf, p. 45-47*\n\n### A. SELECT\n\nLa requête SELECT permet de récupérer des informations dans une table : on peut extraire des données précises de différents attributs et récupérer toute l'information sur ces attributs.\n\n```sql\nSELECT attribute1, attribute2\nFROM table;\n```\n\nPour éliminer les doublons, on ajoute **DISTINCT** ; **AS** attribue un alias :\n\n```sql\nSELECT DISTINCT attribute2 AS Alias1\nFROM table;\n```\n\n### B. FROM\n\n**FROM** indique la ou les tables nécessaires à la requête. Certaines requêtes portent sur une seule table, mais la plupart sont multi-tables, ce qui impose une formalité : la **jointure (JOIN)**.\n\nRègles d'écriture : les noms des différentes relations sont séparés par des virgules.\n\n```sql\nSELECT table1.attribute1, table2.attribute2, etc.\nFROM table1, table2, etc.\nWHERE collation criteria ;\n```\n\n```sql\nSELECT table1.attribute1, table2.attribute2, etc.\nFROM table1, table2, etc.\nWHERE table1.attributeCP = table2.#attributeCE;\n```\n\nNote du cours : à l'examen final, on indique couramment une clé étrangère en la faisant précéder du symbole **#** ; en revanche, ce symbole ne doit pas être utilisé dans les requêtes SQL avec le logiciel Access.\n\nExemple du cours :\n\n```sql\nSELECT Last name, First name, Phone number\nFROM STUDENT, REGISTER, EU\nWHERE Gender = \"F\nAND Score >=14\nAND City = Paris\nAND UE-Label = \"Management Information System\nAND STUDENT.StudyCode = REGISTER.#StudyCode\nAND REGISTER.#CodeUE=UE.CodeUe;\n```\n\nLe rôle du rapprochement (*collation*) est de demander la relation entre les tables STUDENT, ENROLL et EU. Les différentes conditions de rapprochement ou de sélection de la clause WHERE sont reliées par le mot-clé **AND**, pour indiquer que toutes les conditions doivent être vérifiées.\n\n### C. WHERE\n\nLa clause **WHERE** précise les conditions sur les colonnes et ne sélectionne que les lignes qui les satisfont. Techniquement, elle réduit le nombre de lignes d'une relation pour ne garder que celles nécessaires. Les conditions sont introduites par WHERE, **après** la clause FROM.\n\n```sql\nSELECT attribute1, attribute2\nFROM table\nWHERE selection condition\n```\n\nLa condition de sélection peut utiliser :\n\n- les **opérateurs de comparaison** : `=` (égal), `<` (inférieur), `>` (supérieur), `<=` (inférieur ou égal), `>=` (supérieur ou égal), `<>` (différent) ;\n- les **opérateurs logiques** : `AND` (et), `OR` (ou), `NOT` (non) ;\n- `IN` / `NOT IN` : dans / hors d'une liste ;\n- `BETWEEN ... AND ...` : entre ... et ... ;\n- `LIKE` : comme (pour une chaîne de caractères) ;\n- `IS [NOT] NULL` : est nul ou non nul.\n\n### D. JOIN\n\n- L'apport principal des bases relationnelles est de **combiner des lignes de deux tables ou plus** à partir d'une colonne liée entre elles ; c'est essentiel pour la prise de décision. Exemple du cours : un responsable de cours peut demander si la localisation géographique influence la moyenne des notes des étudiants.\n- En SQL, utiliser plusieurs tables (via FROM) impose d'ajouter la jointure, qui permet de confirmer que les données utilisées sont interconnectées.\n- Syntaxe : `TABLE1.Attribute = TABLE2.Attribute`. Il doit s'agir de **deux tables différentes ayant le même attribut**. Exemple : `CUSTOMER.CustCode = ORDER.CustCode`.\n- Grâce aux jointures, on récupère des données de deux tables ou plus selon les relations logiques entre elles. Il faut **répéter la jointure autant de fois que de tables utilisées** s'il y en a plus de deux.\n\n#### Exemple : suivi des clients\n\nModèle relationnel :\n\n- CUSTOMER (CustomerNumber, ...)\n- CALL (CallNumber, ... #CustomerNumber, #TechNumber, #SoftwareCode)\n- TECHNICIAN (TechNumber, ...)\n- SOFTWARE (SoftwareCode, ...)\n\n```mermaid\nflowchart LR\n    A[\"CUSTOMER\"] --> D[\"CALL : contient les clés étrangères\"]\n    B[\"TECHNICIAN\"] --> D\n    C[\"SOFTWARE\"] --> D\n```\n\n*Schéma : tables du suivi des clients reliées par CALL — d'après FHH.pdf, p. 47-48*\n\nQuestion : avec quels clients le technicien Clark Kent a-t-il traité le 12/04/2019 ?\n\n```sql\nSELECT CustomerNumber, CustomerName\nFROM CUSTOMER, CALL, TECHNICIAN\nWHERE TechnicianName = \"Kent\"\nAND TechnicianSurname = \"Clark\"\nAND CallDate = #12/04/2019#\nAND CUSTOMER.CustomerNumber = CALL.CustomerNumber\nAND CALL.TechNumber = TECHNICIAN.TechNumber;\n```"
+    }
+  ],
+  "flashcards": [
+    {
+      "question": "Qu'est-ce qu'une base de données (database) selon le cours ?",
+      "reponse": "Un ensemble structuré de données conservé dans un fichier (aujourd'hui numérique, mais pouvant être papier). Sa valeur réside dans sa structure et son architecture, qui permettent de stocker des données très volumineuses."
+    },
+    {
+      "question": "Quelle est la différence entre conception conceptuelle et conception relationnelle ?",
+      "reponse": "La conception conceptuelle représente le monde réel indépendamment de l'implémentation et se comprend par les humains ; la conception relationnelle est prête à être implémentée dans un logiciel et se comprend par une machine."
+    },
+    {
+      "question": "Sur quels trois concepts clés repose le modèle entité-relation (ER) de Merise ?",
+      "reponse": "Les entités (entities, capables d'une existence indépendante), les relations (relationships) et les cardinalités (cardinalities, qui distinguent relations hiérarchiques et non hiérarchiques)."
+    },
+    {
+      "question": "Comment reconnaît-on clé primaire et clé étrangère dans la version Merise du modèle relationnel ?",
+      "reponse": "La clé primaire est le premier attribut de la liste, en gras et souligné ; les clés étrangères figurent en fin de liste, précédées du symbole #."
+    },
+    {
+      "question": "Qu'est-ce qu'une clé primaire (primary key) ?",
+      "reponse": "Le premier attribut d'une table, qui identifie de façon unique chaque occurrence de la table, sans doublon ni valeur nulle."
+    },
+    {
+      "question": "Quels sont les cinq types d'anomalies d'une base de données ?",
+      "reponse": "Insertion, mise à jour (update), suppression (deletion), espace (space) et confusion (confusion)."
+    },
+    {
+      "question": "Quelles conditions faut-il respecter pour être en 2NF et en 3NF ?",
+      "reponse": "2NF : être en 1NF et chaque attribut dépend entièrement de la clé primaire. 3NF : être en 2NF et tous les attributs dépendent directement de la clé primaire (pas de dépendance indirecte par transitivité)."
+    },
+    {
+      "question": "Quelles sont les trois étapes de raisonnement d'une requête ?",
+      "reponse": "1) Exprimer un besoin d'information ; 2) utiliser SQL pour programmer la réponse ; 3) obtenir la réponse formelle dans un état (report) de la base de données."
+    },
+    {
+      "question": "À quoi servent DISTINCT et AS dans une requête SELECT ?",
+      "reponse": "DISTINCT élimine les doublons ; AS attribue un nouveau nom (alias) à l'attribut projeté, qui remplace son nom initial."
+    },
+    {
+      "question": "Comment s'écrit une jointure entre deux tables en SQL ?",
+      "reponse": "TABLE1.Attribute = TABLE2.Attribute, entre deux tables différentes ayant le même attribut (ex. CUSTOMER.CustCode = ORDER.CustCode). Elle se répète autant de fois que de tables utilisées s'il y en a plus de deux."
+    }
+  ],
+  "questions": [
+    {
+      "enonce": "Quel est l'objectif de la conception conceptuelle (conceptual design) d'une base de données ?",
+      "reponses": [
+        "Obtenir une représentation prête à être implémentée dans un logiciel",
+        "Réaliser une représentation du monde réel des données, indépendante des questions d'implémentation",
+        "Mesurer l'espace mémoire nécessaire au stockage",
+        "Traduire les données en requêtes SQL"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "Le cours précise que la conception conceptuelle représente le monde réel indépendamment de l'implémentation et permet de discuter collectivement du schéma ; la forme prête à être implémentée est la conception relationnelle."
+    },
+    {
+      "enonce": "Dans l'approche Merise (modèle entité-relation), que représentent les cardinalités ?",
+      "reponses": [
+        "Les corps capables d'une existence indépendante",
+        "La façon dont les entités sont liées entre elles",
+        "Le type de relation, hiérarchique ou non hiérarchique",
+        "Le nombre de lignes d'une table"
+      ],
+      "indexBonneReponse": 2,
+      "explication": "Les entités sont les corps à existence indépendante et les relations capturent les liens entre entités ; les cardinalités expriment le type de relation (hiérarchique ou non)."
+    },
+    {
+      "enonce": "Dans le modèle relationnel version Merise, comment sont repérées les clés étrangères (foreign keys) ?",
+      "reponses": [
+        "Elles sont en gras et soulignées en début de liste",
+        "Elles apparaissent en début de liste avec le symbole *",
+        "Elles apparaissent en fin de liste, précédées du symbole #",
+        "Elles ne sont jamais mentionnées"
+      ],
+      "indexBonneReponse": 2,
+      "explication": "Le cours indique que les clés étrangères figurent à la fin de la liste d'attributs, précédées du symbole #, tandis que la clé primaire est le premier attribut, en gras et souligné."
+    },
+    {
+      "enonce": "Dans une table unique mêlant produits et fournisseurs, la mise à jour du téléphone de Fnac doit être faite sur plusieurs lignes. De quelle anomalie s'agit-il ?",
+      "reponses": [
+        "Anomalie d'insertion",
+        "Anomalie de suppression",
+        "Anomalie de confusion",
+        "Anomalie de mise à jour (update anomaly)"
+      ],
+      "indexBonneReponse": 3,
+      "explication": "Une anomalie de mise à jour apparaît quand une donnée doit être modifiée plusieurs fois et non une seule ; ici il faut changer la ligne 1 et la ligne 3."
+    },
+    {
+      "enonce": "Dans l'exemple du cours, la table normalisée des produits (200 lignes, 4 colonnes) et celle des fournisseurs (20 lignes, 6 colonnes) occupent au total combien d'emplacements mémoire ?",
+      "reponses": [
+        "920",
+        "1 600",
+        "800",
+        "120"
+      ],
+      "indexBonneReponse": 0,
+      "explication": "Produits : 4 × 200 = 800 ; fournisseurs : 6 × 20 = 120 ; soit 920 emplacements contre 1 600 dans la table initiale (200 × 8)."
+    },
+    {
+      "enonce": "La table CONTENT(#ProductCode;#InvoiceCode, quantity, ProductLabel) n'est pas en deuxième forme normale. Pourquoi ?",
+      "reponses": [
+        "Parce que ProductLabel est un attribut calculé",
+        "Parce que ProductLabel dépend uniquement de ProductCode et non de la clé entière",
+        "Parce que la table n'a pas de clé étrangère",
+        "Parce que quantity dépend de la région"
+      ],
+      "indexBonneReponse": 1,
+      "explication": "La 2NF exige que chaque attribut dépende entièrement de la clé primaire ; ProductLabel ne dépend que d'une partie de la clé (ProductCode)."
+    },
+    {
+      "enonce": "Dans CUSTOMER (CodeCustomer, Name, First name, #ZoneCode, #RegionCode), pourquoi RegionCode ne devrait-il pas apparaître (3NF) ?",
+      "reponses": [
+        "Il ne dépend de la clé primaire que de façon indirecte, par transitivité, via la zone",
+        "Il est un attribut composite",
+        "Il dépend d'une partie seulement de la clé primaire",
+        "Il crée une anomalie d'espace uniquement"
+      ],
+      "indexBonneReponse": 0,
+      "explication": "Chaque zone étant incluse dans une région, connaître la zone du client permet de retrouver sa région : le lien avec la clé primaire n'est qu'indirect (transitivité), ce que la 3NF interdit."
+    },
+    {
+      "enonce": "Quelle requête SQL permet d'éliminer les doublons dans le résultat ?",
+      "reponses": [
+        "SELECT UNIQUE attribute2 FROM table;",
+        "SELECT attribute2 AS DISTINCT FROM table;",
+        "SELECT DISTINCT attribute2 FROM table;",
+        "SELECT attribute2 FROM table WHERE DISTINCT;"
+      ],
+      "indexBonneReponse": 2,
+      "explication": "Le cours indique que pour éliminer les doublons on utilise l'instruction DISTINCT après SELECT."
+    },
+    {
+      "enonce": "Quel rôle joue la clause WHERE dans une requête SQL ?",
+      "reponses": [
+        "Elle indique les tables nécessaires à la requête",
+        "Elle donne un alias à un attribut",
+        "Elle spécifie des conditions sur les colonnes et ne garde que les lignes qui les satisfont",
+        "Elle supprime les doublons"
+      ],
+      "indexBonneReponse": 2,
+      "explication": "WHERE réduit le nombre de lignes d'une relation pour ne conserver que celles qui vérifient les conditions ; l'indication des tables relève de FROM."
+    },
+    {
+      "enonce": "Pour joindre deux tables dans la clause WHERE, quelle condition le cours indique-t-il ?",
+      "reponses": [
+        "TABLE1.Attribute = TABLE2.Attribute, entre deux tables différentes ayant le même attribut",
+        "TABLE1.Attribute <> TABLE2.Attribute, entre deux attributs différents",
+        "TABLE1.Attribute = TABLE1.Attribute, au sein d'une même table",
+        "TABLE1.Attribute LIKE TABLE2.Table"
+      ],
+      "indexBonneReponse": 0,
+      "explication": "La jointure repose sur l'égalité TABLE1.Attribute = TABLE2.Attribute : il doit s'agir de deux tables différentes ayant le même attribut (ex. CUSTOMER.CustCode = ORDER.CustCode)."
+    }
+  ]
+}

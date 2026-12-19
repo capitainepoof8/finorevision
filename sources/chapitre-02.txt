@@ -1,0 +1,640 @@
+=== PAGE 35 ===
+35
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+ chapter
+ 2. Databases
+Expected competencies
+Identify the main stages of data processing.
+The information system always uses databases. They are the essential foundation for all 
+information processing prior to decision-making. These databases require strict rules for 
+their development so they can be used optimally. First of all, before any computing exploita-
+tion, it is necessary to draw a data flow diagram (DFD) to produce a model. A model offers a 
+representation of reality which is intended to facilitate communication between individuals. 
+Because it represents reality, the model requires observation of specific processes.
+Before showing the approach that allows the construction of databases, it is essential to 
+identify the distinct forms of models unpacked in different types of methodologies for 
+mode lling and designing.
+ I. The formalism
+A database is media structured set of data held in a file. As of today, these files are digital, 
+but a database can also be on paper records. The value of a database lies in its structure and 
+architecture, which then allows the storage of data, which can be very large. In order to 
+design a database, it is necessary to describe the data, define its properties, and the links 
+that may exist between data.
+A database is made up of blocks linked to each other. Several methodologies coexist to repre-
+sent a database. In particular, there are:
+ ∙ conceptual design: its objective is to make a real-world representation of the data, independent of implementation issues. It helps to construct a database diagram that 
+can then be discussed and fixed collectively according to the opinions and needs of each 
+person;
+ ∙ relational design: its objective is to have a representation of the database ready to be implemented in software. In this form, the database is understandable by a machine. 
+Whereas in its conceptual form, it is understandable by human beings.
+=== PAGE 36 ===
+36 37
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+ A.  THE CONCEPTUAL APPROACH
+∙
+1. The Merise method
+Merise is an Information System Design methodology widely used in France. This approach 
+is helpful improve the structure of a database. Here is a data flow diagram of a database 
+based on Merise’s conceptual approach.
+/gid00028/gid00036/gid00045/gid00043/gid00042/gid00045/gid00047
+/gid00036/gid00030/gid00028/gid00042
+/gid00036/gid00028/gid00047/gid00028
+/gid00041/gid00028/gid00040/gid00032
+/gid00039/gid00028/gid00047/gid00036/gid00047/gid00048/gid00031/gid00032
+/gid00039/gid00042/gid00041/gid00034/gid00036/gid00047/gid00048/gid00031/gid00032
+/gid00028/gid00036/gid00045/gid00030/gid00045/gid00028/gid00517
+/gid00036/gid00031
+/gid00032/gid00041/gid00034/gid00036/gid00041/gid00032
+/gid00046/gid00032/gid00045/gid00036/gid00028/gid00039/gid00015/gid00048/gid00040/gid00029/gid00032/gid00045
+/gid00036/gid00041/gid00047/gid00032/gid00045/gid00041/gid00028/gid00039/gid00019/gid00032/gid00033
+/gid00031/gid00032/gid00039/gid00028/gid00052
+/gid00036/gid00031
+/gid00045/gid00032/gid00028/gid00046/gid00042/gid00041
+/gid00047/gid00036/gid00040/gid00032
+/gid00040/gid00042/gid00049/gid00032
+/gid00036/gid00031
+/gid00041/gid00042/gid00007/gid00039/gid00036/gid00034/gid00035
+/gid00005/gid00036/gid00046/gid00047/gid00028/gid00041/gid00030/gid00032
+/gid00041/gid00029/gid00017/gid00028/gid00046/gid00046/gid00032/gid00041/gid00034/gid00032/gid00045
+/gid00032/gid00046/gid00047/gid00036/gid00041/gid00047/gid00045/gid00028/gid00030/gid00042/gid00040
+/gid00031/gid00028/gid00047/gid00032/gid00021/gid00036/gid00040/gid00032/gid00005/gid00032/gid00043/gid00028/gid00045/gid00047/gid00048/gid00045/gid00032
+/gid00031/gid00028/gid00047/gid00032/gid00021/gid00036/gid00040/gid00032/gid00002/gid00045/gid00045/gid00036/gid00049/gid00028/gid00039
+/gid00031/gid00048/gid00045/gid00028/gid00047/gid00036/gid00042/gid00041
+/gid01087/gid01142/gid00041
+/gid01087/gid01142/gid00041
+/gid01087/gid01142/gid00041
+/gid01088/gid01142/gid01088
+/gid01088/gid01142/gid01088
+/gid01088/gid01142/gid01088
+/gid01087/gid01142/gid00041
+/gid01088/gid01142/gid01088
+/gid01088/gid01142/gid01088
+/gid00047/gid00028/gid00038/gid00032/gid01162/gid00042/gid00514/gid00001
+/gid00046/gid00048/gid00514/gid00032/gid00045
+/gid00029/gid00032/gid00039/gid00042/gid00041/gid00034 /gid00048/gid00046/gid00032
+/gid00039/gid00028/gid00041/gid00031/gid00036/gid00041/gid00034/gid00001
+/gid00005/gid00032/gid00039/gid00028/gid00052/gid00021/gid00052/gid00043/gid00032
+/gid00036/gid00031
+/gid00041/gid00028/gid00040/gid00032
+/gid01087/gid01142/gid00041
+This approach is also called the ENTITY-RELATIONSHIP (ER) model and is based on three key 
+concepts:
+ ∙ entities are defined as bodies capable of independent existence;
+ ∙ relationships capture how entities are related to one another;
+ ∙ cardinalities express the type of relationship distinguished between hierarchical and non-hierarchical relationships.
+In the diagram sample, moves, i.e. flight needs aircraft. These moves may take off from one 
+airport and land at another airport. They may suffer from delays, which will be classified into 
+a specific category to record the delay type.
+All the relationships in this example are hierarchical, i.e. it is possible to express a direct and 
+unique link between the different entities concerned by this relationship. Thus, we can see 
+that a movement can only start from one airport (one airport minimum and one maximum, 
+that is to say, only one).
+A non-hierarchical relationship reflects multiple links between entities. For example, the 
+diagram could take the pilots into account, indicating that a pilot can perform several move-
+ments while a movement is performed by several pilots.
+
+=== PAGE 37 ===
+37
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+The 2020 reform resulted in the withdrawal of the usage of the conceptual approach. In the 
+following course, we keep it to understand diagrams and mechanisms better.
+∙
+2. The UML approach: class diagram
+The Unified Modelling Language (UML) approach is a method of standardising modelling 
+language. It can be basic modelling for future exams. Candidates must develop their analyti-
+cal skills with the capacity to adapt to the system design requested.
+Here is an illustration of the same database, represented according to the UML methodo-
+logy, in the framework of a class diagram.
+ 
+/gid01754/gid01754/gid00032/gid00041/gid00047/gid00036/gid00047/gid00052/gid01755/gid01755
+/gid00002/gid00036/gid00045/gid00043/gid00042/gid00045/gid00047
+/gid01754/gid01754/gid00036/gid00031/gid01755/gid01755/gid00036/gid00030/gid00028/gid00042
+/gid00036/gid00028/gid00047/gid00028
+/gid00041/gid00028/gid00040/gid00032
+/gid00039/gid00028/gid00047/gid00036/gid00047/gid00048/gid00031/gid00032
+/gid00039/gid00042/gid00041/gid00034/gid00036/gid00047/gid00048/gid00031/gid00032
+/gid01754/gid01754/gid00032/gid00041/gid00047/gid00036/gid00047/gid00052/gid01755/gid01755
+/gid00002/gid00036/gid00045/gid00030/gid00045/gid00028/gid00517
+/gid01754/gid01754/gid00036/gid00031/gid01755/gid01755/gid00010/gid00031
+/gid00032/gid00041/gid00034/gid00036/gid00041/gid00032
+/gid00046/gid00032/gid00045/gid00036/gid00028/gid00039/gid00015/gid00048/gid00040/gid00029/gid00032/gid00045
+/gid00036/gid00041/gid00047/gid00032/gid00045/gid00041/gid00028/gid00039/gid00019/gid00032/gid00033
+/gid01754/gid01754/gid00032/gid00041/gid00047/gid00036/gid00047/gid00052/gid01755/gid01755
+/gid00005/gid00032/gid00039/gid00028/gid00052
+/gid01754/gid01754/gid00036/gid00031/gid01755/gid01755/gid00010/gid00031
+/gid00045/gid00032/gid00028/gid00046/gid00042/gid00041
+/gid00047/gid00036/gid00040/gid00032
+/gid01754/gid01754/gid00032/gid00041/gid00047/gid00036/gid00047/gid00052/gid01755/gid01755
+/gid00005/gid00032/gid00039/gid00028/gid00052/gid00021/gid00052/gid00043/gid00032
+/gid01754/gid01754/gid00036/gid00031/gid01755/gid01755/gid00010/gid00031
+/gid00041/gid00028/gid00040/gid00032
+/gid01754/gid01754/gid00032/gid00041/gid00047/gid00036/gid00047/gid00052/gid01755/gid01755
+/gid00014/gid00042/gid00049/gid00032
+/gid01754/gid01754/gid00036/gid00031/gid01755/gid01755/gid00010/gid00031
+/gid00041/gid00042/gid00007/gid00039/gid00036/gid00034/gid00035/gid00047
+/gid00031/gid00036/gid00046/gid00047/gid00028/gid00041/gid00030/gid00032
+/gid00041/gid00029/gid00017/gid00028/gid00046/gid00046/gid00032/gid00041/gid00034/gid00032/gid00045
+/gid00032/gid00046/gid00047/gid00036/gid00041/gid00047/gid00045/gid00028/gid00030/gid00042/gid00040
+/gid00031/gid00028/gid00047/gid00032/gid00021/gid00036/gid00040/gid00032/gid00005/gid00032/gid00043/gid00028/gid00045/gid00047/gid00048/gid00045/gid00032
+/gid00031/gid00028/gid00047/gid00032/gid00021/gid00036/gid00040/gid00032/gid00002/gid00045/gid00045/gid00036/gid00049/gid00028/gid00039
+/gid00031/gid00048/gid00045/gid00028/gid00047/gid00036/gid00042/gid00041
+/gid01088
+/gid00031/gid00032/gid00043/gid00028/gid00045/gid00047/gid00048/gid00045/gid00032
+/gid01088
+/gid00028/gid00045/gid00045/gid00036/gid00049/gid00028/gid00039
+/gid01088
+/gid01087/gid01141/gid01141 /gid01185
+/gid01087/gid01141/gid01141 /gid01185
+/gid01087/gid01141/gid01141 /gid01185
+/gid01088
+/gid01087/gid01141/gid01141 /gid01185
+/gid01088
+/gid01087/gid01141/gid01141 /gid01185
+Notable differences are:
+ ∙ the absence of verbs to translate the relationship between entities. Exceptions can be made in case of confusion;
+ ∙ the mention of cardinalities which can sometimes be simple: 1; sometimes, double: 0.
+When there is only one cardinality, necessarily, the maximum, and the minimum are irrele-
+vant. Moreover, cardinality also can be read by reversing the order with the Merise approach.
+=== PAGE 38 ===
+38 39
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+ 
+/gid01754/gid01754/gid00032/gid00041/gid00047/gid00036/gid00047/gid00052/gid01755/gid01755
+/gid00002/gid00036/gid00045/gid00030/gid00045/gid00028/gid00517
+/gid01754/gid01754/gid00036/gid00031/gid01755/gid01755/gid00010/gid00031
+/gid00032/gid00041/gid00034/gid00036/gid00041/gid00032
+/gid00046/gid00032/gid00045/gid00036/gid00028/gid00039/gid00015/gid00048/gid00040/gid00029/gid00032/gid00045
+/gid00036/gid00041/gid00047/gid00032/gid00045/gid00041/gid00028/gid00039/gid00019/gid00032/gid00033
+/gid01754/gid01754/gid00032/gid00041/gid00047/gid00036/gid00047/gid00052/gid01755/gid01755
+/gid00014/gid00042/gid00049/gid00032
+/gid01754/gid01754/gid00036/gid00031/gid01755/gid01755/gid00010/gid00031
+/gid00041/gid00042/gid00007/gid00039/gid00036/gid00034/gid00035/gid00047
+/gid00031/gid00036/gid00046/gid00047/gid00028/gid00041/gid00030/gid00032
+/gid00041/gid00029/gid00017/gid00028/gid00046/gid00046/gid00032/gid00041/gid00034/gid00032/gid00045
+/gid00032/gid00046/gid00047/gid00036/gid00041/gid00047/gid00045/gid00028/gid00030/gid00042/gid00040
+/gid00031/gid00028/gid00047/gid00032/gid00021/gid00036/gid00040/gid00032/gid00005/gid00032/gid00043/gid00028/gid00045/gid00047/gid00048/gid00045/gid00032
+/gid00031/gid00028/gid00047/gid00032/gid00021/gid00036/gid00040/gid00032/gid00002/gid00045/gid00045/gid00036/gid00049/gid00028/gid00039
+/gid00031/gid00048/gid00045/gid00028/gid00047/gid00036/gid00042/gid00041
+/gid01087/gid01141/gid01141 /gid01185
+/gid01088
+/gid00002/gid00036/gid00045/gid00030/gid00045/gid00028/gid00517
+/gid00036/gid00031
+/gid00032/gid00041/gid00034/gid00036/gid00041/gid00032
+/gid00046/gid00032/gid00045/gid00036/gid00028/gid00039/gid00015/gid00048/gid00040/gid00029/gid00032/gid00045
+/gid00036/gid00041/gid00047/gid00032/gid00045/gid00041/gid00028/gid00039/gid00019/gid00032/gid00033
+/gid00014/gid00042/gid00049/gid00032
+/gid00036/gid00031
+/gid00041/gid00042/gid00007/gid00039/gid00036/gid00034/gid00035/gid00047
+/gid00031/gid00036/gid00046/gid00047/gid00028/gid00041/gid00030/gid00032
+/gid00041/gid00029/gid00017/gid00028/gid00046/gid00046/gid00032/gid00041/gid00034/gid00032/gid00045
+/gid00032/gid00046/gid00047/gid00036/gid00041/gid00047/gid00045/gid00028/gid00030/gid00042/gid00040
+/gid00031/gid00028/gid00047/gid00032/gid00021/gid00036/gid00040/gid00032/gid00005/gid00032/gid00043/gid00028/gid00045/gid00047/gid00048/gid00045/gid00032
+/gid00031/gid00028/gid00047/gid00032/gid00021/gid00036/gid00040/gid00032/gid00002/gid00045/gid00045/gid00036/gid00049/gid00028/gid00039
+/gid00031/gid00048/gid00045/gid00028/gid00047/gid00036/gid00042/gid00041
+/gid01088/gid01142/gid01088
+/gid01087/gid01142/gid00041
+/gid00016/gid00041/gid00039/gid00052/gid00001/gid00042/gid00041/gid00032/gid00001/gid00028/gid00036/gid00045/gid00030/gid00045/gid00028/gid00517/gid00001/gid00030/gid00028/gid00041/gid00001/gid00040/gid00028/gid00038/gid00032/gid00001/gid00028/gid00001/gid00040/gid00042/gid00049/gid00032
+/gid00009/gid00042/gid00050/gid00032/gid00049/gid00032/gid00045/gid01142/gid00001/gid00047/gid00035/gid00032/gid00001/gid00046/gid00028/gid00040/gid00032/gid00001/gid00028/gid00036/gid00045/gid00030/gid00045/gid00028/gid00517/gid00001/gid00030/gid00028/gid00041/gid00001/gid00029/gid00032/gid00001/gid00048/gid00046/gid00032/gid00031/gid00001
+/gid00047/gid00042/gid00001/gid00040/gid00028/gid00038/gid00032/gid00001/gid00046/gid00032/gid00049/gid00032/gid00045/gid00028/gid00039/gid00001/gid00040/gid00042/gid00049/gid00032/gid00046/gid01141
+/gid00016/gid00041/gid00032/gid00001/gid00040/gid00042/gid00049/gid00032/gid00001/gid00030/gid00028/gid00041/gid00001/gid00048/gid00046/gid00032/gid00001/gid00042/gid00041/gid00039/gid00052/gid00001/gid00042/gid00041/gid00032/gid00001/gid00028/gid00041/gid00031/gid00001/gid00042/gid00041/gid00032/gid00001/gid00028/gid00036/gid00045/gid00030/gid00045/gid00028/gid00517/gid01142/gid00001
+/gid00028/gid00041/gid00031/gid00001/gid00028/gid00041/gid00052/gid00001/gid00028/gid00036/gid00045/gid00030/gid00045/gid00028/gid00517/gid00001/gid00030/gid00028/gid00041/gid00001/gid00041/gid00042/gid00047/gid00001/gid00029/gid00032/gid00001/gid00048/gid00046/gid00032/gid00031/gid00001/gid00033/gid00042/gid00045/gid00001/gid00028/gid00001/gid00040/gid00042/gid00049/gid00032/gid01142/gid00001
+/gid00042/gid00045/gid00001/gid00029/gid00032/gid00001/gid00048/gid00046/gid00032/gid00031/gid00001/gid00046/gid00032/gid00049/gid00032/gid00045/gid00028/gid00039/gid00001/gid00047/gid00036/gid00040/gid00032/gid00046
+/gid00014/gid00006/gid00019/gid00010/gid00020/gid00006/gid00001/gid00005/gid00032/gid00046/gid00036/gid00034/gid00041/gid00022/gid00014/gid00013/gid00001/gid00005/gid00032/gid00046/gid00036/gid00034/gid00041
+/gid00048/gid00046/gid00032
+ B.  THE LOGICO-RELATIONAL APPROACH
+The logical approach aims to represent a database in such a way that it can be understood 
+by a computer. It is known as the logical data model (LDM). The LDM establishes the struc-
+ture of data elements and the relationship among them and provides details about where 
+the data is stored. At this stage, the database shows the data can be hosted (implemented) 
+on one or other of the existing database management systems. These DBMs are linked to a 
+basic model called the relational model. In the remainder of this course, we will only cover 
+the relational data model or RDM. With the recent reform of the public accounting exams, 
+the entry point of the database design is expected. It will, therefore, be the model we use to 
+handle databases for the rest of the course.
+In a relational model, we add special data to the relationship of a conceptual model. What 
+changes are we adding in terms of foreign and primary keys that create a relationship 
+between attributes and make a table. Two approaches are possible: one is purely textual and 
+corresponds to lists of data organised in tables, and the other is graphical.
+
+=== PAGE 39 ===
+39
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+∙
+1. A textual version
+For illustration, here is the previous base presented in a possible form of RDM:
+DELAY TYPE (id, name)
+Primary key: id
+AIRPORT (ICAO, IATA, name, latitude, longitude)
+Primary key: ICAO
+AIRCRAFT (id, engine, serial number, internal ref)
+Primary key: id
+MOVE (id, idAircraft, noFlight, idAirportDeparture, distance, nbPassengers, estIntracom, 
+dateTimeDeparture, idAirportArrival, dateTimeArrival, duration)
+Primary key: id
+Foreign keys : idAircraft in reference to id of AIRCRAFT
+idAeroportDeparture in reference to ICAO of AIRPORT
+idAeroportArrivee in reference to ICAO of AIRPORT
+DELAY (id, reason, duration, idType, idMv)
+Primary key: id
+Foreign keys: idType in reference to id of DELAYTYPE
+idMv in reference to id of MOVE
+This form looks complicated to read, but it is how a database is described in the data model-
+ling language. You can expect this language during the final exam.
+∙
+2. A Merise version
+A relational model of the database according to the Merise methodology:
+DELAYTYPE (idType, name)
+AIRPORT (ICAO, IATA, name, latitude, longitude)
+AIRCRAFT (idAircraft, engine, serial number, internal ref)
+MOVEMENT (idMov, noFlight, distance, nbPassengers, estIntracom, dateTimeDeparture, 
+dateTimeArrival, duration #idAirportArrival #idAirportDeparture #idAircraft)
+DELAY (delayid, reason, duration, #idType, #idMove)
+In this variant, the primary key is marked as the first attribute in the list, bold and underlined.
+The names assigned are explicit enough to avoid conf usion, e.g. IdType for delaytype, not 
+just id.
+Foreign keys appear at the end of the list starting with the # symbol.
+=== PAGE 40 ===
+40 41
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+∙
+3. A graphic version
+The graphic version is questionable in principle, as it already borrows the physical data 
+model. In the final exam, the candidate should be able to analyse all types of documents in 
+a meaningful way.
+Here is a graphical relational representation of a database:
+ 
+/gid00005/gid00002/gid00010/gid00013/gid00026/gid00001/gid00019/gid00006/gid00017/gid00016/gid00019/gid00021
+/gid00017/gid00012/gid01172/gid00005/gid00002/gid00010/gid00013/gid00026/gid00019/gid00006/gid00017/gid00016/gid00019/gid00021
+/gid00001/gid00001/gid00001/gid00001/gid00001/gid00007/gid00012/gid01172/gid00010/gid00005/gid00019/gid00006/gid00017/gid00016/gid00019/gid00021
+/gid01164/gid00001/gid00010/gid00005/gid00004/gid00019/gid00010/gid00021/gid00006/gid00019/gid00010/gid00002
+/gid01164/gid00001/gid00010/gid00005/gid00020/gid00019/gid00006/gid00006/gid00021/gid00013/gid00002/gid00014/gid00017
+/gid00001 /gid00021/gid00010/gid00014/gid00006/gid00019/gid00006/gid00017/gid00016/gid00019/gid00021
+/gid00001 /gid00023/gid00002/gid00013/gid00022/gid00006
+/gid00013/gid00002/gid00014/gid00017
+/gid00017/gid00012/gid01172/gid00013/gid00002/gid00014/gid00017
+/gid00001/gid00001/gid00001/gid00001/gid00001/gid00007/gid00012/gid01172/gid00010/gid00005/gid00013/gid00002/gid00014/gid00017
+/gid01164/gid00001/gid00010/gid00005/gid00013/gid00002/gid00014/gid00017/gid00014/gid00016/gid00005/gid00006/gid00013
+/gid01164/gid00001/gid00010/gid00005/gid00013/gid00002/gid00014/gid00017/gid00021/gid00026/gid00017/gid00006
+/gid00001 /gid00010/gid00015/gid00021/gid00006/gid00019/gid00015/gid00002/gid00013/gid00019/gid00006/gid00007
+/gid00001 /gid00013/gid00002/gid00021/gid00010/gid00021/gid00022/gid00021/gid00005/gid00006
+/gid00001 /gid00013/gid00016/gid00015/gid00008/gid00010/gid00021/gid00022/gid00005/gid00006
+/gid00001 /gid00005/gid00010/gid00019/gid00006/gid00004/gid00021/gid00010/gid00016/gid00015
+/gid00013/gid00002/gid00014/gid00017/gid00014/gid00016/gid00005/gid00006/gid00013
+/gid00017/gid00012/gid01172/gid00013/gid00002/gid00014/gid00017/gid00014/gid00016/gid00005/gid00006/gid00013
+/gid00001/gid00001/gid00001/gid00001/gid00001/gid00007/gid00012/gid01172/gid00010/gid00005/gid00013/gid00002/gid00014/gid00017/gid00014/gid00016/gid00005/gid00006/gid00013
+/gid00015/gid00002/gid00014/gid00006
+/gid00005/gid00006/gid00021/gid00002/gid00010/gid00013
+/gid00013/gid00006/gid00015/gid00008/gid00021/gid00009
+/gid00024/gid00010/gid00005/gid00021/gid00009
+/gid00009/gid00006/gid00010/gid00008/gid00009/gid00021
+/gid00013/gid00010/gid00007/gid00006/gid00020/gid00017/gid00002/gid00015
+/gid00019/gid00006/gid00017/gid00013/gid00002/gid00004/gid00006/gid00014/gid00006/gid00015/gid00021/gid00021/gid00026/gid00017/gid00006
+/gid00017/gid00012/gid01172/gid00019/gid00006/gid00017/gid00013/gid00002/gid00004/gid00006/gid00014/gid00006/gid00015/gid00021/gid00021/gid00026/gid00017/gid00006
+/gid00001/gid00001/gid00001/gid00001/gid00001/gid00007/gid00012/gid01172/gid00010/gid00005/gid00021/gid00026/gid00017/gid00006
+/gid00013/gid00002/gid00003/gid00006/gid00013
+/gid00007/gid00006/gid00002/gid00021/gid00022/gid00019/gid00006
+/gid00017/gid00012/gid01172/gid00007/gid00006/gid00002/gid00021/gid00022/gid00019/gid00006
+/gid00001/gid00001/gid00001/gid00001/gid00001/gid00007/gid00012/gid01172/gid00010/gid00005/gid00007/gid00006/gid00002/gid00021/gid00022/gid00019/gid00006
+/gid00013/gid00002/gid00003/gid00006/gid00013
+/gid00004/gid00019/gid00006/gid00005/gid00010/gid00021/gid00004/gid00016/gid00015/gid00020/gid00021/gid00019/gid00002/gid00010/gid00015
+/gid00017/gid00012/gid01172/gid00004/gid00019/gid00006/gid00005/gid00010/gid00021/gid00004/gid00016/gid00015/gid00020/gid00021/gid00019/gid00002/gid00010/gid00015
+/gid00001/gid00001/gid00001/gid00001/gid00001/gid00007/gid00012/gid01172/gid00010/gid00005/gid00021/gid00026/gid00017/gid00006
+/gid00001/gid00001/gid00001/gid00001/gid00001/gid00007/gid00012/gid01172/gid00010/gid00005/gid00007/gid00006/gid00002/gid00021/gid00022/gid00019/gid00006/gid00020
+/gid00014/gid00010/gid00015/gid00023/gid00002/gid00013/gid00022/gid00006
+/gid00014/gid00002/gid00025/gid00023/gid00002/gid00013/gid00022/gid00006
+/gid00016/gid00024/gid00015
+/gid00017/gid00012/gid01172/gid00016/gid00024/gid00015
+/gid00001/gid00001/gid00001/gid00001/gid00001/gid00007/gid00012/gid01172/gid00010/gid00005/gid00007/gid00006/gid00002/gid00021/gid00022/gid00019/gid00006
+/gid00001/gid00001/gid00001/gid00001/gid00001/gid00007/gid00012/gid01172/gid00010/gid00005/gid00013/gid00002/gid00014/gid00017/gid00014/gid00016/gid00005/gid00006/gid00013
+/gid00023/gid00002/gid00013/gid00022/gid00006
+/gid00004/gid00019/gid00010/gid00021/gid00006/gid00019/gid00010/gid00002
+/gid00017/gid00012/gid01172/gid00004/gid00019/gid00010/gid00021/gid00006/gid00019/gid00010/gid00002
+/gid00001/gid00001/gid00001/gid00001/gid00001/gid00007/gid00012/gid01172/gid00010/gid00005/gid00004/gid00019/gid00010/gid00021/gid00006/gid00019/gid00010/gid00002
+/gid00013/gid00002/gid00003/gid00006/gid00013
+We note the valuation of primary keys (PK) and foreign keys (FK).
+ II. Some modelling reminders
+ A.  MODELLING CHART
+A relational data model can be represented as an extension or an intention.
+The extension chart consists of the mention of both the structure of the data and the 
+content of the occurrences (or at least an extract).
+
+=== PAGE 41 ===
+41
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+Here, for example, a chart in an extension of a database relating to the booking and sale of 
+tourist travel.
+Destination table
+Code Label
+BRE02 Brittany
+EGY21 Egypt
+MAR04 Morocco
+MEX32 Mexico
+BRE02 Brittany
+Stay table
+code maximumNumberOf Seats price dateDepart duration destination code
+06256 6 2420.00 2007-09-12 10 MEX32
+06288 14 1780.00 2007-09-14 8 EGY21
+06294 24 310.00 2007-09-19 1 BRE02
+06307 11 2630.00 2007-09-20 12 MEX32
+06412 16 1240.00 2007-10-06 10 MAR04
+Customer table
+number name Surname street postcode city emailAddress
+128 Leroy Simone 21 rue des Essieux 44000 Nantes s.leroy@hotmail.fr
+129 Bensimon Armet 7 place Larrieu 35000 Rennes armetben@orange.fr
+130 Bolzer Mathieu allée des Princes 44300 Rezé bolzerm@cnrs.fr
+131 Gaudin Joël 11 allée Lesbleus 85000 La Roche j.gaudin@ac-nantes.fr
+Booking table
+ClustomerNum StayCode dateReservation numberPeople DiscountRate
+128 06256 2007-05-03 3 5
+128 06412 2007-06-24 2 0
+129 06307 2007-04-17 1 3
+130 06412 2007-06-22 2 0
+131 06256 2007-07-03 3 8
+It is better to shape the data in intention, i.e. by showing only the data and their structure. 
+The same basis in intention would result in the following example:
+CUSTOMER(Number, Name, Surname, Street, Postcode, City, email address)
+DESTINATION(DestinationCode, Label)
+STAY(StayCode, NbMAxi, Price, DepartureDate, Duration, #DestinationCode)
+BOOKING(#CustomerNum, #StayCode, DateBooking, NoPerson, DiscountRate)
+=== PAGE 42 ===
+42 43
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+The four key elements of RDM can be identified as:
+ ∙ the TABLE, also called RELATION, contains a similar set of data;
+ ∙ ATTRIBUTES which correspond to the data in the tables;
+ ∙ the PRIMARY KEY, the first attribute of a table that uniquely identifies each occurrence in the table without duplicates or null values;
+ ∙ the FOREIGN KEY which corresponds to a primary key of a table integrated with another table to allow the link between tables. It is marked with the # symbol.
+ B.  ANOMALIES IN A DATABASE
+From a practical point of view, anomalies can occurs in the database. It means inconsistency 
+occurrs in the relational table if the table is constructed below par. There are five common 
+types of anomalies in the database:
+ ∙ insertion anomaly: it is not possible to insert a new row in a table independently;
+ ∙ update anomaly: a data update must be repeated several times and not just once;
+ ∙ deletion anomaly: the deletion of some data leads to the loss of other unaffected data;
+ ∙ space anomaly: the memory size needed to store the database is not minimised;
+ ∙ confusion anomaly: it is unlikely to immediately distinguish between elements of the database that are nevertheless different.
+Here, for illustration, in an extended representation, is the worst database that can exist!
+It concerns the monitoring of supplies by a company along with the corresponding suppliers. 
+There are 200 tracked products and 30 suppliers:
+ProductCode Label Price Supplier Street City Postcode Telephone
+P001 Blue pen 1,20 € Fnac 12 Mars Street Paris 75012 01 23 33 33 33
+P002 Green pen 1,25 € Darty 15 Yellow street Nanterre 91200 01 32 21 44 48
+P003 Red pen 1,15 € Fnac 12 Mars Street Paris 75012 01 23 33 33 33
+P004 Black pen 1,30 € Darty 41 Purple Street Versailles 78200 01 76 56 78 87
+... ... ... ... ... ... ... ...
+This basis has described the five basic anomalies above:
+ ∙ it is not possible to add a new supplier if the product label has not been entered. It could result in an insertion anomaly;
+ ∙ if you delete product P002 (the second row), you may lose information about the supplier Darty: there would be a deletion anomaly;
+ ∙ if you update the Fnac telephone number, you first have to make a change for line 1 and line 3. It has to be repeated; otherwise, you will face an update anomaly;
+ ∙ if you want information about the supplier Darty, you wouldn’t know whether it is Darty Yellow Street in Nanterre or Darty Purple Street in Versailles. That would generate a 
+confusion anomaly;
+ ∙ if we would like to know the memory required to store this database, as there are 200 products, the table contains 200 rows and 8 columns, i.e. 1600 memory space. We 
+realise the number of space can be reduced.
+
+=== PAGE 43 ===
+43
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+Now, here is the same data presented in a normalised way avoiding the anomalies men -
+tioned above. We are going to use two tables, one for products containing 200 references 
+and including a foreign key, SuppCode for supplier code.
+ProductCode Label Price SuppCode
+P001 Blue pen 1,20 € F001
+P002 Green pen 1,25 € F002
+P003 Red pen 1,15 € F001
+P004 Black pen 1,30 € F003
+... ... ... ...
+The other table is for suppliers and contains 20 different cases. It would look like this and 
+have 20 rows.
+SuppCode NameSupp Street City Postal code Telephone
+F001 Fnac 12 Mars Street Paris 75012 01 23 33 33 33
+F002 Darty 15 rue Jaune Nanterre 91200 01 32 21 44 48
+F001 Fnac 12 Mars Street Paris 75012 01 23 33 33 33
+F003 Darty 41 Mauve Street Versailles 78200 01 76 56 78 87
+... ... ... ... ... ...
+This solution removes all the anomalies mentioned before:
+ ∙ it is now possible to add a new supplier independently from any new product. We only have to add an occurrence in the supplier table;
+ ∙ the deletion of a product has no impact on the supplier table, so there is no longer a deletion anomaly;
+ ∙ any update will be unique since all the data which can be modified is only present in one location (this excludes the case of the foreign key, which should not be modified);
+ ∙ creation of a supplier code avoids any risk of confusion since this code is unique for each supplier: one can no longer confuse Darty Yellow Street with Darty Purple Street;
+ ∙ the memory space is smaller: the supplier table contains 6 columns and 20 rows, i.e. 120 spaces, while the product table contains 4 columns and 200 rows, i.e. 800 locations. 
+In the end, there are 920 memory spaces compared to 1,600 in the initial table.
+To avoid anomalies when one wishes to obtain a relational model, they have to respect the 
+standards.
+ C. STANDARDIZATION OF THE RDM
+Standardisation of RDM is represented by three cumulative and hierarchical rules that are 
+mandatory to exploit the database correctly.
+Rule 1: a database respects the first normal form if all attributes are separated. Never pre -
+sent calculated or split attributes.
+
+=== PAGE 44 ===
+44 45
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+ Note
+This first rule refers to processing only carried out during data dictionary creation.
+The table initially proposed to illustrate anomalies would look like this according to the 
+RDM design method:
+PRODUCT (Product code, name, price, SupplierName, street, city, postcode, telephone)
+No attributes are calculated, and all attributes are non- composite, so it is in first normal 
+form.
+Rule 2: a database is in the second normal form if, in addition to the first normal form, each 
+attribute presented depends entirely on the primary key.
+We rely again on the notion of functional dependency and raw data. The primary key must 
+be raw data of all the attributes present in the table.
+CONTENT(#ProductCode;#InvoiceCode, quantity, ProductLabel)
+This table is not in the second normal form. In fact, the table contains the ProductLabel data, 
+which depends only on ProductCode and not on the entire key. In order to be in second 
+normal form, only the attributes that depend on the entire key must therefore be retained.
+Rule 3: a database is in third normal form if it is already in second normal form and if, in addi-
+tion, all the attributes presented in a table depend directly on the primary key. Here is an 
+example that does not respect this normalisation:
+CUSTOMER (CodeCustomer, Name, First name, #ZoneCode, #RegionCode)
+In this context, the client is present in only one zone, and as each zone is included in a 
+region, it is associated with only one region. All the attributes of the table depend on the 
+primary key, but RegionCode does not reflect a direct link but only an indirect one by transi-
+tivity. It should not appear. Because by recognising the client zone, it is possible to find the 
+region in which it is included.
+ III. Queries: the use of databases
+A query is a request for information that is retrieved from a database. It could be a search for 
+information in the database or an action carried out on this information (addition, deletion, 
+modification).
+Any request is understood on the basis of three-step reasoning:
+1. Expressing a need for information
+Which Intec professors live outside Paris?
+2. Using SQL, create the programming to answer the request
+SELECT LastName, FirstName, City
+FROM PROFESSOR
+WHERE City<> "Paris";
+=== PAGE 45 ===
+45
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+3. Get the formal answer in a database report
+Name First name City
+Azer Pierre Nanterre
+Burlaud Christian Noisy-le-Sec
+Hoarau Charles Neuilly
+Learning SQL programming is, ultimately, about learning how to use key statements and 
+keywords.
+ A.  SELECT
+The SELECT query allows retrieving information from a database table. With this query, you 
+can extract specific data from different attributes and retrieve all information about these 
+attributes.
+SELECT attribute1, attribute2
+FROM table;
+If you want to eliminate duplicates, you must also use the DISTINCT statement:
+SELECT DISTINCT attribute2 AS Alias1
+FROM table;
+The AS statement allows assigning a new name to the projected attribute. It is called an alias. 
+The initial name of the attribute will be replaced by the alias that is retained.
+ B.  FROM
+FROM indicates which table(s) is(are) needed to perform the query. Some queries can be 
+single-table, but most are multi-table based, which requires a procedural formality: JOIN.
+The name of a table can always be replaced by an alias without even needing to use AS. Using 
+an alias saves time when writing the query in case of a join.
+The join allows two or more tables (or relations) to be linked only if there is at least one rela-
+tion between tables.
+This relationship will be a common field between two tables and is usually represented by a 
+primary key field in one table and a foreign key field in the other table4.
+Writing rules
+The names of the different relationships are separated by commas.
+SELECT table1.attribute1, table2.attribute2, etc.
+FROM table1, table2, etc.
+4. During the final exam, it is common to indicate a foreign key by preceding it with the # symbol. However, 
+this symbol should not be used in SQL queries using Access’s software.
+
+=== PAGE 46 ===
+46 47
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+WHERE collation criteria ;
+SELECT table1.attribute1, table2.attribute2, etc.
+FROM table1, table2, etc.
+WHERE table1.attributeCP = table2.#attributeCE;
+Example
+SELECT Last name, First name, Phone number
+FROM STUDENT, REGISTER, EU
+WHERE Gender = "F
+AND Score >=14
+AND City = Paris
+AND UE-Label = "Management Information System
+AND STUDENT.StudyCode = REGISTER.#StudyCode
+AND REGISTER.#CodeUE=UE.CodeUe;
+The purpose of the collation is to request the relationship between the 
+STUDENT table, the ENROLL table and the EU table.
+The different collation or selection conditions in the WHERE statement are 
+linked by the AND keyword to indicate that all conditions must be checked.
+ C. WHERE
+The WHERE clause is used to specify the conditions on columns and only select the rows 
+that satisfy those conditions. Technically, this reduces the number of rows in a relationship 
+to only keep those needed.
+Writing rules
+Any conditions that need to be checked are introduced by the WHERE clause after the FROM 
+clause.
+The selection condition expressed behind the WHERE clause can be specified using:
+• comparison operators
+=
+<
+>
+<=
+>=
+<>
+equal
+lower
+superior
+less than or equal to
+greater than or equal to
+different
+• logical operators
+AND
+GOLD
+NOT
+and
+or
+not
+• operators IN/NOT IN inside/outside
+BETWEEN... AND... between... and...
+LIKE as (for a string)
+IS [NOT] NULL is zero or non-zero
+
+=== PAGE 47 ===
+47
+UE
+535CoUrse 1 ManageMent of inforM ation systeM s
+SELECT attribute1, attribute2
+FROM table
+WHERE selection condition
+ D.  JOIN
+The primary contribution of relational databases is to combine rows from two or more tables 
+based on a related column between them. It is essential for decision-making. For example, 
+a course leader might ask whether geographical location has an influence on the average 
+marks of students. The definition of Big Data is data that contains greater variety, arriving in 
+increasing volumes and with more velocity. The current usage of the term big data tends to 
+refer to the usage of predictive analytics.
+In SQL, using multiple tables – through FROM statement – also require us to add another 
+keyword, which is the Join. The join allows us to confirm that the data used for the query are 
+interconnected. The join between two tables is based on the following syntax:
+TABLE1.Attribute = TABLE2.Attribute
+It must be two different tables with the same attribute!
+CUSTOMER.CustCode = ORDER.CustCode
+By using joins, you can retrieve data from two or more tables based on logical relationships 
+between the tables. It has to be repeated as many times as the number of tables used if 
+there are more than two tables.
+To illustrate, we have an RMD relating to customer follow-up:
+ 
+/gid00004/gid00022/gid00020/gid00021/gid00016/gid00014/gid00006/gid00019
+/gid00004/gid00048/gid00046/gid00047/gid00042/gid00040/gid00032/gid00045/gid00015/gid00048/gid00040/gid00029/gid00032/gid00045
+/gid00004/gid00048/gid00046/gid00047/gid00042/gid00040/gid00032/gid00045/gid00015/gid00028/gid00040/gid00032
+/gid00004/gid00048/gid00046/gid00047/gid00042/gid00040/gid00032/gid00045/gid00002/gid00031/gid00045/gid00020/gid00047/gid00045/gid00032/gid00032/gid00047
+/gid00004/gid00048/gid00046/gid00047/gid00042/gid00040/gid00032/gid00045/gid00017/gid00042/gid00046/gid00047/gid00030/gid00042/gid00031/gid00032
+/gid00004/gid00048/gid00046/gid00047/gid00042/gid00040/gid00032/gid00045/gid00002/gid00031/gid00045/gid00004/gid00036/gid00047/gid00052
+/gid00004/gid00048/gid00046/gid00047/gid00042/gid00040/gid00032/gid00045/gid00017/gid00035/gid00042/gid00041/gid00032/gid00015/gid00042
+/gid00020/gid00016/gid00007/gid00021/gid00024/gid00002/gid00019/gid00006
+/gid00020/gid00042/gid00517/gid00050/gid00028/gid00045/gid00032/gid00004/gid00042/gid00031/gid00032
+/gid00020/gid00042/gid00517/gid00050/gid00028/gid00045/gid00032/gid00015/gid00028/gid00040/gid00032
+/gid00021/gid00006/gid00004/gid00009/gid00015/gid00010/gid00004/gid00010/gid00002/gid00015
+/gid00021/gid00032/gid00030/gid00035/gid00015/gid00048/gid00040/gid00029/gid00032/gid00045
+/gid00021/gid00032/gid00030/gid00035/gid00015/gid00028/gid00040/gid00032
+/gid00021/gid00032/gid00030/gid00035/gid00020/gid00048/gid00045/gid00041/gid00028/gid00040/gid00032
+/gid00004/gid00002/gid00013/gid00013
+/gid00004/gid00028/gid00039/gid00039/gid00015/gid00048/gid00040/gid00029/gid00032/gid00045
+/gid00004/gid00028/gid00039/gid00039/gid00005/gid00028/gid00047/gid00032
+/gid00004/gid00028/gid00039/gid00039/gid00021/gid00036/gid00040/gid00032
+/gid00466/gid00506/gid00466
+/gid01088/gid01142/gid01088
+/gid01088/gid01142/gid01088
+/gid01087/gid01142/gid00041
+/gid00466/gid00506/gid00041
+/gid01087/gid01142/gid00041
+/gid00021/gid00019/gid00006/gid00002/gid00021
+/gid00004/gid00016/gid00015/gid00004/gid00006/gid00019/gid00015
+/gid00017/gid00002/gid00020/gid00020
+This Data Flow Diagram can be shaped in its relational form:
+CUSTOMER (CustomerNumber, ...
+CALL (CallNumber, ... #CustomerNumber, #TechNumber, #SoftwareCode )
+
+=== PAGE 48 ===
+48 49
+UE
+535 ManageMent of inforM ation systeM s C oUrse 1
+TECHNICIAN(TechNumber, ...
+SOFTWARE(SoftwareCode,...
+From there, multiple tables can be created using SQL requests.
+Program an SQL request based on the following question:
+With which customers did the technician Clark Kent deal on 12/04/2019?
+SELECT CustomerNumber, CustomerName
+FROM CUSTOMER, CALL, TECHNICIAN
+WHERE TechnicianName = "Kent”
+AND TechnicianSurname = "Clark”
+AND CallDate = #12/04/2019#
+AND CUSTOMER.CustomerNumber = CALL.CustomerNumber
+AND CALL.TechNumber = TECHNICIAN. TechNumber;
